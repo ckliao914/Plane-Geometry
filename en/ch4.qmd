@@ -389,3 +389,159 @@ The **radical axis** of two circles is the line connecting their two intersectio
 :::{#cor-radicalcenter}
 Let $\omega_1,\omega_2,\omega_3$ be circles. Let the radical axis of $\omega_2,\omega_3$ be $\ell_{23}$, and define $\ell_{31},\ell_{12}$ similarly. The lines $\ell_{23},\ell_{31}, \ell_{12}$ are concurrent, and the concurrency point is called the **radical center** of the three circles.
 :::
+
+## Pencils of Conics
+
+:::{.unnumbered-env}
+**Definition**
+A set $\mathscr{F}$ of conics (which may contain degenerate conics) is said to be a **pencil of conics** if
+
+(1) The set of intersections of any two conics in $\mathscr{F}$ is the same (counted with multiplicity).
+
+(2) For any point $P$, there exists a conic (possibly degenerate) $\mathcal{C}\in\mathscr{F}$ such that $P\in \mathcal{C}$.
+
+Usually we require that there is a nondegenerate conic in $\mathscr{F}$. 
+:::
+
+:::{.unnumbered-env}
+**Example**
+Given four points $P,Q,R,S$ (no three are collinear), all conics passing through $P,Q,R,S$ and the degenerate conics
+$$PQ\cup RS,\, PR\cup QS,\, PS\cup QR$$
+form a pencil of conics, and they define an isoconjugation.
+:::
+
+Let $\mathcal{C}_1$ and $\mathcal{C}_2$ be two conics. Suppose that the multiplicity of any intersection does not exceed $2$. For any point $P$, we may construct a conic through $P$ such that the intersections of these three conics are the same by Pascal theorem.
+
+Suppose that the multiplicity of an intersection is greater than $2$, we may apply @lem-restintersect for the construction. Let $\mathcal{C}_1$ and $\mathcal{C}_2$ intersect at $A,A,A,B$ ($A,B$ need not be distinct). For a point $P$, let $AP$ intersect $\mathcal{C}_1$ again at $Q$. Let $\ell$ be a varying line through $A$ that intersects $\mathcal{C}_1$ again at $Q'$, and take a point $P'\in \ell$ such that $PP'\cap QQ'\in AB$, then the locus of $P'$ (as $\ell$ varies) is a conic passing through $P$ that intersects $\mathcal{C}_1$ at $A,A,A,B$.
+
+:::{#cor-pencilunique}
+Given two distinct conics $\mathcal{C}_1$ and $\mathcal{C}_2$, there exists a unique pencil of conics containing $\mathcal{C}_1$ and $\mathcal{C}_2$.
+:::
+
+We prove a more general version of Desargues involution theorem.
+
+:::{#lem-DITdegenerate}
+Let $\mathcal{C}_1$ and $\mathcal{C}_2$ be two conics intersecting at $A,B,C,D$ (not necessarily distinct). Let $\ell$ be a line not passing through the four intersections. If $\ell$ and $\mathcal{C}_1$ intersect at $P_1,\,Q_1$, $\ell$ and $\mathcal{C}_2$ intersect at $P_2,\,Q_2$, and $AB,CD$ intersect $\ell$ at $P,\,Q$, respectively, then
+$$(P_1,Q_1),\,(P_2,Q_2),\,(P,Q)$$
+is an involution.
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+Let $AP_2$ and $BQ_2$ intersect $\mathcal{C}_1$ again at $R,S$, respectively. From @lem-restintersect, the lines $RS,CD,\ell$ are concurrent at $Q$, so
+$$
+(P,P_2;P_1,Q_1)\mathop{=}\limits^{A}(B,R;P_1,Q_1)_{\mathcal{C}_1}\mathop{=}\limits^{S}(Q_2,Q;P_1,Q_1)=(Q,Q_2;Q_1,P_1)
+$$
+We conclude that $(P_1,Q_1),(P_2,Q_2),(P,Q)$ is an involution.
+:::
+
+:::{.unnumbered-env}
+**Remark**
+Let $\mathscr{F}$ be a pencil of conics containing $\mathcal{C}_1$ and $\mathcal{C}_2$. For any $X\in \ell$, let $\mathcal{C}_X$ be the conic in $\mathscr{F}$ passing through $X$, and $f(X)$ be the second intersection of $\ell$ and $\mathcal{C}_X$, then $X\mapsto f(X)$ is an involution.
+:::
+
+:::{#thm-familyofconicisoconjugate}
+Let $\mathscr{F}$ be a pencil of conics. The isoconjugation with respect to any pair of conics in $\mathscr{F}$ is the same, called the isoconjugation with respect to $\mathscr{F}$. We will denote this isoconjugation by $\psi_\mathscr{F}$.
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+Take two conics $\mathcal{C}_1$ and $\mathcal{C}_2$ in $\mathscr{F}$. Suppose that $X\neq Y$ are conjugate with respect to both $\mathcal{C}_1$ and $\mathcal{C}_2$. Let $XY$ and $\mathcal{C}_1$ intersect at $P_1,Q_1$, and let $XY$ and $\mathcal{C}_2$ intersect at $P_2,Q_2$. Take another conic $\mathcal{C}_3\in\mathscr{F}$, and let $XY$ intersect $\mathcal{C}_3$ at $P_3,Q_3$. By @lem-DITdegenerate, 
+$$
+(P_1,Q_1),\,(P_2,Q_2), \,(P_3,Q_3)
+$$ 
+is an involution. Since $X,Y$ are conjugate with respect to $\mathcal{C}_1$ and $\mathcal{C}_2$, this involution is the harmonic conjugate with respect to $X|Y$, i.e. $X,Y$ are conjugate with respect to $\mathcal{C}_3$. (The case $X=Y$ is clear.)
+:::
+
+:::{#lem-pencillocus}
+Let $\mathscr{F}$ be a pencil of conics and $\psi=\psi_\mathscr{F}$. Fix a line $\ell$ that does not pass through undefined points of $\psi$. Let $X\in\ell$ and $\mathcal{C}\in\mathscr{F}$ be varying, then the loci of $\psi(X)$ and $\mathfrak{p}_{\mathcal{C}}(\ell)$ are the same conic.
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+Since $\ell$ does not pass through the undefined points of $\psi$, the locus of $\psi(X)$ is a conic. Fix points $P,Q$ on $\ell$, consider the locus of
+$$
+\mathfrak{p}_{\mathcal{C}}(P)\cap \mathfrak{p}_{\mathcal{C}}(Q)=\mathfrak{p}_{\mathcal{C}}(\ell)
+$$ 
+as $\mathcal{C}$ varies. By Steiner conic, the locus is a conic or a line.
+
+Since $\ell$ does not pass through the undefined points of $\psi$, i.e. does not pass through the center of the degenerate conics in $\mathscr{F}$, we see that $\mathfrak{p}_{\mathcal{C}}(P)$ and $\mathfrak{p}_{\mathcal{C}}(Q)$ do not coincide. We conclude that the locus of $\mathfrak{p}_{\mathcal{C}}(P)\cap \mathfrak{p}_{\mathcal{C}}(Q)=\mathfrak{p}_{\mathcal{C}}(\ell)$ is a conic passing through $\psi(P)$ and $\psi(Q)$. Similarly, the locus passes through all $\psi(X)$ for $X\in \ell$.
+:::
+
+:::{.unnumbered-env}
+**Example**
+Let $\mathscr{F}$ be the pencil of conics that passes through $A,B,C,H$ ($H$ is the orthocenter of $ABC$), then $\psi_{\mathscr{F}}$ is the isogonal conjugation on the cevian triangle of $ABCH$. For $X\in\ell_\infty,\,\mathcal{H}\in \mathscr{F}$, the loci of $\psi_{\mathscr{F}}(X)$ and $\mathfrak{p}_\mathcal{H}(\ell_\infty)$ are both the nine-point circle.
+:::
+
+Let $\mathcal{C}_1$ and $\mathcal{C}_2$ intersect at $A,B,C,D$ (not necessarily distinct). A line $m_A$ (resp. $m_B$) passes through $A$ (resp. $B$), and intersects $\mathcal{C}_1,\mathcal{C}_2$ again at $X_1,X_2$ (resp. $Y_1,Y_2$), respectively. By @lem-restintersect, $X_1Y_1$, $X_2Y_2$, $CD$ are concurrent. Fix $\mathcal{C}_1$, the points $A,B,C,D$, and the lines $m_A,m_B$. When $\mathcal{C}_2$ varies, $X_2\mapsto Y_2$ is projective.
+
+:::{.unnumbered-env}
+**Definition**
+Given a pencil of conics $\mathscr{F}$, let $A$ be one of the intersections. Let $\ell$ be a line through $A$ that does not pass through other intersections. For $\mathcal{C}_i\in\mathscr{F}$ ($i=1,2,3,4$), let $A_i$ be the second intersection of $\mathcal{C}_i$ and $\ell$. We define the cross ratio on $\mathscr{F}$ by
+$$
+(\mathcal{C}_1,\mathcal{C}_2;\mathcal{C}_3,\mathcal{C}_4)_{\mathscr{F}}=(A_1,A_2;A_3,A_4)
+$$
+This definition does not depend on the choice of $A$ and $\ell$.
+:::
+
+:::{.unnumbered-env}
+**Remark**
+Fix a $P$-coordinate system. If the equation of the conic $\mathcal{C}_i$ is $\mathcal{C}_i=0$ (for $i=1,2$), then the pencil of conics $\mathscr{F}$ containing $\mathcal{C}_1,\,\mathcal{C}_2$ consists of conics whose equations are of the form $s\mathcal{C}_1+t\mathcal{C}_2=0$, where $s,t\in \mathbb{C}$ ($(s,t)\neq (0,0)$). Moreover, the cross ratio on $\mathscr{F}$ is obtained by the parameters $s,t$: the map 
+$$
+\mathscr{F}\to \mathbb{P}_{BC},\,\{s\mathcal{C}_1+t\mathcal{C}_2=0\}\mapsto (s:t:0)
+$$ 
+is projective.
+:::
+
+:::{#thm-familyofconiccrossratio}
+Let $\mathscr{F}$ be a pencil of conics and $\psi=\psi_\mathscr{F}$. If $\psi$ is defined at $P$, then
+$$
+\mathscr{F}\to \mathbb{L}_{\psi(P)},\,\mathcal{C}\mapsto\mathfrak{p}_{\mathcal{C}}(P)
+$$
+is projective. In other words, the cross ratio on $\mathscr{F}$ can also be defined as
+$$
+(\mathcal{C}_1,\mathcal{C}_2;\mathcal{C}_3,\mathcal{C}_4)_{\mathscr{F}}=(\mathfrak{p}_{\mathcal{C}_1}(P),\mathfrak{p}_{\mathcal{C}_2}(P);\mathfrak{p}_{\mathcal{C}_3}(P),\mathfrak{p}_{\mathcal{C}_4}(P))
+$$
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+Let $A$ be an intersection of $\mathscr{F}$. Suppose that $AP$ and $\mathcal{C}$ intersect again at $Q$, and $Q$ varies along with $\mathcal{C}$ (i.e. $Q\mapsto \mathcal{C}$ is projective). Let $R$ be the harmonic conjugate of $P$ with respect to $A|Q$, then
+$$
+\mathcal{C}\mapsto Q\mapsto R\mapsto \psi(P)R=\mathfrak{p}_{\mathcal{C}}(P)
+$$
+is projective. This proves the theorem except for the cases where $PA$ intersects $\mathcal{C}$ again at a fixed point for each intersection $A\neq P$. Excluding the cases where $\psi(P)$ is undefined, we have to check the following.
+
+(1) $P$ is an intersection of multiplicity $1$.
+
+(2) The intersections of $\mathscr{F}$ are $A,A,A,B$ ($A\neq B$) and $P$ is on $AB$.
+
+Suppose that $P$ is an intersection of multiplicity $1$. Fix a line $\ell$ passing through $P$ that does not pass through any other intersections. There exist two points $P_1,P_2\in \ell$ such that $\mathcal{C}\mapsto\mathfrak{p}_{\mathcal{C}}(P_i)$ is projective for $i=1,2$. By Steiner conic, the locus of
+$$
+\mathfrak{p}_{\mathcal{C}}(\ell)=\mathfrak{p}_{\mathcal{C}}(P_1)\cap \mathfrak{p}_{\mathcal{C}}(P_2)
+$$ 
+is a conic as $\mathcal{C}$ varies. The case that $\mathcal{C}$ and $\ell$ are tangent shows that the locus of $\mathfrak{p}_{\mathcal{C}}(\ell)$ passes through $P$. Since $P\mathfrak{p}_{\mathcal{C}}(\ell)$ is the polar of $P$ with respect to $\mathcal{C}$, 
+$$
+\mathcal{C}\mapsto \mathfrak{p}_\mathcal{C}(P_1)\mapsto \mathfrak{p}_\mathcal{C}(\ell)\mapsto P\mathfrak{p}_\mathcal{C}(\ell)= \mathfrak{p}_\mathcal{C}(P)
+$$ 
+is projective. This proves case (1).
+
+Suppose that the intersections of $\mathscr{F}$ are $A,A,A,B$, and that $P\in AB$. The polar of $P$ is $\psi(P)\mathfrak{p}_{\mathcal{C}}(AB)$. Since the multiplicity of $B$ is $1$, from case (1), 
+$$
+\mathcal{C}\mapsto \mathfrak{p}_\mathcal{C}(B)\mapsto \mathfrak{p}_{\mathcal{C}}(AB)\mapsto\psi(P)\mathfrak{p}_{\mathcal{C}}(AB)=\mathfrak{p}_{\mathcal{C}}(P)
+$$ 
+is projective.
+:::
+
+:::{.unnumbered-env}
+**Remark**
+If $\mathcal{C}=\{a_1u^2+a_2v^2+a_3w^2+a_4vw+a_5wu+a_6uv=0\}$, then $\mathfrak{p}_\mathcal{C}(u_0:v_0:w_0)$ is
+$$
+a_1u_0u+a_2v_0v+a_3w_0w+a_4\frac{w_0v+v_0w}2+a_5\frac{u_0w+w_0u}2+a_6\frac{v_0u+u_0v}2=0
+$$
+This is the "partial-substitution formula" (in Mandarin, "換一半公式"), which follows from the fact that polar transforms are represented by symmetric matrices. From this formula, we obtain that
+$$
+\mathfrak{p}_{s\mathcal{C}_1+t\mathcal{C}_2}(P)=s\mathfrak{p}_{\mathcal{C}_1}(P)+t\mathfrak{p}_{\mathcal{C}_2}(P)
+$$
+This directly proves @thm-familyofconicisoconjugate and @thm-familyofconiccrossratio.
+:::
