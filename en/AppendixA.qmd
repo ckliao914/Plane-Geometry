@@ -1,3 +1,15 @@
 # Cross-Ratio Planes and the Field Structure
 
+## Generalized Cross Ratio {.unnumbered}
 
+
+
+## The Multiplicative Group {.unnumbered}
+
+
+
+## The Underlying Field {.unnumbered}
+
+
+
+## The Characterization of Cross-Ratio Planes {.unnumbered}
