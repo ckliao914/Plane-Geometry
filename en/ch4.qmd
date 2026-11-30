@@ -5,7 +5,7 @@
 In the definition of cross ratio, we did not make use of the additive structure on $\mathbb{C}$, i.e. we viewed $\mathbb{C}^\times$ as a multiplicative group where square roots can be taken. We also defined the $\iota$ function satisfying $\iota(A,B;C,D)=(A,C;B,D)$.
 
 :::{.unnumbered-env}
-**Definition**
+**Definition.**
 A complex projective plane is said to be linear if the cross ratio is linear, namely, the cross ratio takes value in $\mathbb{C}\cup\{\infty\}$ and additionally satisfies the following: for any collinear points $A,B,C,D$,
 
 (1) If $B\neq A$, $B\neq C$, then $(A,B;C,B)=0$.
@@ -20,21 +20,21 @@ In the following, a complex projective plane is assumed to be linear.
 :::
 
 :::{.unnumbered-env}
-**Remark**
+**Remark.**
 In Appendix A, we proved that $\mathcal{P}$ is isomorphic to $\mathcal{P}_F$ for some field $F$ such that $F^\times\simeq \mathbb{C}^\times$ as groups. Moreover, if $\mathcal{P}$ satisfies the linear hypothesis $\iota(x)=1-x$, then $\mathcal{P}$ and $\mathcal{P}_\mathbb{C}$ are isomorphic. This suggests that we may call a complex projective plane without the linear hypothesis a "pseudo-complex projective plane".
 :::
 
 Most assertions are provable without the linear hypothesis, but some problems are not easy to deal with. For instance, a projective transformation has at most three non-collinear fixed points (otherwise it is the identity), but showing the existence of a fixed point is essentially solving a cubic equation in $\mathbb{C}$, which is not easy with the multiplicative structure on $\mathbb{C}^\times$ alone.
 
 :::{.unnumbered-env}
-**Remark**
+**Remark.**
 Suppose that $F$ satisfies $F^\times\simeq \mathbb{C}^\times$, then for a given prime $p$, there are $p$ $p$-th roots of unity, i.e. there are $p$ solutions to the equation $x^p=1$, so $F$ is not of characteristic $p$ (otherwise the only solution of $0=x^p-1=(x-1)^p$ is $x=1$, which has multiplicity $p$). We conclude that $F$ is of characteristic $0$. Assuming the axiom of choice (Zorn's lemma), we may prove that the algebraic closure of $F$ is isomorphic to $\mathbb{C}$, so we may embed $\mathcal{P}_F$ into $\mathcal{P}_\mathbb{C}$. This is another way to force the linear hypothesis, but some points may not be in the original set of points $\mathbb{P}=\mathbb{P}^2(F)$.
 :::
 
 Fixing a reference triangle $ABC$ and reference point $P$, Ceva theorem gives a way to represent the location of a point with a $3$-tuple. However, when the point is on the three sides of $ABC$, the value of the cross ratios may be $\infty$. To deal with this, we can make the coordinate homogeneous. In the following, we introduce a coordinate system that is similar to the classical barycentric coordinates.
 
 :::{.unnumbered-env}
-**Definition**
+**Definition.**
 Given four points $A,B,C,P$ (no three are collinear), then for any point $X$, consider the values
 $$
 x_A=A(B,C;P,X),\, x_B=B(C,A;P,X),\, x_C=C(A,B;P,X)
@@ -51,12 +51,12 @@ Note that $(u,v,w)$ and $(cu,cv,cw)$ represent the same point, so this point is 
 :::
 
 :::{.unnumbered-env}
-**Remark**
+**Remark.**
 The classical barycentric coordinates are the case where $P$ is the centroid.
 :::
 
 :::{.unnumbered-env}
-**Example**
+**Example.**
 The point $(1:0:0)$ satisfies $x_B=0$, $x_C=\infty$, which is $BA\cap CA=A$. Similarly, $(0:1:0)$, $(0:0:1)$ represent $B$, $C$, respectively. On the other hand, $(0:v_0:w_0)$ represents the point on $BC$ such that $A(B,C;P,X)=v_0/w_0$.
 :::
 
@@ -90,24 +90,24 @@ which simplifies to $w_Bv_Cu-w_Bu_Cv-u_Bv_Cw=0$. This is a two-dimensional subsp
 :::
 
 :::{.unnumbered-env}
-**Example**
+**Example.**
 Three points are collinear if and only if the determinant of the matrix formed by the three points is $0$.
 :::
 
 :::{.unnumbered-env}
-**Remark**
+**Remark.**
 We may use a column vector $\mathbf{x}_0=(u_0\quad v_0\quad w_0)^t$ to represent the point $(u_0:v_0:w_0)$ in $\mathbb{P}$. On the other hand, lines in $\mathbb{L}$ are two-dimensional subspaces, but dually, we may use a row vector $\mathbf{L}=(\alpha\quad\beta\quad\gamma)$ to represent the equation $\alpha u+\beta v+\gamma w=0$. In this way, the point $\mathbf{x}_0$ is on the line $\mathbf{L}$ if and only if $\mathbf{L}\mathbf{x}_0=0$.
 :::
 
 :::{.unnumbered-env}
-**Example**
+**Example.**
 Let $X_0=(u_0:v_0:w_0)$. The tripolar $\ell$ of $X_0$ intersects the three sides at
 $$D=(0:-v_0:w_0),\,E=(u_0:0:-w_0),\,F=(-u_0:v_0:0)$$
 so the equation of $\ell$ is $v_0w_0u+w_0u_0v+u_0v_0w=0$. In other words, the tripolar of $\mathbf{x}_0=(u_0\quad v_0\quad w_0)^t$ is $\mathbf{L}=(v_0w_0\quad w_0u_0\quad u_0v_0)$.
 :::
 
 :::{.unnumbered-env}
-**Remark**
+**Remark.**
 Let $F$ be a field of characteristic $3$. From the equation of the tripolar, $P$ is always on the tripolar of $P$ in $\mathcal{P}_F$.
 :::
 
@@ -155,12 +155,12 @@ Since the coordinate of $P$ is $(1:1:1)$, we see that $\mathbf{P}$ is the projec
 :::
 
 :::{.unnumbered-env}
-**Example**
+**Example.**
 Since $\mathbf{L}\mathbf{x}=0\iff \mathbf{L}\mathbf{P}^{-1}\mathbf{P}\mathbf{x}=0$, the action of the projective transformation $\mathbf{x}\mapsto \mathbf{P}\mathbf{x}$ on $\mathbb{L}$ is $\mathbf{L}\mapsto \mathbf{L}\mathbf{P}^{-1}$.
 :::
 
 :::{.unnumbered-env}
-**Example**
+**Example.**
 A dual transformation $\mathfrak{p}$ is of the form $\mathbf{x}\mapsto \mathbf{x}^t\mathbf{Q}$, so $\mathbb{P}_\mathfrak{p}=\{\mathbf{x}\mid \mathbf{x}^t\mathbf{Q}\mathbf{x}=0\}$ is a conic. Expanding, $\mathbb{P}_\mathfrak{p}$ is of the form 
 $$
 \{a_1u^2+a_2v^2+a_3w^2+a_4vw+a_5wu+a_6uv=0\}
@@ -169,7 +169,7 @@ In particular, we also call conics "quadratic curves".
 :::
 
 :::{.unnumbered-env}
-**Remark**
+**Remark.**
 The action of a dual transformation $\mathfrak{p}:\mathbf{x}\mapsto \mathbf{x}^t\mathbf{Q}$ on $\mathbb{L}$ is given by $\mathbf{L}\mapsto \mathbf{Q}^{-1}\mathbf{L}^t$, so $\mathfrak{p}^2:\mathbf{x}\mapsto \mathbf{Q}^{-1}\mathbf{Q}^t\mathbf{x}$. This shows that $\mathbf{Q}$ is a symmetric matrix when $\mathfrak{p}$ is a polar transformation (since $\mathbf{Q}^t=\lambda\mathbf{Q}$, $\lambda^2=1$, and taking the determinant gives $\lambda^3=1$).
 :::
 
@@ -187,7 +187,7 @@ The eigenvectors of $\rho=\mathbf{P}$ (i.e. the vectors $\mathbf{x}$ such that $
 To find $\lambda$, i.e. $\mathbf{P}-\lambda\mathbf{I}_3$ is not invertible, we solve for the cubic equation $\det(\mathbf{P}-\lambda\mathbf{I}_3)=0$. Since there always exist solutions for cubic equations, such $\lambda$ and $\mathbf{x}$ exist.
 
 :::{.unnumbered-env}
-**Remark**
+**Remark.**
 In fact, we do not need the linear hypothesis to show @thm-proj-fixed-point. Suppose that $\mathcal{P}$ and $\mathcal{P}_F$ are isomorphic, where $F$ is a field such that $F^\times\simeq \mathbb{C}^\times$ (in which square roots and cube roots can be taken). By the Cardano formula (i.e. radical solution of a cubic equation), solutions for cubic equations must exist.
 :::
 
@@ -218,17 +218,17 @@ Summing up, the type of the fixed point set and the fixed line set of a projecti
 :::
 
 :::{.unnumbered-env}
-**Remark**
+**Remark.**
 These six types of the fixed point sets of projective transformations correspond to the possible Jordan canonical forms of $3\times 3$ invertible matrices, so all of these six types exist. The duality follows from the fact that $\mathbf{P}^{-1}$ and $\mathbf{P}$ share the same type of Jordan form.
 :::
 
 :::{.unnumbered-env}
-**Example**
+**Example.**
 Given a conic $\mathcal{C}$ and $f:\mathcal{C}\to\mathcal{C}$ such that $f$ has exactly one fixed point $P$, then the extension $\rho$ of $f$ has exactly one fixed point $P$, and the fixed line is the tangent line at $P$.
 :::
 
 :::{.unnumbered-env}
-**Example**
+**Example.**
 Consider the projective transformation $(u:v:w)\mapsto (2u:v+w:w)$. The fixed points are $(1:0:0)$ and $(0:1:0)$.
 :::
 
@@ -258,14 +258,14 @@ We conclude that two conics must intersect.
 :::
 
 :::{.unnumbered-env}
-**Remark**
+**Remark.**
 We revisit the case (4) of the proof of @lem-conicintersectionexist, i.e. when the fixed points of $\rho$ are exactly $P,Q,R$. In this case, the polar of $P$ must be $QR$ (even if the two conics intersect). Suppose not, we assume that the polar of $P$ is $PR$, then the polar of $R$ is $PQ$, and the polar of $Q$ is $QR$. This shows that $\mathcal{C}_1,\,\mathcal{C}_2$ are tangent at points $P,Q$. Take $S\in PQ$, then $\mathfrak{p}_{\mathcal{C}_1}(S)=\mathfrak{p}_{\mathcal{C}_2}(S)$ passes through $R$ and the harmonic conjugate of $S$ with respect to $P|Q$, which is a contradiction. We conclude that in case (4), the two conics must intersect at $4$ points.
 :::
 
 As in case (4), we can generalize the concept of isoconjugations to isoconjugations with respect to two conics.
 
 :::{.unnumbered-env}
-**Definition**
+**Definition.**
 Define the (point-)isoconjugation with respect to the two conics $\mathcal{C}_1$ and $\mathcal{C}_2$ as
 $$
 \psi(X)=\mathfrak{p}_{\mathcal{C}_1}(X)\cap \mathfrak{p}_{\mathcal{C}_2}(X)
@@ -356,7 +356,7 @@ This shows that $A_1B_1\cap A_2B_2$ is the intersection of the tangents at $A$ a
 :::
 
 :::{.unnumbered-env}
-**Remark**
+**Remark.**
 @lem-restintersect suggests that the definition of the multiplicities in @thm-intersectmulti is reasonable.
 :::
 
@@ -375,14 +375,14 @@ Let $AA_3,BB_3$ intersect $\mathcal{C}_3$ again at $X,Y$, respectively. Apply @l
 @lem-restintersect is the degenerate version of the three conic theorem.
 
 :::{.unnumbered-env}
-**Example**
+**Example.**
 Let the circles $\omega_1,\omega_2$ intersect at $A,B\neq \infty_{\pm}$. Given $P_1,Q_1$ on $\omega_1$ and $P_2,Q_2$ on $\omega_2$, $P_1Q_1\parallel P_2Q_2$ if and only if the points $A,B,P_1,Q_1,P_2,Q_2$ lie on the same (possibly degenerate) conic.
 :::
 
 The intersections of two circles refer to the two intersections other than the circular points at infinity.
 
 :::{.unnumbered-env}
-**Definition**
+**Definition.**
 The **radical axis** of two circles is the line connecting their two intersections.
 :::
 
@@ -393,7 +393,7 @@ Let $\omega_1,\omega_2,\omega_3$ be circles. Let the radical axis of $\omega_2,\
 ## Pencils of Conics
 
 :::{.unnumbered-env}
-**Definition**
+**Definition.**
 A set $\mathscr{F}$ of conics (which may contain degenerate conics) is said to be a **pencil of conics** if
 
 (1) The set of intersections of any two conics in $\mathscr{F}$ is the same (counted with multiplicity).
@@ -404,7 +404,7 @@ Usually we require that there is a nondegenerate conic in $\mathscr{F}$.
 :::
 
 :::{.unnumbered-env}
-**Example**
+**Example.**
 Given four points $P,Q,R,S$ (no three are collinear), all conics passing through $P,Q,R,S$ and the degenerate conics
 $$PQ\cup RS,\, PR\cup QS,\, PS\cup QR$$
 form a pencil of conics, and they define an isoconjugation.
@@ -436,7 +436,7 @@ We conclude that $(P_1,Q_1),(P_2,Q_2),(P,Q)$ is an involution.
 :::
 
 :::{.unnumbered-env}
-**Remark**
+**Remark.**
 Let $\mathscr{F}$ be a pencil of conics containing $\mathcal{C}_1$ and $\mathcal{C}_2$. For any $X\in \ell$, let $\mathcal{C}_X$ be the conic in $\mathscr{F}$ passing through $X$, and $f(X)$ be the second intersection of $\ell$ and $\mathcal{C}_X$, then $X\mapsto f(X)$ is an involution.
 :::
 
@@ -469,14 +469,14 @@ Since $\ell$ does not pass through the undefined points of $\psi$, i.e. does not
 :::
 
 :::{.unnumbered-env}
-**Example**
+**Example.**
 Let $\mathscr{F}$ be the pencil of conics that passes through $A,B,C,H$ ($H$ is the orthocenter of $ABC$), then $\psi_{\mathscr{F}}$ is the isogonal conjugation on the cevian triangle of $ABCH$. For $X\in\ell_\infty,\,\mathcal{H}\in \mathscr{F}$, the loci of $\psi_{\mathscr{F}}(X)$ and $\mathfrak{p}_\mathcal{H}(\ell_\infty)$ are both the nine-point circle.
 :::
 
 Let $\mathcal{C}_1$ and $\mathcal{C}_2$ intersect at $A,B,C,D$ (not necessarily distinct). A line $m_A$ (resp. $m_B$) passes through $A$ (resp. $B$), and intersects $\mathcal{C}_1,\mathcal{C}_2$ again at $X_1,X_2$ (resp. $Y_1,Y_2$), respectively. By @lem-restintersect, $X_1Y_1$, $X_2Y_2$, $CD$ are concurrent. Fix $\mathcal{C}_1$, the points $A,B,C,D$, and the lines $m_A,m_B$. When $\mathcal{C}_2$ varies, $X_2\mapsto Y_2$ is projective.
 
 :::{.unnumbered-env}
-**Definition**
+**Definition.**
 Given a pencil of conics $\mathscr{F}$, let $A$ be one of the intersections. Let $\ell$ be a line through $A$ that does not pass through other intersections. For $\mathcal{C}_i\in\mathscr{F}$ ($i=1,2,3,4$), let $A_i$ be the second intersection of $\mathcal{C}_i$ and $\ell$. We define the cross ratio on $\mathscr{F}$ by
 $$
 (\mathcal{C}_1,\mathcal{C}_2;\mathcal{C}_3,\mathcal{C}_4)_{\mathscr{F}}=(A_1,A_2;A_3,A_4)
@@ -485,7 +485,7 @@ This definition does not depend on the choice of $A$ and $\ell$.
 :::
 
 :::{.unnumbered-env}
-**Remark**
+**Remark.**
 Fix a $P$-coordinate system. If the equation of the conic $\mathcal{C}_i$ is $\mathcal{C}_i=0$ (for $i=1,2$), then the pencil of conics $\mathscr{F}$ containing $\mathcal{C}_1,\,\mathcal{C}_2$ consists of conics whose equations are of the form $s\mathcal{C}_1+t\mathcal{C}_2=0$, where $s,t\in \mathbb{C}$ ($(s,t)\neq (0,0)$). Moreover, the cross ratio on $\mathscr{F}$ is obtained by the parameters $s,t$: the map 
 $$
 \mathscr{F}\to \mathbb{P}_{BC},\,\{s\mathcal{C}_1+t\mathcal{C}_2=0\}\mapsto (s:t:0)
@@ -534,7 +534,7 @@ is projective.
 :::
 
 :::{.unnumbered-env}
-**Remark**
+**Remark.**
 If $\mathcal{C}=\{a_1u^2+a_2v^2+a_3w^2+a_4vw+a_5wu+a_6uv=0\}$, then $\mathfrak{p}_\mathcal{C}(u_0:v_0:w_0)$ is
 $$
 a_1u_0u+a_2v_0v+a_3w_0w+a_4\frac{w_0v+v_0w}2+a_5\frac{u_0w+w_0u}2+a_6\frac{v_0u+u_0v}2=0
@@ -552,7 +552,7 @@ This directly proves @thm-familyofconicisoconjugate and @thm-familyofconiccrossr
 We defined the intersection of conics, and dually, we define the intersections of dual conics. Namely, given two conics, there exist four lines tangent to the two conics, called the **common tangents**. In this way, we may define pencils of dual conics and the line-isoconjugations with respect to them. Likewise, we define the cross ratio on pencils of dual conics.
 
 :::{.unnumbered-env}
-**Example**
+**Example.**
 Given a complete quadrilateral $(A,C)(B,D)(E,F)$, then the line-isoconjugate of $\ell_\infty$ with respect to this complete quadrilateral is the locus of the centers of all conics that are tangent to the four sides, i.e. the line passing through the midpoints of $AC,BD,EF$. This line is called the **Newton line** of the complete quadrilateral.
 :::
 
@@ -575,12 +575,12 @@ Consider the complete quadrilateral $(A,C)(B,D)(E,F)$ formed by the four common 
 :::
 
 :::{.unnumbered-env}
-**Definition**
+**Definition.**
 Let $\mathcal{C}_1$, $\mathcal{C}_2$ be two conics, and let $A,B$ be two of their intersections (not necessarily distinct). We say $AB$ is an **axis** of $\mathcal{C}_1,\mathcal{C}_2$. Suppose that the other two intersections are $C,D$, then $CD$ is said to be the **opposite axis** of $AB$ (@lem-restintersect gives a construction of the opposite axis). Dually, suppose that the two tangents of $P$ to $\mathcal{C}_1$ and $\mathcal{C}_2$ are the same, i.e. $P$ is the intersection of two common tangents, then $P$ is said to be a **pivot**. There are three pairs of opposite axes and three pairs of opposite pivots of two conics.
 :::
 
 :::{.unnumbered-env}
-**Definition**
+**Definition.**
 Suppose that conics $\mathcal{C}_1$ and $\mathcal{C}_2$ intersect at $P,Q,R,S$, and $k,\ell,m,n$ are the common tangents of $\mathcal{C}_1$ and $\mathcal{C}_2$. Consider the fixed points of the projective transformation
 $$
 \rho(X)=\mathfrak{p}_{\mathcal{C}_1}(\mathfrak{p}_{\mathcal{C}_2}(X))
@@ -589,7 +589,7 @@ that is, the vertices of the cevian triangle of $PQRS$. Dually, the fixed lines 
 :::
 
 :::{.unnumbered-env}
-**Example**
+**Example.**
 Suppose that the line connecting $k\cap \ell$ and $m\cap n$ is the side corresponding to $PR\cap QS$, then the pair $(PR,QS)$ of opposite axes corresponds to the pair $(k\cap\ell,m\cap n)$ of opposite pivots. Note that the polar of $PR\cap QS$ with respect to both conics is the line connecting $k\cap \ell$ and $m\cap n$. In particular, we may define the correspondence of opposite axes and opposite pivots by polarity, and this definition extends to the case when the conics are tangent.
 :::
 
@@ -619,7 +619,7 @@ and let $\rho(X)$ be a point on $XT$ such that $(X,\rho(X);T,PQ\cap XT)=c$. By @
 :::
 
 :::{.unnumbered-env}
-**Remark**
+**Remark.**
 Let $\mathcal{C}_1$ and $\mathcal{C}_2$ be conics with the pair of pivots $(k\cap\ell,m\cap n)$ corresponding to the pair of axes $(PQ,RS)$. Suppose that $\rho$ is a perspective transformation with perspectrix $PQ$ such that $\rho(\mathcal{C}_1)=\mathcal{C}_2$. The perspector of $\rho$ must be on $\mathfrak{p}_{\mathcal{C}_1}(PQ)\mathfrak{p}_{\mathcal{C}_2}(PQ)$, i.e. $k\cap \ell$ or $m\cap n$ (since the perspector must be a pivot). By @lem-perspectiveviacommontangent, such a perspective transformation $\rho$ exists in each case.
 :::
 
@@ -642,7 +642,7 @@ By @lem-perspectiveviacommontangent, let $\rho_{31}$ be a perspective transforma
 Taking $P,Q$ to be the circular points at infinity, we obtain the classical Monge theorem.
 
 :::{.unnumbered-env}
-**Remark**
+**Remark.**
 When applying Monge theorem, a better way is to write $\rho_{31}$ and $\rho_{12}$ out and to find the perspector of $\rho_{12}\circ\rho_{31}$, so we know explicitly which three points are collinear.
 :::
 
@@ -651,7 +651,7 @@ $$\ell_{12}\cap \ell_{31}\in\ell_{23}\cup \ell'_{23}$$
 and similarly, we have three other concurrent triples.
 
 :::{.unnumbered-env}
-**Example**
+**Example.**
 Suppose that $F$ is a common focus of $\mathcal{C}_1,\,\mathcal{C}_2,\,\mathcal{C}_3$. There exist an axis $\ell_{23}$ of $\mathcal{C}_2,\,\mathcal{C}_3$, an axis $\ell_{31}$ of $\mathcal{C}_3,\,\mathcal{C}_1$, and an axis $\ell_{12}$ of $\mathcal{C}_1,\,\mathcal{C}_2$ such that the three axes are concurrent.
 :::
 
@@ -673,7 +673,7 @@ Suppose that $A_3,A_4,B_1,B_2,C_1,C_2$ lie on the conic $\mathcal{C}'$. Apply th
 :::
 
 :::{.unnumbered-env}
-**Remark**
+**Remark.**
 We require $A_1A_2, B_1B_2,C_1C_2$ to be three distinct lines, otherwise this may fail.
 :::
 
@@ -722,7 +722,7 @@ Call this conic $\mathcal{C}_A$, and analogously define the conics $\mathcal{C}_
 :::
 
 :::{.unnumbered-env}
-**Remark**
+**Remark.**
 Monge theorem is a special case of @thm-axisconcurrentdual (by the three conic theorem, the three opposite axes are concurrent).
 :::
 
@@ -737,4 +737,105 @@ $$
 F_1\infty_+,F_1\infty_-,F_2\infty_+,F_2\infty_-,F_3\infty_+,F_3\infty_-
 $$
 are two common tangents of each pair of conics among $\mathcal{C}_1,\mathcal{C}_2,\mathcal{C}_3$. These six lines are on the same degenerate dual conic $\mathbb{L}_{\infty_+}\cup\mathbb{L}_{\infty_-}$. From @lem-axisconcurrentsym, this is equivalent to the collinearity of three pivots of the three conics. From @thm-axisconcurrentdual, we conclude that there exist three concurrent axes.
+:::
+
+## Loci of Conics Under Polar Transformation
+
+:::{#lem-conicpolar}
+給定錐線 $\mathcal{C}$, $\mathcal{C}_1$，令 $\mathfrak{p}_\mathcal{C}(\mathcal{C}_1)=\mathcal{C}_2$。
+
+1. 對於 $X\in \mathbb{P}$，$\mathfrak{p}_{\mathcal{C}_2}(X)=\mathfrak{p}_{\mathcal{C}}( \mathfrak{p}_{\mathcal{C}_1}( \mathfrak{p}_{\mathcal{C}}(X)))$。
+2. 若 $\mathcal{C}$, $\mathcal{C}_1$ 交於四相異點且四點的西瓦三角形為 $ABC$，則 $\mathcal{C}$, $\mathcal{C}_2$ 亦交於四相異點且四點的西瓦三角形也是 $ABC$。
+3. 若 $\mathcal{C}_1=\mathcal{C}_2\neq \mathcal{C}$，則 $\mathcal{C}$ 與 $\mathcal{C}_1$ 相切於兩相異點。
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+因 $\mathfrak{p}=\mathfrak{p}_{\mathcal{C}}\circ \mathfrak{p}_{\mathcal{C}_1}\circ \mathfrak{p}_{\mathcal{C}}$ 為對偶變換且 $\mathfrak{p}(X)=\mathfrak{p}_{\mathcal{C}_2}(X)$ 對於 $X\in \mathcal{C}_2$ 皆成立，故 (1) 為真。
+
+由 (1)，$\mathfrak{p}_{\mathcal{C}_1}( \mathfrak{p}_{\mathcal{C}}(X))=\mathfrak{p}_{\mathcal{C}}( \mathfrak{p}_{\mathcal{C}_2}(X))$，故 $\mathfrak{p}_{\mathcal{C}_1}\circ \mathfrak{p}_{\mathcal{C}}$ 與 $\mathfrak{p}_{\mathcal{C}}\circ \mathfrak{p}_{\mathcal{C}_2}$ 的不動點，也就是四相異交點（當 $\mathcal{C},\mathcal{C}_1$ 交於四相異點，由 @lem-intersectmulti）的西瓦三角形 $ABC$ 相同。這證明了 (2)。
+
+若 $\mathcal{C}_1=\mathcal{C}_2$，則由 (1)，令 $\rho=\mathfrak{p}_{\mathcal{C}_1}\circ \mathfrak{p}_{\mathcal{C}}$，則 $\rho\circ\rho$ 為恆同變換，由 @lem-perspectiveinvolution，$\rho$ 為對合透視（非恆同變換，否則 $\mathcal{C}=\mathcal{C}_1$）。由 @lem-intersectmulti，$\mathcal{C},\,\mathcal{C}_1$ 相切於兩相異點。
+:::
+
+:::{.unnumbered-env}
+**Remark.**
+令 @lem-conicpolar 的 (3) 中，$\mathcal{C}$ 與 $\mathcal{C}_1$ 切於兩點 $P,Q$，且包含兩錐線的錐線族為 $\mathscr{F}$，則由對合透視的性質，$(\mathcal{C},\mathcal{C}_1;PP\cup QQ,PQ\cup PQ)_{\mathscr{F}}=-1$。
+:::
+
+:::{#thm-existsfourconic}
+若 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 交於四相異點，則存在恰四個錐線 $\mathcal{G}$ 使 $\mathfrak{p}_\mathcal{G}(\mathcal{C}_1)=\mathcal{C}_2$。
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+假設錐線 $\mathcal{G}$ 滿足 $\mathfrak{p}_\mathcal{G}(\mathcal{C}_1)=\mathcal{C}_2$。若 $\mathcal{G}$ 與 $\mathcal{C}_1$ 相切，則 $\mathcal{G}$ 與 $\mathcal{C}_2$ 相切於同一點，矛盾，故 $\mathcal{G}$ 與 $\mathcal{C}_1$ 交於相異四點。令這四點的西瓦三角形為 $ABC$，由 @lem-conicpolar，$ABC$ 為 $\mathcal{G},\,\mathcal{C}_1,\,\mathcal{C}_2$ 的自共軛三角形。固定一直線 $\ell$，存在三點 $U,U_1,U_2$ 使得在 $ABC$ 上，
+$$\mathfrak{p}_\mathcal{G}=U\times \ell,\,\mathfrak{p}_{\mathcal{C}_1}=U_1\times \ell,\,\mathfrak{p}_{\mathcal{C}_2}=U_2\times \ell$$
+由 @lem-conicpolar，$\mathfrak{p}_{\mathcal{C}_1}( \mathfrak{p}_{\mathcal{G}}(X))=\mathfrak{p}_{\mathcal{G}}( \mathfrak{p}_{\mathcal{C}_2}(X))$，也就是
+$$U_1\times \ell\div (U\times \ell\div X)=U\times \ell\div (U_2\times \ell\div X)\iff U_1\times U_2=U\times U$$
+故 $U$ 為 $U_1\times U_2$ 的等共軛的不動點，故有四種可能的 $U$，$\mathfrak{p}_\mathcal{G}=U\times \ell$ 也有四種可能。由此構造出恰四個錐線滿足 $\mathfrak{p}_\mathcal{G}(\mathcal{C}_1)=\mathcal{C}_2$。
+:::
+
+:::{#lem-commontangentintersectionperspective}
+給定兩不相切的錐線 $\mathcal{C}_1,\mathcal{C}_2$，若兩錐線皆經過 $P_1,P_2,P_3$，且與 $\ell_1,\ell_2,\ell_3$ 相切，則三角形 $P_1P_2P_3$ 與 $\ell_1,\ell_2,\ell_3$ 所形成的三角形透視（順序不一定）。
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+假設兩錐線的第四個交點為 $A_4$，第四條切線為 $\ell_4$。考慮四個錐線 $\mathcal{G}_i$，$i=1,2,3,4$ 滿足 $\mathfrak{p}_{\mathcal{G}_i}(\mathcal{C}_1)=\mathcal{C}_2$，並令 $ABC$ 為 $\mathcal{C}_1,\mathcal{C}_2,\mathcal{G}_i$ 的自共軛三角形。注意到 $\mathcal{C}_1,\mathcal{C}_2$ 三對軸與三對樞的對應就是由 $ABC$ 的對應頂點與邊定義的。注意到 $\mathcal{C}_1,\mathcal{C}_2$ 的四交點對 $\mathcal{G}_i$ 的極線會是四條公切線，且配極會保持三對軸與三對樞的對應。
+
+以下證明 $P_1P_2P_3$ 被 $\mathcal{G}_i$ 配極後（$i=1,2,3,4$）的四種可能就是四條公切線形成的四個三角形。不失一般性，令對軸 $P_1P_2,\,P_3P_4$ 對應到對樞 $\ell_1\cap \ell_2,\,\ell_3\cap \ell_4$，另外兩對軸與樞的對應也是用足標對應（$P_1P_3,\,P_2P_4$ 對應到 $\ell_1\cap \ell_3,\,\ell_2\cap \ell_4$）。再不失一般性假設對於 $i=1,2,3,4$，$\mathfrak{p}_{\mathcal{G}_i}(P_4)=\ell_i$，則由三對軸與三對樞的對應，有 $\mathfrak{p}_{\mathcal{G}_4}(P_j)=\ell_j$，及
+$$\mathfrak{p}_{\mathcal{G}_1}:(P_1,P_2,P_3)\mapsto (\ell_4, \ell_3, \ell_2),\quad \mathfrak{p}_{\mathcal{G}_2}:(P_1,P_2,P_3)\mapsto (\ell_3, \ell_4, \ell_1),\quad \mathfrak{p}_{\mathcal{G}_3}:(P_1,P_2,P_3)\mapsto (\ell_2, \ell_1, \ell_4)$$
+故四條公切線形成的三角形都有可能是 $P_1P_2P_3$ 的對 $\mathcal{G}_i$ 配極。因為 $P_1P_2P_3$ 對某個 $\mathcal{G}_i$ 配極會得到 $\ell_1,\ell_2,\ell_3$ 形成的三角形，故由 @lem-poleperspective 得證。
+:::
+
+:::{.unnumbered-env}
+**Definition.**
+假設錐線 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 交於四相異點。令 $\mathscr{F}$ 為包含 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 的錐線族，$\mathscr{E}$ 為包含 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 的錐點族。由 @thm-existsfourconic，存在錐線 $\mathcal{G}$ 使得 $\mathfrak{p}_{\mathcal{G}}(\mathcal{C}_1)=\mathcal{C}_2$。考慮
+$$f_{\mathcal{G}}:\mathscr{F}\to \mathscr{E},\,\mathcal{C}\mapsto \mathfrak{p}_{\mathcal{G}}(\mathcal{C}),\,\mathcal{C}\in \mathscr{F}$$
+$f_\mathcal{G}$ 保交比，且由 @lem-commontangentintersectionperspective 的證明，$f_{\mathcal{G}}$ 將三對軸送到對應的三對樞，並交換 $\mathcal{C}_1$ 與 $\mathcal{C}_2$，這說明了 $f_{\mathcal{G}}$ 並不依賴於 $\mathcal{G}$ 的選取。定義 $\mathfrak{p}_{\mathcal{C}_1,\mathcal{C}_2}=f_\mathcal{G}$，則 $\mathfrak{p}_{\mathcal{C}_1,\mathcal{C}_2}:\mathscr{F}\to \mathscr{E}$ 是一個自然的函數。對偶地，有自然的函數 $\mathscr{E}\to \mathscr{F}$，也就是 $\mathfrak{p}_{\mathcal{C}_1,\mathcal{C}_2}^{-1}$。同樣記為 $\mathfrak{p}_{\mathcal{C}_1,\mathcal{C}_2}:\mathscr{E}\to \mathscr{F}$。
+:::
+
+:::{#thm-pencil-polar-locus}
+假設 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 交於四相異點。令 $\mathscr{F}$ 為包含 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 的錐線族。給定 $\mathcal{C}\in \mathscr{F}$。對於 $P\in \mathcal{C}$，令 $X\in \mathcal{C}_1$ 且 $X$ 對 $\mathcal{C}_1$ 的切線過 $P$，令 $Y\in \mathcal{C}_2$ 且 $Y$ 對 $\mathcal{C}_2$ 的切線過 $P$，則 $XY\in \mathfrak{p}_{\mathcal{C}_1,\mathcal{C}_2}(\mathcal{C})$。
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+令 $\ell=XY$，$\ell$ 與 $\mathcal{C}_1,\mathcal{C}_2$ 分別再交於 $X',Y'$。令 $\ell_X,\ell_{X'}$ 為 $X,X'$ 分別對 $\mathcal{C}_1$ 的切線，$\ell_Y,\ell_{Y'}$ 為 $Y,Y'$ 分別對 $\mathcal{C}_2$ 的切線。定義
+$$\ell_X\cap \ell_Y=P,\quad \ell_X\cap \ell_{Y'}=Q,\quad \ell_{X'}\cap \ell_{Y'}=R,\quad \ell_{X'}\cap \ell_{Y}=S,\quad \ell_X\cap \ell_{X'}=U_1,\quad \ell_Y\cap \ell_{Y'}=U_2$$
+令 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 交於 $W_1,W_2,W_3,W_4$。對 $\mathcal{C}_1$ 上的四點 $X,X,X',X'$ 及直線 $W_1W_2$ 使用 DIT，
+$$(W_1,W_2),(\ell\cap W_1W_2,\ell\cap W_1W_2), (\ell_X\cap W_1W_2,\ell_{X'}\cap W_1W_2)$$
+為對合，同理 $(\ell_Y\cap W_1W_2,\ell_{Y'}\cap W_1W_2)$ 也在這個對合中。對四點 $PQRS$ 及直線 $\ell$ 使用 DIT 可知 $PQRSW_1W_2$ 共錐線，同理 $W_3,W_4$ 也在這條錐線上，故 $P,Q,R,S\in \mathcal{C}$。
+
+令 $ABC$ 為 $W_1W_2W_3W_4$ 的西瓦三角形，則 $ABC$ 關於 $\mathcal{C}_1,\mathcal{C}_2,\mathcal{C}$ 自共軛，且以 $ABC$ 為基底三角形時，$\mathfrak{p}_{\mathcal{C}_i}=U_i\times\ell$（$i=1,2$）。由 Brocard 定理，$U_1,U_2$ 關於 $\mathcal{C}$ 共軛。令 $U$ 為等共軛 $U_1\times U_2$ 的不動點，則 $U\in \mathcal{C}$。定義 $\mathfrak{p}_\mathcal{G}=U\times \ell$，則 $\mathfrak{p}_{\mathcal{G}}(\ell)=U\in \mathcal{C}$，由 @thm-existsfourconic 的證明，$\ell\in \mathfrak{p}_{\mathcal{C}_1,\mathcal{C}_2}(\mathcal{C})$。
+:::
+
+這給了一個 $\mathfrak{p}_{\mathcal{C}_1,\mathcal{C}_2}(\mathcal{C})$ 的構造，且不依賴於其他錐線的選取。
+
+:::{#lem-conicpolarexchangeponcelet}
+假設 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 交於四相異點，且滿足 $\mathfrak{p}_{\mathcal{C}_1}(\mathcal{C}_2)=\mathfrak{p}_{\mathcal{C}_2}(\mathcal{C}_1)$，則存在一三角形 $UVW$ 使得 $\mathcal{C}_1$ 通過 $U,V,W$ 且 $\mathcal{C}_2$ 為 $UVW$ 的內切錐線（$\mathcal{C}_1,\mathcal{C}_2$ 交換也存在）。
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+令 $ABC$ 為 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 的自共軛三角形。令 $\ell$ 為 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 的公切線，且 $\ell$ 分別切 $\mathcal{C}_1,\mathcal{C}_2$ 於 $Q,R$，$\ell$ 的三線性極點為 $P$。令 $\mathcal{C}_3=\mathfrak{p}_{\mathcal{C}_1}(\mathcal{C}_2)=\mathfrak{p}_{\mathcal{C}_2}(\mathcal{C}_1)$，則由 @lem-conicpolar，
+$$\mathfrak{p}_{\mathcal{C}_3}=\mathfrak{p}_{\mathcal{C}_1}\circ \mathfrak{p}_{\mathcal{C}_2}\circ \mathfrak{p}_{\mathcal{C}_1}=\mathfrak{p}_{\mathcal{C}_2}\circ \mathfrak{p}_{\mathcal{C}_1}\circ \mathfrak{p}_{\mathcal{C}_2}$$
+因為 $\mathfrak{p}_{\mathcal{C}_1}=\ell\times Q,\,\mathfrak{p}_{\mathcal{C}_2}=\ell\times R$，代入上式可知 $Q\times Q\times Q=R\times R\times R$，且 $QR$ 不通過 $ABC$ 三頂點。在 $Q$-座標下，$Q=(1:1:1)$，$R$ 只可能是 $(1:\zeta_3^1:\zeta_3^2)$ 或 $(1:\zeta_3^2:\zeta_3^1)$，其中 $\zeta_3=e^{\frac{2\pi i}3}$ 為三次單位根，故 $R$ 在 $Q$ 的三線性極線上，同理 $Q$ 亦在 $R$ 的三線性極線上。由 @lem-thirdrootofunitypoints，$P,Q,R$ 其中一點的三線性極線通過另外兩點。
+
+注意到 $\mathfrak{p}_{\mathcal{C}_1}=\ell\times Q=P\times PR$（取三線性極點/線），故 $P\in \mathcal{C}_1$，同理 $P$ 為 $\mathcal{C}_1,\mathcal{C}_2$ 的交點。視 $P\in \mathcal{C}_1$，$P$ 對 $\mathcal{C}_2$ 的兩切線皆為 $PQ$，故皆再交 $\mathcal{C}_1$ 於 $Q$，且 $Q$ 對 $\mathcal{C}_1$ 的切線（也就是 $QQ=\ell$）切 $\mathcal{C}_2$，由 Poncelet 閉合定理可知存在三角形 $UVW$。
+:::
+
+注意到 $\mathcal{C}_1=\mathfrak{p}_{\mathcal{C}_2}(\mathcal{C}_3)=\mathfrak{p}_{\mathcal{C}_3}(\mathcal{C}_2)$，所以 $\mathcal{C}_1,\,\mathcal{C}_2,\,\mathcal{C}_3$ 三個錐線的關係是對稱的。
+
+:::{.unnumbered-env}
+**Remark.**
+一般來說，若 $\mathfrak{p}_{\mathcal{C}_1}(\mathcal{C}_2)=\mathfrak{p}_{\mathcal{C}_2}(\mathcal{C}_1)$，則 $\mathfrak{p}_{\mathcal{C}_1}\circ\mathfrak{p}_{\mathcal{C}_2}$ 的不動點集為三點或是一點一線（由 Jordan form 可看出），當不動點集為一點一線時，$\mathcal{C}_1$ 與 $\mathcal{C}_2$ 切於兩相異點，此時 @lem-conicpolarexchangeponcelet 的敘述是錯的。
+:::
+
+:::{.unnumbered-env}
+**Example.**
+給定三角形 $ABC$，令 $\mathcal{C}_1$ 為一 $ABC$ 的外接錐線，且 $P\in \mathcal{C}_1$，$\mathcal{C}_2$ 為 $P$ 關於 $ABC$ 的內切錐線，則 $\mathfrak{p}_{\mathcal{C}_1}(\mathcal{C}_2)=\mathfrak{p}_{\mathcal{C}_2}(\mathcal{C}_1)$。（令 $\rho=\mathfrak{p}_{\mathcal{C}_1}\circ\mathfrak{p}_{\mathcal{C}_2}$，則這等價證明 $\rho^3$ 為恆同變換。令 $P$ 的西瓦三角形為 $P_aP_bP_c$，由 Brocard 定理，$P_aP_bP_c$ 為關於 $\mathcal{C}_1$ 的自共軛三角形，$\rho(A)=P_a$，$\rho^2(A)=\mathfrak{p}_{\mathcal{C}_1}(BC)$，且
+$$(\mathfrak{p}_{\mathcal{C}_1}(BC),\mathfrak{p}_{\mathcal{C}_1}(AP);P_b,P_c)\mathop{=}\limits^{\mathfrak{p}_{\mathcal{C}_1}}(BC,AP;P_aP_c,P_aP_b)=-1$$
+故 $\rho^3(A)=A$。同理可知對於 $X=A,P_b,P_c,P_a$，$\rho^3(X)=X$，故 $\rho^3$ 為恆同變換。）
 :::
