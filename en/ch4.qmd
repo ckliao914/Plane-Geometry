@@ -695,7 +695,7 @@ $$
 :::
 
 :::{#thm-axisconcurrentdual}
-給定錐線 $\mathcal{C}_a,\mathcal{C}_b,\mathcal{C}_c$。令 $\mathcal{C}_b,\mathcal{C}_c$ 交於相異的 $A_i$，$\mathcal{C}_c,\mathcal{C}_a$ 交於相異的 $B_i$，$\mathcal{C}_a,\mathcal{C}_b$ 交於相異的 $C_i$。假設 $A_1A_2,\,B_1B_2,\,C_1C_2$ 共點 $P$。對於 $\mathcal{C}_b$ 與 $\mathcal{C}_c$，一對軸 $A_1A_2$ 與 $A_3A_4$ 對應到一對樞 $S_a,T_a$。對稱地定義 $S_b,T_b,S_c,T_c$，則 $(S_a,T_a)(S_b,T_b)(S_c,T_c)$ 為完全四線形。故三軸共點會等價三樞共線，這個命題是自對偶的。
+Let $\mathcal{C}_a,\mathcal{C}_b,\mathcal{C}_c$ be conics. Assume that $\mathcal{C}_b,\mathcal{C}_c$ intersect at distinct points $A_i$, $\mathcal{C}_c,\mathcal{C}_a$ intersect at distinct points $B_i$, and $\mathcal{C}_a,\mathcal{C}_b$ intersect at distinct points $C_i$ (where $i=1,2,3,4$). Suppose that $A_1A_2,\,B_1B_2,\,C_1C_2$ are concurrent at $P$. For $\mathcal{C}_b$ and $\mathcal{C}_c$, the pair of axes $(A_1A_2,A_3A_4)$ corresponds to the pair of pivots $(S_a,T_a)$. Similarly, define $S_b,T_b,S_c,T_c$, then $(S_a,T_a)(S_b,T_b)(S_c,T_c)$ is a complete quadrilateral. We conclude that, three axes being concurrent is equivalent to three pivots being collinear, i.e. this theorem is self-dual.
 :::
 
 :::{.callout-note collapse="true" icon="false"}
@@ -713,16 +713,18 @@ $$B_1(\mathfrak{p}_{\mathcal{C}_a}(B_1B_2),\mathfrak{p}_{\mathcal{C}_a}(C_1C_2);
 
 :::{.unnumbered-env}
 **Remark**
-Monge 定理是 @thm-axisconcurrentdual 的特例（由三錐線定理，三對軸共點）。
+Monge theorem is a special case of @thm-axisconcurrentdual (by three conic theorem, the three opposite axes are concurrent).
 :::
 
 :::{#lem-foci-axes-concurrent}
-若三錐線 $\mathcal{C}_1,\mathcal{C}_2,\,\mathcal{C}_3$ 滿足 $F_2,F_3$ 是 $\mathcal{C}_1$ 的一對焦點，$F_3,F_1$ 是 $\mathcal{C}_2$ 的一對焦點，$F_1,F_2$ 是 $\mathcal{C}_3$ 的一對焦點，則存在 $\mathcal{C}_2,\,\mathcal{C}_3$ 的一軸 $\ell_{23}$，$\mathcal{C}_3,\,\mathcal{C}_1$ 的一軸 $\ell_{31}$，$\mathcal{C}_1,\,\mathcal{C}_2$ 的一軸 $\ell_{12}$，使這三軸共點。
+Let $\mathcal{C}_1,\mathcal{C}_2,\,\mathcal{C}_3$ be three conics. Suppose that $F_2,F_3$ is a pair of foci of $\mathcal{C}_1$, $F_3,F_1$ is a pair of foci of $\mathcal{C}_2$, and $F_1,F_2$ is a pair of foci of $\mathcal{C}_3$. There exist an axis $\ell_{23}$ of $\mathcal{C}_2,\,\mathcal{C}_3$, an axis $\ell_{31}$ of $\mathcal{C}_3,\,\mathcal{C}_1$, and an axis $\ell_{12}$ of $\mathcal{C}_1,\,\mathcal{C}_2$ such that the three axes are concurrent.
 :::
 
 :::{.callout-note collapse="true" icon="false"}
 ## Proof
-注意到 $F_1\infty_+,F_1\infty_-$ 為 $\mathcal{C}_2,\mathcal{C}_3$ 的公切線，類似地兩兩錐線有公切線
-$$F_1\infty_+,F_1\infty_-,F_2\infty_+,F_2\infty_-,F_3\infty_+,F_3\infty_-$$
-這六線共退化錐點 $\mathbb{L}_{\infty_+}\cup\mathbb{L}_{\infty_-}$，由 @lem-axisconcurrentsym，這等價三錐線有某三樞共線，再由 @lem-axisconcurrentdual，等價三錐線有某三軸共點。
+Note that $F_1\infty_+,F_1\infty_-$ are two common tangents of $\mathcal{C}_2,\mathcal{C}_3$. Similarly, the lines
+$$
+F_1\infty_+,F_1\infty_-,F_2\infty_+,F_2\infty_-,F_3\infty_+,F_3\infty_-
+$$
+are two common tangents of each pair of conics among $\mathcal{C}_1,\mathcal{C}_2,\mathcal{C}_3$. These six lines are on the same degenerate dual conic $\mathbb{L}_{\infty_+}\cup\mathbb{L}_{\infty_-}$. From @lem-axisconcurrentsym, this is equivalent to three pivots of the three conics are collinear. From @thm-axisconcurrentdual, we conclude that three axes are concurrent.
 :::
