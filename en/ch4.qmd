@@ -266,7 +266,7 @@ As in case (4), we can generalize the concept of isoconjugations to isoconjugati
 
 :::{.unnumbered-env}
 **Definition**
-Define the (point) isoconjugation with respect to the two conics $\mathcal{C}_1$ and $\mathcal{C}_2$ as
+Define the (point-)isoconjugation with respect to the two conics $\mathcal{C}_1$ and $\mathcal{C}_2$ as
 $$
 \psi(X)=\mathfrak{p}_{\mathcal{C}_1}(X)\cap \mathfrak{p}_{\mathcal{C}_2}(X)
 $$
@@ -274,7 +274,7 @@ Suppose that $P$ satisfies $\mathfrak{p}_{\mathcal{C}_1}(P)= \mathfrak{p}_{\math
 :::
 
 :::{#lem-conicisoconjugatelocus}
-Let $\psi$ be the (point) isoconjugation with respect to the two conics $\mathcal{C}_1$ and $\mathcal{C}_2$, and $\psi$ is not defined at finitely many points. Suppose that $\ell$ is a line such that $\mathfrak{p}_{\mathcal{C}_1}(\ell)\neq \mathfrak{p}_{\mathcal{C}_2}(\ell)$.
+Let $\psi$ be the (point-)isoconjugation with respect to the two conics $\mathcal{C}_1$ and $\mathcal{C}_2$, and $\psi$ is not defined at finitely many points. Suppose that $\ell$ is a line such that $\mathfrak{p}_{\mathcal{C}_1}(\ell)\neq \mathfrak{p}_{\mathcal{C}_2}(\ell)$.
 
 (1) If $\ell$ does not pass through any undefined point of $\psi$, then $\psi(\ell)$ is a conic.
 
@@ -544,4 +544,98 @@ $$
 \mathfrak{p}_{s\mathcal{C}_1+t\mathcal{C}_2}(P)=s\mathfrak{p}_{\mathcal{C}_1}(P)+t\mathfrak{p}_{\mathcal{C}_2}(P)
 $$
 This directly proves @thm-familyofconicisoconjugate and @thm-familyofconiccrossratio.
+:::
+
+
+## Relations Between Intersections and Common Tangents of Conics
+
+We defined the intersection of conics, and dually, we define the intersections of dual conics. Namely, given two conics, there exists four lines tangent to the two conics, called the **common tangents**. In this way, we may define pencils of dual conics and the line-isoconjugations with respect to them. Likewise, we define the cross ratio on pencils of dual conics.
+
+:::{.unnumbered-env}
+**Example**
+Given a complete quadrilateral $(A,C)(B,D)(E,F)$, then the line-isoconjugate of $\ell_\infty$ with respective to this complete quadrilateral is the locus of the centers of all conics that is tangent to the four sides, i.e. the line passing through the midpoints of $AC,BD,EF$. This line is called the **Newton Line** of the complete quadrilateral.
+:::
+
+:::{#lem-bigbrianchon}
+If $\mathcal{C}$ and the complete quadrilateral $(A,C)(B,D)(E,F)$ are tangent, and let $P,Q,R,S$ be the tangency points on $AB,BC,CD,DA$, then the cevian triangle of $PQRS$ is the triangle formed by $AC,BD,EF$.
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+By Brianchon theorem, $PR\cap QS=AC\cap BD$, and the rest are similar.
+:::
+
+:::{#lem-eighttangents}
+兩錐線 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 的四條公切線與 $\mathcal{C}_1,\,\mathcal{C}_2$ 的八個切點共錐線。對偶的，兩錐線的四個交點作的八條切線切同一錐線。
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+考慮四條公切線所組成的完全四線形 $(A,C)(B,D)(E,F)$，則由 @lem-bigbrianchon，$\mathcal{C}_1$ 上的四個切點之西瓦三角形為 $AC$，$BD$，$EF$ 形成的三角形。同理可知 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 的四個切點之西瓦三角形相同，由八點錐線可知八個切點共錐線。
+:::
+
+:::{.unnumbered-env}
+**Definition**
+給定兩錐線 $\mathcal{C}_1$，$\mathcal{C}_2$，若兩錐線的其中兩個交點為 $A,B$（不必相異），稱直線 $AB$ 為 $\mathcal{C}_1$，$\mathcal{C}_2$ 的軸。若另外兩個交點為 $C,D$，則稱直線 $CD$ 為 $AB$ 的對軸（@lem-restintersect 有對軸的構造方法）。對偶的，若點 $P$ 對 $\mathcal{C}_1$，$\mathcal{C}_2$ 的兩切線相同，也就是 $P$ 是兩公切線的交點，稱 $P$ 是 $\mathcal{C}_1$，$\mathcal{C}_2$ 的樞。兩錐線會有三對軸與三對樞。
+:::
+
+:::{.unnumbered-env}
+**Definition**
+若錐線 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 交於相異四點 $PQRS$，$k,\ell,m,n$ 為四條 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 的公切線。考慮射影變換
+$$\rho(X)=\mathfrak{p}_{\mathcal{C}_1}(\mathfrak{p}_{\mathcal{C}_2}(X))$$
+的不動點，就是完全四點形 $PQRS$ 的西瓦三角形頂點；而對偶的，$\rho$ 的不動線就是完全四線形 $(k,\ell,m,n)$ 的三條對角線。三個不動點與三條不動線所形成的三角形是相同的，故如此定義了三組對軸與三組對樞的對應關係。
+:::
+
+:::{.unnumbered-env}
+**Example**
+若 $k\cap \ell$ 與 $m\cap n$ 連線是 $PR\cap QS$ 的對應邊，那一對軸 $PR$ 與 $QS$ 對應到一對樞 $k\cap\ell$ 與 $m\cap n$。注意到 $PR\cap QS$ 對兩錐線的極線都是 $k\cap \ell$ 與 $m\cap n$ 連線，所以也可以透過配極定義交點次數大於一的兩錐線其三對軸與三對樞間的對應關係。
+:::
+
+:::{#lem-perspectiveviacommontangent}
+令錐線 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 交於相異四點 $P,Q,R,S$，$k,\ell,m,n$ 為四條 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 的公切線，且對樞 $k\cap\ell$ 與 $m\cap n$ 對應對軸 $PQ$ 與 $RS$。
+
+1. 若 $k$ 切 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 於 $A_1,A_2$，$\ell$ 切 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 於 $B_1,B_2$，則 $A_1B_1,\, A_2B_2,\, PQ, \,RS\,\text{共點}$，且有 $(A_1B_1,A_2B_2;PQ,RS)=-1$ 調和。
+2. 存在一透視變換 $\rho$ 使透視點為 $k\cap \ell$，透視軸為 $PQ$，且 $\rho(\mathcal{C}_1)=\mathcal{C}_2$。
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+令 $A_1B_1\cap A_2B_2=U$，$k\cap\ell=T$，則 $U$ 對 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 的極線皆為 $TU$ 對 $k|\ell$ 的調和共軛，且 $PQ\cap RS$ 對兩錐線的極線也皆通過 $T,\,m\cap n$，所以 $U=PQ\cap RS$。
+
+令 $A_1P,\,A_1Q$ 再交 $\mathcal{C}_2$ 於 $X,Y$，由 @lem-restintersect 可知 $XY,\,k,\,RS$ 共點。對 $\mathcal{C}_2$ 上的四點 $P,Q,X,Y$ 及直線 $k$ 使用 DIT，有 $(A_2,A_2),(A_1,A_1),(PQ\cap k,XY\cap k)$ 為對合，也就是 $PQ\cap k$ 對 $A_1|A_2$ 的調和共軛為 $XY\cap k=RS\cap k$，這證明了 (1)。
+
+因為三線 $A_1B_1$，$A_2B_2$，$PQ$ 共點，令 $(A_1, A_2; T, PQ\cap k)=(B_1,B_2;T, PQ\cap \ell)=c$，並令 $\rho(X)$ 在 $XT$ 上滿足 $(X,\rho(X);T,PQ\cap XT)=c$，由 @lem-perspectivefix，$\rho$ 為透視變換，且滿足 $\rho(A_1)=A_2,\,\rho(B_1)=B_2$，故 $\rho$ 即為 (2) 的所求。
+:::
+
+:::{.unnumbered-env}
+**Remark**
+令錐線 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 的一對樞 $k\cap\ell$ 與 $m\cap n$ 對應一對軸 $PQ$ 與 $RS$。若 $\rho$ 為以 $PQ$ 為透視軸使 $\rho(\mathcal{C}_1)=\mathcal{C}_2$ 的透視變換，則 $\rho$ 的透視點在直線 $\mathfrak{p}_{\mathcal{C}_1}(PQ)\mathfrak{p}_{\mathcal{C}_2}(PQ)$ 上，故透視點為 $k\cap \ell$ 或 $m\cap n$（因為只能是兩錐線的樞）。由 @lem-perspectiveviacommontangent 這兩種情形都存在。
+:::
+
+這可以推出 Monge 定理。
+
+:::{#thm-monge}
+## Monge
+$\mathcal{C}_1,\mathcal{C}_2,\mathcal{C}_3$ 有兩共同交點 $P,Q$。對於 $\mathcal{C}_2$ 與 $\mathcal{C}_3$，$PQ$ 與其對軸對應到 $k_{23}\cap\ell_{23}$ 與 $m_{23}\cap n_{23}$ 這組對樞（$k_{23},\ell_{23},m_{23},n_{23}$ 為 $\mathcal{C}_2,\mathcal{C}_3$ 的四公切線），令
+$$k_{23}\cap\ell_{23}=T_{23},\,m_{23}\cap n_{23}=T'_{23}$$
+類似的定義 $T_{31},T_{31}'$ 與 $T_{12}, T_{12}'$。則 $T_{31}T_{12}$ 會經過 $T_{23}$ 或是 $T_{23}'$ 其中一個點。同樣的會有四組共線，也就是 $(T_{23},T_{23}')(T_{31},T_{31}')(T_{12},T_{12}')$ 為完全四線形。
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+由 @lem-perspectiveviacommontangent，令 $\rho_{31}$ 為透視變換使透視軸為 $PQ$，透視點為 $T_{31}$，且 $\rho_{31}(\mathcal{C}_3)=\mathcal{C}_1$；$\rho_{12}$ 為透視變換使透視軸為 $PQ$，透視點為 $T_{12}$，且 $\rho_{12}(\mathcal{C}_1)=\mathcal{C}_2$。考慮 $\rho=\rho_{12}\circ\rho_{31}$，則 $\rho$ 為一透視軸是 $PQ$ 的透視變換滿足 $\rho(\mathcal{C}_3)=\mathcal{C}_2$，故 $\rho$ 的透視點為 $T_{23}$ 或 $T_{23}'$。因為直線 $T_{31}T_{12}$ 為 $\rho$ 的不動線，故 $\rho$ 的透視點 $T_{23}$ 或 $T_{23}'$ 在 $T_{31}T_{12}$ 上。
+:::
+
+:::{.unnumbered-env}
+**Remark**
+使用 Monge 定理時，比較好的做法還是把 $\rho_{31}$ 與 $\rho_{12}$ 寫出來並找到 $\rho_{12}\circ\rho_{31}$ 的透視點才會確切知道是哪三點共線。
+:::
+
+考慮 Monge 定理的對偶，可知若 $\mathcal{C}_1,\mathcal{C}_2,\mathcal{C}_3$ 有一個共同的樞 $P$，$P$ 把 $\mathcal{C}_2$ 與 $\mathcal{C}_3$ 的軸分為 $\ell_{23}$，$\ell'_{23}$，類似的定義其他兩兩錐線的軸，則
+$$\ell_{12}\cap \ell_{31}\in\ell_{23}\cup \ell'_{23}$$
+同樣的道理，會有其他三組共點。
+
+:::{.unnumbered-env}
+**Example**
+若 $F$ 為三個錐線 $\mathcal{C}_1,\,\mathcal{C}_2,\,\mathcal{C}_3$ 的共同焦點，則存在 $\mathcal{C}_2,\,\mathcal{C}_3$ 的一軸 $\ell_{23}$，$\mathcal{C}_3,\,\mathcal{C}_1$ 的一軸 $\ell_{31}$，$\mathcal{C}_1,\,\mathcal{C}_2$ 的一軸 $\ell_{12}$，使這三軸共點。
 :::
