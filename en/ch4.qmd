@@ -739,7 +739,7 @@ $$
 are two common tangents of each pair of conics among $\mathcal{C}_1,\mathcal{C}_2,\mathcal{C}_3$. These six lines are on the same degenerate dual conic $\mathbb{L}_{\infty_+}\cup\mathbb{L}_{\infty_-}$. From @lem-axisconcurrentsym, this is equivalent to the collinearity of three pivots of the three conics. From @thm-axisconcurrentdual, we conclude that there exist three concurrent axes.
 :::
 
-## Loci of Conics Under Polar Transformation
+## Loci of Conics Under Polar Transformations
 
 :::{#lem-conicpolar}
 Let $\mathcal{C}$, $\mathcal{C}_1$ be conics, and let $\mathfrak{p}_\mathcal{C}(\mathcal{C}_1)=\mathcal{C}_2$.
