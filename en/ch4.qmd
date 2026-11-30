@@ -566,36 +566,39 @@ By Brianchon theorem, $PR\cap QS=AC\cap BD$, and the rest are similar.
 :::
 
 :::{#lem-eighttangents}
-兩錐線 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 的四條公切線與 $\mathcal{C}_1,\,\mathcal{C}_2$ 的八個切點共錐線。對偶的，兩錐線的四個交點作的八條切線切同一錐線。
+The eight tangency points of the four common tangents of the conics $\mathcal{C}_1$ and $\mathcal{C}_2$ are conconic. Dually, the eight tangent lines at the four intersections of two conics are tangent to the same conic.
 :::
 
 :::{.callout-note collapse="true" icon="false"}
 ## Proof
-考慮四條公切線所組成的完全四線形 $(A,C)(B,D)(E,F)$，則由 @lem-bigbrianchon，$\mathcal{C}_1$ 上的四個切點之西瓦三角形為 $AC$，$BD$，$EF$ 形成的三角形。同理可知 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 的四個切點之西瓦三角形相同，由八點錐線可知八個切點共錐線。
+Consider the complete quadrilateral $(A,C)(B,D)(E,F)$ formed by the four common tangents. By @lem-bigbrianchon, the cevian triangle of the quadrangle formed by the four tangency points on $\mathcal{C}_1$ is the triangle formed by $AC,BD,EF$. Similarly, the cevian triangle of the four tangency points on $\mathcal{C}_1$ coincides with that of $\mathcal{C}_2$, so this follows from the eight-point conic.
 :::
 
 :::{.unnumbered-env}
 **Definition**
-給定兩錐線 $\mathcal{C}_1$，$\mathcal{C}_2$，若兩錐線的其中兩個交點為 $A,B$（不必相異），稱直線 $AB$ 為 $\mathcal{C}_1$，$\mathcal{C}_2$ 的軸。若另外兩個交點為 $C,D$，則稱直線 $CD$ 為 $AB$ 的對軸（@lem-restintersect 有對軸的構造方法）。對偶的，若點 $P$ 對 $\mathcal{C}_1$，$\mathcal{C}_2$ 的兩切線相同，也就是 $P$ 是兩公切線的交點，稱 $P$ 是 $\mathcal{C}_1$，$\mathcal{C}_2$ 的樞。兩錐線會有三對軸與三對樞。
+Let $\mathcal{C}_1$, $\mathcal{C}_2$ be two conics, and let $A,B$ be two of their intersections (not necessarily distinct). We say $AB$ is an **axis** of $\mathcal{C}_1,\mathcal{C}_2$. Suppose that the other two intersections are $C,D$, then $CD$ is said to be the **opposite axis** of $AB$ (@lem-restintersect gives a construction of the opposite axis). Dually, suppose that the two tangents of $P$ to $\mathcal{C}_1$ and $\mathcal{C}_2$ are the same, i.e. $P$ is the intersection of two common tangents, then $P$ is said to be a **pivot**. There are three pairs of opposite axes and three pairs of opposite pivots of two conics.
 :::
 
 :::{.unnumbered-env}
 **Definition**
-若錐線 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 交於相異四點 $PQRS$，$k,\ell,m,n$ 為四條 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 的公切線。考慮射影變換
-$$\rho(X)=\mathfrak{p}_{\mathcal{C}_1}(\mathfrak{p}_{\mathcal{C}_2}(X))$$
-的不動點，就是完全四點形 $PQRS$ 的西瓦三角形頂點；而對偶的，$\rho$ 的不動線就是完全四線形 $(k,\ell,m,n)$ 的三條對角線。三個不動點與三條不動線所形成的三角形是相同的，故如此定義了三組對軸與三組對樞的對應關係。
+Suppose that conics $\mathcal{C}_1$ and $\mathcal{C}_2$ intersect at $P,Q,R,S$, and $k,\ell,m,n$ are the common tangents of $\mathcal{C}_1$ and $\mathcal{C}_2$. Consider the fixed points projective transformation
+$$
+\rho(X)=\mathfrak{p}_{\mathcal{C}_1}(\mathfrak{p}_{\mathcal{C}_2}(X))
+$$
+That is, the vertices of the cevian triangle of $PQRS$. Dually, the fixed lines of $\rho$ is the three diagonals of the complete quadrilateral $(k,\ell,m,n)$. Since the triangle formed by the three fixed points coincides with that formed by the three fixed lines, this establishes the correspondence between the three pairs of opposite axes and three pairs of opposite pivots of two conics.
 :::
 
 :::{.unnumbered-env}
 **Example**
-若 $k\cap \ell$ 與 $m\cap n$ 連線是 $PR\cap QS$ 的對應邊，那一對軸 $PR$ 與 $QS$ 對應到一對樞 $k\cap\ell$ 與 $m\cap n$。注意到 $PR\cap QS$ 對兩錐線的極線都是 $k\cap \ell$ 與 $m\cap n$ 連線，所以也可以透過配極定義交點次數大於一的兩錐線其三對軸與三對樞間的對應關係。
+Suppose that the line connecting $k\cap \ell$ and $m\cap n$ is the side corresponding to $PR\cap QS$, then the pair $(PR,QS)$ of opposite axes corresponds to the pair $(k\cap\ell,m\cap n)$ of opposite pivots. Note that the polar of $PR\cap QS$ with respect to both conics is the line connecting $k\cap \ell$ and $m\cap n$. In particluar, we may define the correspondence of opposite axes and opposite pivots by polarity, and this definition extends to the case when the conics are tangent.
 :::
 
 :::{#lem-perspectiveviacommontangent}
-令錐線 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 交於相異四點 $P,Q,R,S$，$k,\ell,m,n$ 為四條 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 的公切線，且對樞 $k\cap\ell$ 與 $m\cap n$ 對應對軸 $PQ$ 與 $RS$。
+Let $\mathcal{C}_1$ and $\mathcal{C}_2$ intersect at four distinct points $P,Q,R,S$, and let $k,\ell,m,n$ be the four common tangents of $\mathcal{C}_1$ and $\mathcal{C}_2$. Moreover, assume that the pair $(k\cap\ell,m\cap n)$ of pivots corresponds to the pair $(PQ,RS)$ of axes.
 
-1. 若 $k$ 切 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 於 $A_1,A_2$，$\ell$ 切 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 於 $B_1,B_2$，則 $A_1B_1,\, A_2B_2,\, PQ, \,RS\,\text{共點}$，且有 $(A_1B_1,A_2B_2;PQ,RS)=-1$ 調和。
-2. 存在一透視變換 $\rho$ 使透視點為 $k\cap \ell$，透視軸為 $PQ$，且 $\rho(\mathcal{C}_1)=\mathcal{C}_2$。
+(1) Suppose that $k$ is tangent to $\mathcal{C}_1$ and $\mathcal{C}_2$ at $A_1,A_2$, respectively, and $\ell$ is tangent $\mathcal{C}_1$ and $\mathcal{C}_2$ at $B_1,B_2$, respectively. The four lines $A_1B_1,\, A_2B_2,\, PQ, \,RS$ are concurrent, and $(A_1B_1,A_2B_2;PQ,RS)=-1$.
+
+(2) There exists a perspective transformation $\rho$ with perspector $k\cap \ell$ and perspectrix $PQ$, and $\rho(\mathcal{C}_1)=\mathcal{C}_2$.
 :::
 
 :::{.callout-note collapse="true" icon="false"}
