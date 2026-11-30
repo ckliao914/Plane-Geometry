@@ -654,3 +654,75 @@ and similarly, we have three other concurrent triples.
 **Example**
 Suppose that $F$ is a common focus of $\mathcal{C}_1,\,\mathcal{C}_2,\,\mathcal{C}_3$. There exist an axis $\ell_{23}$ of $\mathcal{C}_2,\,\mathcal{C}_3$, an axis $\ell_{31}$ of $\mathcal{C}_3,\,\mathcal{C}_1$, and an axis $\ell_{12}$ of $\mathcal{C}_1,\,\mathcal{C}_2$ such that the three axes are concurrent.
 :::
+
+## The General Case of Concurrent Axes
+
+:::{#lem-axisconcurrentsym}
+Let $\mathcal{C}_a,\mathcal{C}_b,\mathcal{C}_c$ be three conics. Let $\mathcal{C}_b,\mathcal{C}_c$ intersect at distinct points $A_1,A_2,A_3,A_4$, and anologously, $\mathcal{C}_c,\mathcal{C}_a$ intersect at distinct points $B_i$, $\mathcal{C}_a,\mathcal{C}_b$ intersect $C_i$ ($i=1,2,3,4$). The following are equivalent.
+
+(1) The three axes $A_1A_2,\,B_1B_2,\,C_1C_2$ are concurrent.
+
+(2) The points $A_3,\,A_4,\,B_1,\,B_2,\,C_1,\,C_2$ are conconic.
+
+By symmetry, this is equivalent to $A_3A_4,\,B_3B_4,\,C_1C_2$ being concurrent (and also the concurrency of two other triples).
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+Suppose that $A_3,A_4,B_1,B_2,C_1C_2$ lie on the conic $\mathcal{C}'$. Apply the three conic theorem to $\mathcal{C}',\,\mathcal{C}_b,\,\mathcal{C}_c$ (they all pass through $A_3,\,A_4$), this is equivalent to $A_1A_2,\,B_1B_2,\,C_1C_2$ being concurrent.
+:::
+
+:::{.unnumbered-env}
+**Remark**
+We require $A_1A_2, B_1B_2,C_1C_2$ to be three distinct lines, otherwise this may be wrong.
+:::
+
+:::{#lem-axisconcurrentcarnot}
+Given points $A_1,\,A_2,\,B_1,\,B_2,\,C_1,\,C_2$ such that $A_1A_2,B_1B_2,C_1C_2$ are concurrent at $P$. Let $\mathcal{C}_A$ be a conic passing through $B_1,\,B_2,\,C_1,\,C_2$, and $\mathfrak{p}_{\mathcal{C}_A}(P)$ intersect $\mathcal{C}_A$ at $Q_A,R_A$. We analogously consider the conics $\mathcal{C}_B,\,\mathcal{C}_C$ and define the points $Q_B,\,R_B,\,Q_C,\,R_C$, then the six points $Q_A,\,R_A,\,Q_B,\,R_B,\,Q_C,\,R_C$ are conconic.
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+Set $\mathfrak{p}_{\mathcal{C}_A}(P)=\ell_A$. Note that $\ell_A$ is the line connecting $B_1C_1\cap B_2C_2,\,B_1C_2\cap B_2C_1$, which does not depend on the choice $\mathcal{C}_A$. We analogously define $\ell_B,\,\ell_C$, and let the triangle formed by $\ell_A,\,\ell_B,\,\ell_C$ be $ABC$, then $A$ is the harmonic conjugate of $P$ with respect to $A_1|A_2$. As $\mathcal{C}_A$ varies, 
+$$
+f_A:\ell_A\to \ell_A,\,Q_A\mapsto R_A
+$$ 
+is an involution such that $f_A(B)=C$, and the fixed points of $f_A$ are $B_1C_1\cap B_2C_2,\,B_1C_2\cap B_2C_1$. Define the involutions $f_B,\,f_C$ analoglously. By Carnot theorem (@thm-carnot and the subsequent remark), it suffices to show that $f_A,f_B,f_C$ defines an isoconjugation on $ABC$, i.e. the three pair of fixed points of $f_A,f_B,f_C$ form the three pairs of diagonals of some complete quadrilateral. This follows from the collinearity of the three points
+$$
+B_1C_1\cap B_2C_2,\,C_1A_1\cap C_2A_2,\,A_1B_1\cap A_2B_2
+$$
+(by Desargues theorem). We conclude that the six points $Q_A,R_A,Q_B,R_B,Q_C,R_C$ are conconic.
+:::
+
+:::{#thm-axisconcurrentdual}
+給定錐線 $\mathcal{C}_a,\mathcal{C}_b,\mathcal{C}_c$。令 $\mathcal{C}_b,\mathcal{C}_c$ 交於相異的 $A_i$，$\mathcal{C}_c,\mathcal{C}_a$ 交於相異的 $B_i$，$\mathcal{C}_a,\mathcal{C}_b$ 交於相異的 $C_i$。假設 $A_1A_2,\,B_1B_2,\,C_1C_2$ 共點 $P$。對於 $\mathcal{C}_b$ 與 $\mathcal{C}_c$，一對軸 $A_1A_2$ 與 $A_3A_4$ 對應到一對樞 $S_a,T_a$。對稱地定義 $S_b,T_b,S_c,T_c$，則 $(S_a,T_a)(S_b,T_b)(S_c,T_c)$ 為完全四線形。故三軸共點會等價三樞共線，這個命題是自對偶的。
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+令 $A=A_1A_2\cap A_3A_4$，$\ell_a=S_aT_a$，對稱地定義 $B,\,\ell_b,\,C,\,\ell_c$。由 @lem-axisconcurrentsym，有另外三組共點在 $P$ 關於 $ABC$ 的反西瓦三角形頂點。令 $g_a$ 為 $\mathbb{L}_A$ 上對 $(A_1A_2|A_3A_4)$ 的調和共軛，則 $g_a(AB)=AC$。注意到 $A$ 對 $\mathcal{C}_b$ 與 $\mathcal{C}_c$ 的極線皆為 $\ell_a$，考慮函數
+$$f_a:\ell_a\to \ell_a,\,X\mapsto \mathfrak{p}_{\mathcal{C}_c}(g_a(\mathfrak{p}_{\mathcal{C}_b}(X)))$$
+則由 Brocard 定理有 $(A_1A_3\cap A_2A_4,A_1A_4\cap A_2A_3)$ 為 $f_a$ 下的對合相互對（故 $f$ 為對合），且 $f_a(\ell_a\cap \ell_c)=\mathfrak{p}_{\mathcal{C}_c}(g_a(AC))=\ell_a\cap \ell_b$。由 @lem-perspectiveviacommontangent，$g_a(\mathfrak{p}_{\mathcal{C}_b}(S_a))=\mathfrak{p}_{\mathcal{C}_c}(S_a)$，也就是 $S_a$（$T_a$ 同理）為 $f_a$ 的不動點，故 $f_a$ 為對 $S_a|T_a$ 的調和共軛。對稱地定義 $f_b,f_c$。
+
+考慮 $\ell_a,\ell_b,\ell_c$ 構成的三角形 $A'B'C'$，則 $(S_a,T_a)(S_b,T_b)(S_c,T_c)$ 為完全四線形若且唯若 $f_a,f_b,f_c$ 在 $A'B'C'$ 上定義了一個等共軛，由 Carnot 定理（@lem-carnot），僅需證明 $X,f_a(X),Y,f_b(Y),Z,f_c(Z)$ 共錐線對於某組 $X\in \ell_a,Y\in \ell_b,Z\in \ell_c$ 的選取。考慮選取 $X=\mathfrak{p}_{\mathcal{C}_b}(A_1A_2)$，此時 $f_a(X)=\mathfrak{p}_{\mathcal{C}_c}(A_1A_2)$，對稱地取 $Y$ 與 $Z$，則要證明
+$$\mathfrak{p}_{\mathcal{C}_b}(A_1A_2),\,\mathfrak{p}_{\mathcal{C}_c}(A_1A_2),\,\mathfrak{p}_{\mathcal{C}_c}(B_1B_2),\,\mathfrak{p}_{\mathcal{C}_a}(B_1B_2),\,\mathfrak{p}_{\mathcal{C}_a}(C_1C_2),\,\mathfrak{p}_{\mathcal{C}_b}(C_1C_2)\text{ 共錐線}$$
+注意到 $B_1,\,B_2,\,C_1,\,C_2,\,\mathfrak{p}_{\mathcal{C}_a}(B_1B_2),\,\mathfrak{p}_{\mathcal{C}_a}(C_1C_2)$ 共錐線 $\mathcal{C}_A$，因為
+$$B_1(\mathfrak{p}_{\mathcal{C}_a}(B_1B_2),\mathfrak{p}_{\mathcal{C}_a}(C_1C_2);C_1,C_2)=-1=B_2(\mathfrak{p}_{\mathcal{C}_a}(B_1B_2),\mathfrak{p}_{\mathcal{C}_a}(C_1C_2);C_1,C_2)$$
+同理定義錐線 $\mathcal{C}_B,\,\mathcal{C}_C$。因為 $\mathfrak{p}_{\mathcal{C}_A}(P)$ 交 $\mathcal{C}_A$ 於 $\mathfrak{p}_{\mathcal{C}_a}(B_1B_2),\,\mathfrak{p}_{\mathcal{C}_a}(C_1C_2)$，同理由 @lem-axisconcurrentcarnot 可知 $\mathfrak{p}_{\mathcal{C}_b}(A_1A_2),\,\mathfrak{p}_{\mathcal{C}_c}(A_1A_2),\,\mathfrak{p}_{\mathcal{C}_c}(B_1B_2),\,\mathfrak{p}_{\mathcal{C}_a}(B_1B_2),\,\mathfrak{p}_{\mathcal{C}_a}(C_1C_2),\,\mathfrak{p}_{\mathcal{C}_b}(C_1C_2)$ 共錐線，這說明了 $(S_a,T_a)(S_b,T_b)(S_c,T_c)$ 為完全四線形。
+:::
+
+:::{.unnumbered-env}
+**Remark**
+Monge 定理是 @thm-axisconcurrentdual 的特例（由三錐線定理，三對軸共點）。
+:::
+
+:::{#lem-foci-axes-concurrent}
+若三錐線 $\mathcal{C}_1,\mathcal{C}_2,\,\mathcal{C}_3$ 滿足 $F_2,F_3$ 是 $\mathcal{C}_1$ 的一對焦點，$F_3,F_1$ 是 $\mathcal{C}_2$ 的一對焦點，$F_1,F_2$ 是 $\mathcal{C}_3$ 的一對焦點，則存在 $\mathcal{C}_2,\,\mathcal{C}_3$ 的一軸 $\ell_{23}$，$\mathcal{C}_3,\,\mathcal{C}_1$ 的一軸 $\ell_{31}$，$\mathcal{C}_1,\,\mathcal{C}_2$ 的一軸 $\ell_{12}$，使這三軸共點。
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+注意到 $F_1\infty_+,F_1\infty_-$ 為 $\mathcal{C}_2,\mathcal{C}_3$ 的公切線，類似地兩兩錐線有公切線
+$$F_1\infty_+,F_1\infty_-,F_2\infty_+,F_2\infty_-,F_3\infty_+,F_3\infty_-$$
+這六線共退化錐點 $\mathbb{L}_{\infty_+}\cup\mathbb{L}_{\infty_-}$，由 @lem-axisconcurrentsym，這等價三錐線有某三樞共線，再由 @lem-axisconcurrentdual，等價三錐線有某三軸共點。
+:::
