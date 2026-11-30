@@ -710,7 +710,7 @@ f_a(\ell_a\cap \ell_c)=\mathfrak{p}_{\mathcal{C}_c}(g_a(AC))=\ell_a\cap \ell_b
 $$
 By @lem-perspectiveviacommontangent, $g_a(\mathfrak{p}_{\mathcal{C}_b}(S_a))=\mathfrak{p}_{\mathcal{C}_c}(S_a)$, i.e. $S_a$ (and $T_a$ similarly) is a fixed point of $f_a$. We see that $f_a$ is the harmonic conjugation with respect to $S_a|T_a$. Define $f_b,f_c$ similarly.
 
-Consider the triangle $A'B'C'$ formed by $\ell_a,\ell_b,\ell_c$, then $(S_a,T_a)(S_b,T_b)(S_c,T_c)$ is a complete quadrilateral if and only if $f_a,f_b,f_c$ define an isoconjugation on $A'B'C'$, and by Carnot theorem (@lem-carnot), it suffices to show that $X,f_a(X),Y,f_b(Y),Z,f_c(Z)$ are conconic for some choices of points $X\in \ell_a,Y\in \ell_b,Z\in \ell_c$. Consider $X=\mathfrak{p}_{\mathcal{C}_b}(A_1A_2)$ and $Y,Z$ similarly. In this case, $f_a(X)=\mathfrak{p}_{\mathcal{C}_c}(A_1A_2)$. We have to show that
+Consider the triangle $A'B'C'$ formed by $\ell_a,\ell_b,\ell_c$, then $(S_a,T_a)(S_b,T_b)(S_c,T_c)$ is a complete quadrilateral if and only if $f_a,f_b,f_c$ define an isoconjugation on $A'B'C'$, and by Carnot theorem (@thm-carnot), it suffices to show that $X,f_a(X),Y,f_b(Y),Z,f_c(Z)$ are conconic for some choices of points $X\in \ell_a,Y\in \ell_b,Z\in \ell_c$. Consider $X=\mathfrak{p}_{\mathcal{C}_b}(A_1A_2)$ and $Y,Z$ similarly. In this case, $f_a(X)=\mathfrak{p}_{\mathcal{C}_c}(A_1A_2)$. We have to show that
 $$
 \mathfrak{p}_{\mathcal{C}_b}(A_1A_2),\,\mathfrak{p}_{\mathcal{C}_c}(A_1A_2),\,\mathfrak{p}_{\mathcal{C}_c}(B_1B_2),\,\mathfrak{p}_{\mathcal{C}_a}(B_1B_2),\,\mathfrak{p}_{\mathcal{C}_a}(C_1C_2),\,\mathfrak{p}_{\mathcal{C}_b}(C_1C_2)
 $$
@@ -723,7 +723,7 @@ Call this conic $\mathcal{C}_A$, and analogously define the conics $\mathcal{C}_
 
 :::{.unnumbered-env}
 **Remark**
-Monge theorem is a special case of @thm-axisconcurrentdual (by three conic theorem, the three opposite axes are concurrent).
+Monge theorem is a special case of @thm-axisconcurrentdual (by the three conic theorem, the three opposite axes are concurrent).
 :::
 
 :::{#lem-foci-axes-concurrent}
