@@ -21,7 +21,7 @@ This shows that $(X,Y),(\ell\cap AB,\ell\cap CD),(\ell\cap AC,\ell\cap BD)$ is a
 :::
 
 :::{.unnumbered-env}
-**Remark**
+**Remark.**
 From DIT, given points $A,B,C,D$ (no three of which are collinear) and a line $\ell$ not passing through $A,B,C,D$, the map
 $$
 g:\mathbb{P}_\ell\to\mathbb{P}_\ell,\,X\mapsto\ell\cap (ABCDX)
@@ -75,7 +75,7 @@ for $i=1,2$. Multiplying these for $i=1,2$ yields Carnot theorem.
 :::
 
 :::{.unnumbered-env}
-**Remark**
+**Remark.**
 The equality in Carnot theorem is equivalent to the existence of an isoconjugation $\varphi$ on $ABC$ such that
 $$
 \varphi(AA_1)=AA_2,\,\varphi(BB_1)=BB_2,\,\varphi(CC_1)=CC_2
@@ -86,7 +86,7 @@ We may take $\varphi$ to be the $(BB_1\cap CC_1,BB_2\cap CC_2)$-isoconjugation.
 From Carnot theorem and Ceva theorem, the vertices of two cevian triangles are conconic.
 
 :::{.unnumbered-env}
-**Definition**
+**Definition.**
 Let $P_aP_bP_c$ and $Q_aQ_bQ_c$ be the cevian triangles of points $P$ and $Q$ with respect to $ABC$, then the points
 $$
 P_a,\,P_b,\,P_c,\,Q_a,\,Q_b,\,Q_c
@@ -100,17 +100,17 @@ are conconic. This conic is called the **Carnot conic** (or **Cevian conic**) of
 In @thm-isoconjugate, we defined the $(P,Q)$-isoconjugation $\varphi$, denoted $\varphi=P\times Q$.
 
 :::{.unnumbered-env}
-**Remark**
+**Remark.**
 Let $\varphi$ be an isoconjugation on $ABC$. All points on side $BC$ (except for $B,C$) are sent to $A$ by $\varphi$, and $\varphi(A)$ is the entire line $BC$. This suggests that we should not consider the image of the vertices $A,B,C$ under isoconjugations when there is no additional structure (for instance, some lines or conics passing through the vertices).
 :::
 
 :::{.unnumbered-env}
-**Definition**
+**Definition.**
 Let $\varphi$ be an isoconjugation on $ABC$. A line $\ell$ passing through $A$ is sent to a line $\varphi(\ell)$ passing through $A$ by $\varphi$ (omitting the image of $A$ itself). We use the convention that $A\in \ell$ is sent to $\varphi(\ell)\cap BC\in \varphi(\ell)$ by $\varphi$. On the other hand, if a conic $\mathcal{C}$ passes through $A$, let $\ell$ be the tangent of $A$ to $\mathcal{C}$, and we use the convention that $A\in \mathcal{C}$ is sent to $\varphi(\ell)\cap BC\in\varphi(\mathcal{C})$ by $\varphi$.
 :::
 
 :::{.unnumbered-env}
-**Example**
+**Example.**
 Let $\varphi$ be an isoconjugation on $ABC$. Suppose that the tripolar of $P$ and $\varphi(P)$ are $\ell$ and $m$, respectively, then $\varphi(AP)=A\varphi(P)$. From harmonicity, $\varphi(A(\ell\cap BC))=A(m\cap BC)$.
 :::
 
@@ -134,14 +134,14 @@ Note that this is the tangent of $C$ to $\mathcal{C}$, so we similarly see that 
 :::
 
 :::{.unnumbered-env}
-**Example**
+**Example.**
 Let $\varphi=P\times P$. Suppose that $\ell$ is the tripolar of $P$, then $\varphi(\ell)$ is the circumconic of $P$.
 :::
 
 We may similarly prove the following example by Steiner conic.
 
 :::{.unnumbered-env}
-**Example**
+**Example.**
 A conic $\mathcal{C}$ passing through $B$, $C$ (but not through $A$) is sent to a conic through $B,C$ by an isoconjugation.
 :::
 
@@ -169,7 +169,7 @@ This shows that (1)$\implies$(2) and (3)$\implies$(4). From @lem-isoconjline, (2
 :::
 
 :::{.unnumbered-env}
-**Remark**
+**Remark.**
 Given an isoconjugation $\varphi$ on $ABC$, $P$ is on the tripolar of $\varphi(Q)$ if and only if $Q$ is on the tripolar of $\varphi(P)$. This may be regarded as the tripolar version of La Hire theorem. Define $\mathfrak{p}(X)$ to be the tripolar of $\varphi(X)$, then $\mathfrak{p}$ is a dual transformation such that $\mathfrak{p}^2$ is the identity, so $\mathfrak{p}$ is indeed a polar transformation by @polarequiv.
 :::
 
@@ -190,7 +190,7 @@ is an involution. A similar argument on the vertices $B$ and $C$ shows that $\va
 :::
 
 :::{.unnumbered-env}
-**Remark**
+**Remark.**
 In @lem-isoquadrilateral, if $A,X,Y$ are collinear, then $X\varphi(Y)\cap Y\varphi(X)$ is on $BC$.
 :::
 
@@ -245,7 +245,7 @@ Since $BX\mapsto B\varphi(X)$ is an involution, there are two fixed lines $\ell_
 This shows that isoconjugation is uniquely determined by the four fixed points: the cevian triangle of the four fixed points is the triangle where the isoconjugation is defined.
 
 :::{.unnumbered-env}
-**Definition**
+**Definition.**
 Let $P,Q,R,S$ be four points (no three of which are collinear) such that the cevian triangle of $PQRS$ is $ABC$. Define the isoconjugation of the complete quadrangle $PQRS$ to be the isoconjugation $\varphi$ on $ABC$ such that $\varphi(P)=P$.
 :::
 
@@ -286,7 +286,7 @@ Since $Q$ is on $\mathcal{G}$, $Q_A$ is also on $\mathcal{G}$ by La Hire theorem
 In other words, if two complete quadrangles share the same cevian triangles, then the eight vertices are conconic. Sometimes, the eight-point conic may degenerate into two lines.
 
 :::{.unnumbered-env}
-**Definition**
+**Definition.**
 We say that isoconjugations $\varphi_1,\varphi_2,\varphi_3$ on $ABC$ are collinear if for all $X$, the points $\varphi_1(X),\varphi_2(X),\varphi_3(X)$ are collinear.
 :::
 
@@ -306,47 +306,47 @@ Consider the family of isoconjugations $\varphi$ such that $\varphi,\varphi_1,\v
 :::
 
 :::{.unnumbered-env}
-**Definition**
+**Definition.**
 Given a point $P$ and a line $\ell$, $P\times X$ are collinear for all $X\in \ell$. Denote by $P\times \ell$ the collection of all such $P\times X$. From @cor-diagonalconic, $P\times \ell$ may be regarded as a polar transformation (such that the polar of $P$ is $\ell$ and $ABC$ is self-conjugate).
 :::
 
 :::{.unnumbered-env}
-**Remark**
+**Remark.**
 In @lem-trilineardual (and the subsequent remark), given an isoconjugation $\varphi=P\times Q$, there exists a conic $\mathcal{G}$ such that the tripole of $\mathfrak{p}_\mathcal{G}(X)$ is $\varphi(X)$. Let the tripolar of $Q$ be $\ell$, then $\mathfrak{p}_\mathcal{G}(P)=\ell$. This shows that $P\times \ell=\mathfrak{p}_\mathcal{G}$, i.e. the conic associated to the isoconjugation $P\times Q$ and the conic defining $P\times \ell$ are both $\mathcal{G}$.
 :::
 
 :::{.unnumbered-env}
-**Definition**
+**Definition.**
 Consider the dual of isoconjugations: let $ABC$ be a triangle and $\ell_1,\ell_2$ be two lines. Let $f_A$ be the involution $(B,C),\,(\ell_1\cap BC,\ell_2\cap BC)$, and define $f_B,f_C$ analogously; define the **line-isoconjugation** $\varphi^{\mathbb{L}}=\ell_1\times \ell_2$ such that for each line $m$, $\varphi^{\mathbb{L}}(m)$ is a line passing through $f_A(m\cap BC),\,f_B(m\cap CA),\,f_C(m\cap AB)$.
 :::
 
 Let the tripole of $\ell_1,\ell_2,m$ be $P_1,P_2,Q$. Define $\varphi^{\mathbb{L}}=\ell_1\times \ell_2$, $\varphi=P_1\times P_2$, then the tripole of $\varphi^{\mathbb{L}}(m)$ is $\varphi(Q)$. This shows that line-isoconjugations and isoconjugations are in one-one correspondence by tripoles/tripolars. The conics defining $\varphi^{\mathbb{L}}$ and $\varphi$ are both $\mathcal{G}$, where $\mathfrak{p}_\mathcal{G}=P_1\times \ell_2=P_2\times \ell_1$.
 
 :::{.unnumbered-env}
-**Remark**
+**Remark.**
 The isoconjugations defined in @thm-isoconjugate should be called "point-isoconjugations", denoted by $\varphi^\mathbb{P}$. For historical reasons, isoconjugations mean point-isoconjugations by default.
 :::
 
 ## The Circular Points at Infinity
 
 :::{.unnumbered-env}
-**Definition**
+**Definition.**
 Define $\infty_+$ and $\infty_-$ to be the **circular points at infinity** (i.e. any two distinct points in $\mathbb{P}$). The line $\infty_+\infty_-$ is called the **line at infinity**, denoted $\ell_\infty$. For a line $\ell\neq\ell_\infty$, the **point at infinity** on $\ell$ is $\ell\cap\ell_\infty$, denoted by $\infty_{\ell}$.
 :::
 
 :::{.unnumbered-env}
-**Remark**
+**Remark.**
 The purpose of defining the circular points at infinity is to introduce some classical objects, such as circles and angles. When we assign two points to be the circular points at infinity, some projective statements become well-known lemmata.
 :::
 
 :::{.unnumbered-env}
-**Definition**
+**Definition.**
 Suppose that $\infty_\ell=\infty_m$, then lines $\ell,m$ are said to be **parallel**, denoted $\ell\parallel m$.
 Define the **midpoint** of $A$ and $B$ to be the harmonic conjugate of $\infty_{AB}$ with respect to $A|B$. The **center** of a conic $\mathcal{C}$ is defined to be $\mathfrak{p}_\mathcal{C}(\ell_\infty)$.
 :::
 
 :::{.unnumbered-env}
-**Definition**
+**Definition.**
 The **angle** between lines $\ell_1,\ell_2\neq\ell_\infty$ ($\ell_1,\ell_2$ shall not pass through $\infty_{\pm}$) is
 $$
 \sangle(\ell_1,\ell_2)=(\infty_{\ell_1},\infty_{\ell_2};\infty_+,\infty_-)
@@ -359,7 +359,7 @@ If $\sangle (\ell_1,\ell_2)=-1$, the lines $\ell_1$ and $\ell_2$ are said to be 
 :::
 
 :::{.unnumbered-env}
-**Remark**
+**Remark.**
 If we define $\measuredangle BAC=\dfrac1{2i}\log\sangle BAC$, then
 $$
 \measuredangle(\ell_1,\ell_2)=\measuredangle(\ell_1,\ell)+\measuredangle (\ell,\ell_2)
@@ -368,12 +368,12 @@ If $\ell_1\perp\ell_2$, then $\measuredangle (\ell_1,\ell_2)=\dfrac1{2i}\log e^{
 :::
 
 :::{.unnumbered-env}
-**Definition**
+**Definition.**
 A conic $\omega$ is said to be a **circle** if $\omega$ passes through $\infty_+$ and $\infty_-$. The conic $(ABC\infty_+\infty_-)$ is the only conic passing through the vertices of $ABC$, called the **circumcircle** of $ABC$, denoted $\odot(ABC)$.
 :::
 
 :::{.unnumbered-env}
-**Remark**
+**Remark.**
 To make sure the objects are well-defined, when it comes to circumcircles or angles, all lines are assumed not to pass through the circular points at infinity.
 :::
 
@@ -382,7 +382,7 @@ The points $A,B,C,D$ are concyclic (i.e. lie on the same circle) if and only if 
 :::
 
 :::{.unnumbered-env}
-**Definition**
+**Definition.**
 A triangle $ABC$ is said to be $A$-isosceles if $\sangle ABC=\sangle BCA$.
 :::
 
@@ -400,17 +400,17 @@ i.e. $\sangle A'AB=\sangle ABB'$. We conclude that $OAB$ is $O$-isosceles.
 :::
 
 :::{.unnumbered-env}
-**Remark**
+**Remark.**
 This is essentially the property that all points on a circle are equidistant to its center, but we are not defining lengths for now.
 :::
 
 :::{.unnumbered-env}
-**Definition**
+**Definition.**
 Define the **isogonal conjugation** on $ABC$ to be $\varphi=\infty_+\times \infty_-$. The term "isogonal" comes from the equality $\sangle BAX=\sangle \varphi(X)AC$.
 :::
 
 :::{.unnumbered-env}
-**Definition**
+**Definition.**
 Let $ABC$ be a triangle. The definition of some points is symmetric with respect to the three vertices. Such points are called **triangle centers**. There is a standard list of triangle centers, each labeled by an index. The $n$-th triangle center is denoted $\X_n$.
 
 (1) The **incenter** $I$ is one of the fixed points of the isogonal conjugation, labeled $\X_1$. Let the anticevian triangle of $I$ be $I_AI_BI_C$, then $I_A$ is the $A$-**excenter**, and define the $B,C$-excenters similarly. The triangle $I_AI_BI_C$ is called the **excentral triangle**.
@@ -425,7 +425,7 @@ Let $ABC$ be a triangle. The definition of some points is symmetric with respect
 :::
 
 :::{.unnumbered-env}
-**Remark**
+**Remark.**
 On the complex projective plane, we cannot define the incenter to be the fixed point in the "interior" of $ABC$, so we arbitrarily pick one as the incenter, and the others are called excenters.
 :::
 
@@ -443,19 +443,19 @@ Since $\sangle ABA'=(A,A';\infty_+,\infty_-)_{\odot(ABC)}=-1$ (from @lem-harmoni
 :::
 
 :::{.unnumbered-env}
-**Example**
+**Example.**
 Let the incenter and excentral triangle be $I,I_AI_BI_C$, then $AI,AI_B$ are the fixed lines of the isogonal conjugation on $\mathbb{L}_A$, so $A(I,I_B;\infty_+,\infty_-)=-1$, i.e. $AI\perp AI_B$. From @lem-orthocenter, $I$ is the orthocenter of $I_AI_BI_C$.
 :::
 
 :::{.unnumbered-env}
-**Example**
+**Example.**
 The circumconic of the symmedian point $K$ is $\odot(ABC)$. This follows from @lem-isoconjline and the fact that the image of $\ell_\infty$ under the isogonal conjugation is $\odot(ABC)$. From @lem-trilineardual, the tripolar of any point on the circumcircle passes through $K$.
 :::
 
 ## Foci of Conics and Optical Properties
 
 :::{.unnumbered-env}
-**Definition**
+**Definition.**
 Let $\mathcal{C}$ be a conic. Consider the two tangents $m_1,m_2$ (resp. $n_1,n_2$) of $\mathcal{C}$ through $\infty_+$ (resp. $\infty_-$). Set $m_i\cap n_j=F_{ij}$ for $i,j=1,2$. We call $F_{ij}$ the **foci** of $\mathcal{C}$, and $(F_{11},F_{22})$ is called a pair of foci, and $(F_{12},F_{21})$ is the other pair. By Brocard theorem and polarity, the midpoint of a pair of foci is the center of the conic. All four foci of a circle coincide at its center.
 :::
 
@@ -499,17 +499,17 @@ is an involution. This is an isogonal involution on $\mathbb{L}_A$, so $\ell=AC$
 :::
 
 :::{.unnumbered-env}
-**Definition**
+**Definition.**
 We define the **angle bisectors** of $\sangle BAC$ to be the fixed lines of the involution $(AB,AC),(A\infty_+,A\infty_-)$ (the lines passing through $A$ such that $\sangle(AB,\ell)=\sangle(\ell,AC)$). We know that the two angle bisectors are perpendicular.
 :::
 
 :::{.unnumbered-env}
-**Example**
+**Example.**
 Let the cevian triangle of the orthocenter $H$ of $ABC$ be $H_aH_bH_c$. Since $AH\perp BC$ and $H_a(A,B;H_b,H_c)=-1$, $AH$ and $BC$ are the angle bisectors of $\sangle H_bH_aH_c$.
 :::
 
 :::{.unnumbered-env}
-**Remark**
+**Remark.**
 Applying @lem-focusproperty to the case $P\in \mathcal{C}$, we see that the tangent of $P$ is an angle bisector of $\sangle F_{11}PF_{22}$. This shows that the definition of foci coincides with the classical definition.
 :::
 
@@ -523,7 +523,7 @@ Suppose that $\omega$ is a circle tangent to the three sides of $ABC$ with cente
 :::
 
 :::{.unnumbered-env}
-**Definition**
+**Definition.**
 Among the four circles tangent to the three sides, the one centered at the incenter is called the **incircle**, and the one centered at the $A$-excenter is called the $A$-**excircle**. Analogously define the $B,C$-excircles.
 :::
 
@@ -582,7 +582,7 @@ Let $AP$ and $\mathcal{C}_1$ intersect again at $A'$, then $f(A)=A'$. Similarly 
 From @lem-trilineardual, the circumconic and tripolar of $Q$ intersect at $P,R$, so the relation between the three points is symmetric.
 
 :::{.unnumbered-env}
-**Remark**
+**Remark.**
 The three points $P,Q,R$ in @lem-thirdrootofunitypoints satisfy
 $$
 P\times P=Q\times R,\,Q\times Q=R\times P,\,R\times R=P\times Q
@@ -613,7 +613,7 @@ $$
 We consider a pair of foci $\infty_+f(\infty_+)\cap\infty_-f^{-1}(\infty_-),\,\infty_+f^{-1}(\infty_+)\cap\infty_-f(\infty_-)$ of $\mathcal{C}$.
 
 :::{.unnumbered-env}
-**Definition**
+**Definition.**
 The **Brocard points** of $ABC$ are points $Br,Br'$ satisfying
 $$
 \sangle BrAB=\sangle BrBC=\sangle BrCA,\,\sangle Br'BA=\sangle Br'CB=\sangle Br'AC
@@ -674,12 +674,12 @@ form a pair of foci of the inconic of the symmedian point (apply @lem-brocardpoi
 :::
 
 :::{.unnumbered-env}
-**Remark**
+**Remark.**
 In @lem-brocardpoint, we may let $X,Y$ be varying points on $\mathcal{C}$ and apply the projective map method. In other words, we think of the circular points at infinity as varying points on $\odot(ABC)$.
 :::
 
 :::{.unnumbered-env}
-**Example**
+**Example.**
 Let $O$ be the circumcenter, $\odot(ABC)$ and the inconic of the symmedian point $K$ are tangent at points $Q,R$, then $O,K,Br,Br',Q,R$ are concyclic on a circle $\omega$, called the **Brocard circle**. We'll show this in the following.
 
 (1) Let $X$ be a point on $\odot(ABC)$, and let $\ell$ be the tangent of $X$ to $\odot(ABC)$, and the two tangents of $\mathcal{C}$ through $X$ be $m,n$. Apply DDIT on the four tangents of $Q,Q,R,R$ to $\odot(ABC)$ (resp. $\mathcal{C}$) and the point $X$, we see that
@@ -703,7 +703,7 @@ We conclude that $O,K,Br,Br',Q,R$ are concyclic (since $K,Q,R$ are not collinear
 This is an example of proving concyclicity without angle chasing.
 
 :::{.unnumbered-env}
-**Remark**
+**Remark.**
 Since $O\infty_+,O\infty_-,KQ,KR$ are tangents of $\odot(ABC)$,
 $$
 (O,K;\infty_+,\infty_-)_\omega=Q(O,K;\infty_+,\infty_-)=-1
@@ -714,7 +714,7 @@ and similarly $(O,K;Q,R)_\omega=-1$. This shows that the center of $\omega$ is o
 ## Rectangular Hyperbolas
 
 :::{.unnumbered-env}
-**Definition**
+**Definition.**
 If $\infty_+,\infty_-$ are conjugate with respect to a conic $\mathcal{H}$, then $\mathcal{H}$ is said to be a **rectangular hyperbola**.
 :::
 
@@ -732,12 +732,12 @@ The line $\varphi(\infty_1)\varphi(\infty_2)$ passes through the circumcenter $O
 :::
 
 :::{.unnumbered-env}
-**Remark**
+**Remark.**
 The converse of @lem-recthyperbola (if $\mathcal{H}$ passes through the orthocenter, then $\mathcal{H}$ is rectangular) is true, except for the case of right triangles: when $AB\perp AC$, then $\mathcal{H}$ is a rectangular hyperbola if and only if the tangent of $A$ to $\mathcal{H}$ is perpendicular to $BC$.
 :::
 
 :::{.unnumbered-env}
-**Definition**
+**Definition.**
 Let $O$ be the center of $\mathcal{C}$. If $P$ is on $\mathcal{C}$, then the second intersection of $PO$ with $\mathcal{C}$ is called the **antipode** of $P$ (i.e. the harmonic conjugate of $P$ with respect to $\infty_1|\infty_2$, where $\infty_1,\infty_2$ are the intersections of $\mathcal{C}$ and $\ell_\infty$).
 :::
 
@@ -759,7 +759,7 @@ is an involution, i.e. $\sangle APB=\sangle B'PA'$. Since $B'P\parallel BP'$ and
 :::
 
 :::{.unnumbered-env}
-**Remark**
+**Remark.**
 By Steiner conic, we may construct a rectangular hyperbola with $P,P'$ as a pair of antipodal points that passes through $A$: consider the projective map
 $$
 f:\mathbb{L}_P\to \mathbb{L}_{P'},\,f(P\infty_+)=P'\infty_-,\,f(P\infty_-)=P'\infty_+,\,f(PA)=P'A
@@ -784,7 +784,7 @@ is an involution. Projecting from $O$, $\sangle AOB=\sangle(\mathfrak{p}_\mathca
 :::
 
 :::{.unnumbered-env}
-**Remark**
+**Remark.**
 The angle relations on rectangular hyperbolas and those on circles are reversed: let $\omega$ be a circle with center $O$, then
 $$
 \sangle AOB=\sangle(\mathfrak{p}_\omega(A),\mathfrak{p}_\omega(B))
@@ -821,14 +821,14 @@ By @lem-recthyperbola, the orthocenter $H$ is on $\mathcal{H}$, so the cevian tr
 :::
 
 :::{.unnumbered-env}
-**Definition**
+**Definition.**
 Let $H$ be the orthocenter of $ABC$, then in the complete quadrangle $ABCH$, the following nine points are concyclic: the six midpoints of any two distinct points and the three vertices of its cevian triangle. This circle is called the **nine-point circle** of $ABC$. The center of the nine-point circle is called the **nine-point center**, labeled $\X_5$.
 :::
 
 ## Parabolas and Miquel Points
 
 :::{.unnumbered-env}
-**Definition**
+**Definition.**
 A conic $\Gamma$ is said to be a **parabola** if $\Gamma$ is tangent to $\ell_\infty$. Two of the foci of a parabola are the tangent points with $\ell_\infty$ (of multiplicity $2$), so the focus of a parabola refers to the one (or two if counted with multiplicity) not on $\ell_\infty$.
 :::
 
@@ -855,7 +855,7 @@ We assign $B_2=\infty_+,C_2=\infty_-$, then the focus of $\mathcal{C}$ is $A_2$,
 :::
 
 :::{.unnumbered-env}
-**Remark**
+**Remark.**
 @thm-poncelet is essentially the Poncelet closure theorem: let $ABC$ be a triangle, $\mathcal{C}_1$ be a circumconic, $\mathcal{C}_2$ be an inconic; take $D\in \mathcal{C}_1$, and let the two tangents of $\mathcal{C}_2$ through $D$ intersect $\mathcal{C}_1$ again at $E,F$, then $EF$ and $\mathcal{C}_2$ are tangent.
 :::
 
@@ -871,7 +871,7 @@ Conversely, suppose that the Miquel point $M$ exists. Choose four lines $\ell_1,
 :::
 
 :::{.unnumbered-env}
-**Definition**
+**Definition.**
 A **complete quadrilateral**, which is a configuration formed by four lines $(\ell_1,\ell_2,\ell_3,\ell_4)$ (no three are concurrent), has a Miquel point. The complete quadrilateral $ABCD$ refers to the four lines $(AB,BC,CD,DA)$, and $AC,BD$ are called the **diagonals**. For symmetry, we also use the notation $(A,C)(B,D)$. Set $AB\cap CD=E$, $AD\cap BC=F$. The complete quadrilateral $(A,C)(E,F)$ is the same complete quadrilateral, so we write $(A,C)(B,D)(E,F)$, where $AC,BD,EF$ are the diagonals, and the Miquel point is the concurrency point $M\neq \infty_\pm$ of the four circles 
 $$
 \odot(ADE),\, \odot(ABF),\,\odot(BCE),\,\odot(CDF)
@@ -889,7 +889,7 @@ have a Miquel point.
 :::
 
 :::{.unnumbered-env}
-**Example**
+**Example.**
 Let $\ell_1,\,\ell_2$ be two perpendicular lines through $H$, then the lines $BC,CA,AB,\ell_1,\ell_2$ have a Miquel point.
 :::
 
