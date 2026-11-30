@@ -658,36 +658,36 @@ Suppose that $F$ is a common focus of $\mathcal{C}_1,\,\mathcal{C}_2,\,\mathcal{
 ## The General Case of Concurrent Axes
 
 :::{#lem-axisconcurrentsym}
-Let $\mathcal{C}_a,\mathcal{C}_b,\mathcal{C}_c$ be three conics. Let $\mathcal{C}_b,\mathcal{C}_c$ intersect at distinct points $A_1,A_2,A_3,A_4$, and anologously, $\mathcal{C}_c,\mathcal{C}_a$ intersect at distinct points $B_i$, $\mathcal{C}_a,\mathcal{C}_b$ intersect $C_i$ ($i=1,2,3,4$). The following are equivalent.
+Let $\mathcal{C}_a,\mathcal{C}_b,\mathcal{C}_c$ be three conics. Let $\mathcal{C}_b,\mathcal{C}_c$ intersect at distinct points $A_1,A_2,A_3,A_4$, and analogously, $\mathcal{C}_c,\mathcal{C}_a$ intersect at distinct points $B_i$, $\mathcal{C}_a,\mathcal{C}_b$ intersect at distinct points $C_i$ ($i=1,2,3,4$). The following are equivalent.
 
 (1) The three axes $A_1A_2,\,B_1B_2,\,C_1C_2$ are concurrent.
 
 (2) The points $A_3,\,A_4,\,B_1,\,B_2,\,C_1,\,C_2$ are conconic.
 
-By symmetry, this is equivalent to $A_3A_4,\,B_3B_4,\,C_1C_2$ being concurrent (and also the concurrency of two other triples).
+By symmetry, this is equivalent to $A_3A_4,\,B_3B_4,\,C_1C_2$ being concurrent (and also that of two other triples).
 :::
 
 :::{.callout-note collapse="true" icon="false"}
 ## Proof
-Suppose that $A_3,A_4,B_1,B_2,C_1C_2$ lie on the conic $\mathcal{C}'$. Apply the three conic theorem to $\mathcal{C}',\,\mathcal{C}_b,\,\mathcal{C}_c$ (they all pass through $A_3,\,A_4$), this is equivalent to $A_1A_2,\,B_1B_2,\,C_1C_2$ being concurrent.
+Suppose that $A_3,A_4,B_1,B_2,C_1,C_2$ lie on the conic $\mathcal{C}'$. Apply the three conic theorem to $\mathcal{C}',\,\mathcal{C}_b,\,\mathcal{C}_c$ (all passing through $A_3,\,A_4$), this is equivalent to $A_1A_2,\,B_1B_2,\,C_1C_2$ being concurrent.
 :::
 
 :::{.unnumbered-env}
 **Remark**
-We require $A_1A_2, B_1B_2,C_1C_2$ to be three distinct lines, otherwise this may be wrong.
+We require $A_1A_2, B_1B_2,C_1C_2$ to be three distinct lines, otherwise this may fail.
 :::
 
 :::{#lem-axisconcurrentcarnot}
-Given points $A_1,\,A_2,\,B_1,\,B_2,\,C_1,\,C_2$ such that $A_1A_2,B_1B_2,C_1C_2$ are concurrent at $P$. Let $\mathcal{C}_A$ be a conic passing through $B_1,\,B_2,\,C_1,\,C_2$, and $\mathfrak{p}_{\mathcal{C}_A}(P)$ intersect $\mathcal{C}_A$ at $Q_A,R_A$. We analogously consider the conics $\mathcal{C}_B,\,\mathcal{C}_C$ and define the points $Q_B,\,R_B,\,Q_C,\,R_C$, then the six points $Q_A,\,R_A,\,Q_B,\,R_B,\,Q_C,\,R_C$ are conconic.
+Given points $A_1,\,A_2,\,B_1,\,B_2,\,C_1,\,C_2$ such that $A_1A_2,B_1B_2,C_1C_2$ are concurrent at $P$. Let $\mathcal{C}_A$ be a conic passing through $B_1,\,B_2,\,C_1,\,C_2$, and $\mathfrak{p}_{\mathcal{C}_A}(P)$ intersect $\mathcal{C}_A$ at $Q_A,R_A$. Analogously considering the conics $\mathcal{C}_B,\,\mathcal{C}_C$ and defining the points $Q_B,\,R_B,\,Q_C,\,R_C$, the six points $Q_A,\,R_A,\,Q_B,\,R_B,\,Q_C,\,R_C$ are conconic.
 :::
 
 :::{.callout-note collapse="true" icon="false"}
 ## Proof
-Set $\mathfrak{p}_{\mathcal{C}_A}(P)=\ell_A$. Note that $\ell_A$ is the line connecting $B_1C_1\cap B_2C_2,\,B_1C_2\cap B_2C_1$, which does not depend on the choice $\mathcal{C}_A$. We analogously define $\ell_B,\,\ell_C$, and let the triangle formed by $\ell_A,\,\ell_B,\,\ell_C$ be $ABC$, then $A$ is the harmonic conjugate of $P$ with respect to $A_1|A_2$. As $\mathcal{C}_A$ varies, 
+Set $\mathfrak{p}_{\mathcal{C}_A}(P)=\ell_A$. Note that $\ell_A$ is the line connecting $B_1C_1\cap B_2C_2,\,B_1C_2\cap B_2C_1$, which does not depend on the choice of $\mathcal{C}_A$. We analogously define $\ell_B,\,\ell_C$, and let the triangle formed by $\ell_A,\,\ell_B,\,\ell_C$ be $ABC$, then $A$ is the harmonic conjugate of $P$ with respect to $A_1|A_2$. As $\mathcal{C}_A$ varies, 
 $$
 f_A:\ell_A\to \ell_A,\,Q_A\mapsto R_A
 $$ 
-is an involution such that $f_A(B)=C$, and the fixed points of $f_A$ are $B_1C_1\cap B_2C_2,\,B_1C_2\cap B_2C_1$. Define the involutions $f_B,\,f_C$ analoglously. By Carnot theorem (@thm-carnot and the subsequent remark), it suffices to show that $f_A,f_B,f_C$ defines an isoconjugation on $ABC$, i.e. the three pair of fixed points of $f_A,f_B,f_C$ form the three pairs of diagonals of some complete quadrilateral. This follows from the collinearity of the three points
+is an involution such that $f_A(B)=C$, and the fixed points of $f_A$ are $B_1C_1\cap B_2C_2,\,B_1C_2\cap B_2C_1$. Define the involutions $f_B,\,f_C$ analogously. By Carnot theorem (@thm-carnot and the subsequent remark), it suffices to show that $f_A,f_B,f_C$ define an isoconjugation on $ABC$, i.e. the three pairs of fixed points of $f_A,f_B,f_C$ form the three pairs of diagonals of some complete quadrilateral. This follows from the collinearity of the three points
 $$
 B_1C_1\cap B_2C_2,\,C_1A_1\cap C_2A_2,\,A_1B_1\cap A_2B_2
 $$
@@ -695,7 +695,7 @@ $$
 :::
 
 :::{#thm-axisconcurrentdual}
-Let $\mathcal{C}_a,\mathcal{C}_b,\mathcal{C}_c$ be conics. Assume that $\mathcal{C}_b,\mathcal{C}_c$ intersect at distinct points $A_i$, $\mathcal{C}_c,\mathcal{C}_a$ intersect at distinct points $B_i$, and $\mathcal{C}_a,\mathcal{C}_b$ intersect at distinct points $C_i$ (where $i=1,2,3,4$). Suppose that $A_1A_2,\,B_1B_2,\,C_1C_2$ are concurrent at $P$. For $\mathcal{C}_b$ and $\mathcal{C}_c$, the pair of axes $(A_1A_2,A_3A_4)$ corresponds to the pair of pivots $(S_a,T_a)$. Similarly, define $S_b,T_b,S_c,T_c$, then $(S_a,T_a)(S_b,T_b)(S_c,T_c)$ is a complete quadrilateral. We conclude that, three axes being concurrent is equivalent to three pivots being collinear, i.e. this theorem is self-dual.
+Let $\mathcal{C}_a,\mathcal{C}_b,\mathcal{C}_c$ be conics. Assume that $\mathcal{C}_b,\mathcal{C}_c$ intersect at distinct points $A_i$, $\mathcal{C}_c,\mathcal{C}_a$ intersect at distinct points $B_i$, and $\mathcal{C}_a,\mathcal{C}_b$ intersect at distinct points $C_i$ (where $i=1,2,3,4$). Suppose that $A_1A_2,\,B_1B_2,\,C_1C_2$ are concurrent at $P$. For $\mathcal{C}_b$ and $\mathcal{C}_c$, the pair of axes $(A_1A_2,A_3A_4)$ corresponds to the pair of pivots $(S_a,T_a)$. Similarly, define $S_b,T_b,S_c,T_c$, then $(S_a,T_a)(S_b,T_b)(S_c,T_c)$ is a complete quadrilateral. We conclude that three axes being concurrent is equivalent to three pivots being collinear, i.e. this theorem is self-dual.
 :::
 
 :::{.callout-note collapse="true" icon="false"}
@@ -717,7 +717,7 @@ Monge theorem is a special case of @thm-axisconcurrentdual (by three conic theor
 :::
 
 :::{#lem-foci-axes-concurrent}
-Let $\mathcal{C}_1,\mathcal{C}_2,\,\mathcal{C}_3$ be three conics. Suppose that $F_2,F_3$ is a pair of foci of $\mathcal{C}_1$, $F_3,F_1$ is a pair of foci of $\mathcal{C}_2$, and $F_1,F_2$ is a pair of foci of $\mathcal{C}_3$. There exist an axis $\ell_{23}$ of $\mathcal{C}_2,\,\mathcal{C}_3$, an axis $\ell_{31}$ of $\mathcal{C}_3,\,\mathcal{C}_1$, and an axis $\ell_{12}$ of $\mathcal{C}_1,\,\mathcal{C}_2$ such that the three axes are concurrent.
+Let $\mathcal{C}_1,\mathcal{C}_2,\,\mathcal{C}_3$ be three conics. Suppose that $F_2,F_3$ are a pair of foci of $\mathcal{C}_1$, $F_3,F_1$ are a pair of foci of $\mathcal{C}_2$, and $F_1,F_2$ are a pair of foci of $\mathcal{C}_3$. There exist an axis $\ell_{23}$ of $\mathcal{C}_2,\,\mathcal{C}_3$, an axis $\ell_{31}$ of $\mathcal{C}_3,\,\mathcal{C}_1$, and an axis $\ell_{12}$ of $\mathcal{C}_1,\,\mathcal{C}_2$ such that the three axes are concurrent.
 :::
 
 :::{.callout-note collapse="true" icon="false"}
@@ -726,5 +726,5 @@ Note that $F_1\infty_+,F_1\infty_-$ are two common tangents of $\mathcal{C}_2,\m
 $$
 F_1\infty_+,F_1\infty_-,F_2\infty_+,F_2\infty_-,F_3\infty_+,F_3\infty_-
 $$
-are two common tangents of each pair of conics among $\mathcal{C}_1,\mathcal{C}_2,\mathcal{C}_3$. These six lines are on the same degenerate dual conic $\mathbb{L}_{\infty_+}\cup\mathbb{L}_{\infty_-}$. From @lem-axisconcurrentsym, this is equivalent to three pivots of the three conics are collinear. From @thm-axisconcurrentdual, we conclude that three axes are concurrent.
+are two common tangents of each pair of conics among $\mathcal{C}_1,\mathcal{C}_2,\mathcal{C}_3$. These six lines are on the same degenerate dual conic $\mathbb{L}_{\infty_+}\cup\mathbb{L}_{\infty_-}$. From @lem-axisconcurrentsym, this is equivalent to the collinearity of three pivots of the three conics. From @thm-axisconcurrentdual, we conclude that there exist three concurrent axes.
 :::
