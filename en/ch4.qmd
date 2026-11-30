@@ -742,76 +742,90 @@ are two common tangents of each pair of conics among $\mathcal{C}_1,\mathcal{C}_
 ## Loci of Conics Under Polar Transformation
 
 :::{#lem-conicpolar}
-給定錐線 $\mathcal{C}$, $\mathcal{C}_1$，令 $\mathfrak{p}_\mathcal{C}(\mathcal{C}_1)=\mathcal{C}_2$。
+Let $\mathcal{C}$, $\mathcal{C}_1$ be conics, and let $\mathfrak{p}_\mathcal{C}(\mathcal{C}_1)=\mathcal{C}_2$.
 
-1. 對於 $X\in \mathbb{P}$，$\mathfrak{p}_{\mathcal{C}_2}(X)=\mathfrak{p}_{\mathcal{C}}( \mathfrak{p}_{\mathcal{C}_1}( \mathfrak{p}_{\mathcal{C}}(X)))$。
-2. 若 $\mathcal{C}$, $\mathcal{C}_1$ 交於四相異點且四點的西瓦三角形為 $ABC$，則 $\mathcal{C}$, $\mathcal{C}_2$ 亦交於四相異點且四點的西瓦三角形也是 $ABC$。
-3. 若 $\mathcal{C}_1=\mathcal{C}_2\neq \mathcal{C}$，則 $\mathcal{C}$ 與 $\mathcal{C}_1$ 相切於兩相異點。
+(1) For $X\in \mathbb{P}$, $\mathfrak{p}_{\mathcal{C}_2}(X)=\mathfrak{p}_{\mathcal{C}}( \mathfrak{p}_{\mathcal{C}_1}( \mathfrak{p}_{\mathcal{C}}(X)))$.
+
+(2) If $\mathcal{C}$ and $\mathcal{C}_1$ intersect at four distinct points whose cevian triangle is $ABC$, then $\mathcal{C}$ and $\mathcal{C}_2$ also intersect at four distinct poiints whose cevian triangle is $ABC$.
+
+(3) Suppose that $\mathcal{C}_1=\mathcal{C}_2\neq \mathcal{C}$, then $\mathcal{C}$ and $\mathcal{C}_1$ are tangent at two distinct points.
 :::
 
 :::{.callout-note collapse="true" icon="false"}
 ## Proof
-因 $\mathfrak{p}=\mathfrak{p}_{\mathcal{C}}\circ \mathfrak{p}_{\mathcal{C}_1}\circ \mathfrak{p}_{\mathcal{C}}$ 為對偶變換且 $\mathfrak{p}(X)=\mathfrak{p}_{\mathcal{C}_2}(X)$ 對於 $X\in \mathcal{C}_2$ 皆成立，故 (1) 為真。
+Since $\mathfrak{p}=\mathfrak{p}_{\mathcal{C}}\circ \mathfrak{p}_{\mathcal{C}_1}\circ \mathfrak{p}_{\mathcal{C}}$ is a dual transformation and $\mathfrak{p}(X)=\mathfrak{p}_{\mathcal{C}_2}(X)$ for all $X\in \mathcal{C}_2$, we see that (1) is true.
 
-由 (1)，$\mathfrak{p}_{\mathcal{C}_1}( \mathfrak{p}_{\mathcal{C}}(X))=\mathfrak{p}_{\mathcal{C}}( \mathfrak{p}_{\mathcal{C}_2}(X))$，故 $\mathfrak{p}_{\mathcal{C}_1}\circ \mathfrak{p}_{\mathcal{C}}$ 與 $\mathfrak{p}_{\mathcal{C}}\circ \mathfrak{p}_{\mathcal{C}_2}$ 的不動點，也就是四相異交點（當 $\mathcal{C},\mathcal{C}_1$ 交於四相異點，由 @lem-intersectmulti）的西瓦三角形 $ABC$ 相同。這證明了 (2)。
+By (1), $\mathfrak{p}_{\mathcal{C}_1}( \mathfrak{p}_{\mathcal{C}}(X))=\mathfrak{p}_{\mathcal{C}}( \mathfrak{p}_{\mathcal{C}_2}(X))$, so the cevian triangle $ABC$ of the fixed points of $\mathfrak{p}_{\mathcal{C}_1}\circ \mathfrak{p}_{\mathcal{C}}$ and $\mathfrak{p}_{\mathcal{C}}\circ \mathfrak{p}_{\mathcal{C}_2}$, i.e. the four distinct intersections ($\mathcal{C},\mathcal{C}_1$ intersect at four distinct points, and apply @thm-intersectmulti), are the same. This proves (2).
 
-若 $\mathcal{C}_1=\mathcal{C}_2$，則由 (1)，令 $\rho=\mathfrak{p}_{\mathcal{C}_1}\circ \mathfrak{p}_{\mathcal{C}}$，則 $\rho\circ\rho$ 為恆同變換，由 @lem-perspectiveinvolution，$\rho$ 為對合透視（非恆同變換，否則 $\mathcal{C}=\mathcal{C}_1$）。由 @lem-intersectmulti，$\mathcal{C},\,\mathcal{C}_1$ 相切於兩相異點。
+Suppose that $\mathcal{C}_1=\mathcal{C}_2$. From (1), let $\rho=\mathfrak{p}_{\mathcal{C}_1}\circ \mathfrak{p}_{\mathcal{C}}$, then $\rho\circ\rho$ is the identity. By @lem-perspectiveinvolution, $\rho$ is an involutive transformation ($\rho$ is not the identity, otherwise $\mathcal{C}=\mathcal{C}_1$). By @thm-intersectmulti, $\mathcal{C},\,\mathcal{C}_1$ are tangent at two distinct points.
 :::
 
 :::{.unnumbered-env}
 **Remark.**
-令 @lem-conicpolar 的 (3) 中，$\mathcal{C}$ 與 $\mathcal{C}_1$ 切於兩點 $P,Q$，且包含兩錐線的錐線族為 $\mathscr{F}$，則由對合透視的性質，$(\mathcal{C},\mathcal{C}_1;PP\cup QQ,PQ\cup PQ)_{\mathscr{F}}=-1$。
+In @lem-conicpolar (3), let $\mathcal{C}$ and $\mathcal{C}_1$ be tangent at $P,Q$, and let the pencil of conics containing the two conics be $\mathscr{F}$. By the properties of involutive transformation, $(\mathcal{C},\mathcal{C}_1;PP\cup QQ,PQ\cup PQ)_{\mathscr{F}}=-1$.
 :::
 
 :::{#thm-existsfourconic}
-若 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 交於四相異點，則存在恰四個錐線 $\mathcal{G}$ 使 $\mathfrak{p}_\mathcal{G}(\mathcal{C}_1)=\mathcal{C}_2$。
+Suppose that $\mathcal{C}_1$ and $\mathcal{C}_2$ intersect at $4$ distinct points, then there exists exactly $4$ conics $\mathcal{G}$ such that $\mathfrak{p}_\mathcal{G}(\mathcal{C}_1)=\mathcal{C}_2$.
 :::
 
 :::{.callout-note collapse="true" icon="false"}
 ## Proof
-假設錐線 $\mathcal{G}$ 滿足 $\mathfrak{p}_\mathcal{G}(\mathcal{C}_1)=\mathcal{C}_2$。若 $\mathcal{G}$ 與 $\mathcal{C}_1$ 相切，則 $\mathcal{G}$ 與 $\mathcal{C}_2$ 相切於同一點，矛盾，故 $\mathcal{G}$ 與 $\mathcal{C}_1$ 交於相異四點。令這四點的西瓦三角形為 $ABC$，由 @lem-conicpolar，$ABC$ 為 $\mathcal{G},\,\mathcal{C}_1,\,\mathcal{C}_2$ 的自共軛三角形。固定一直線 $\ell$，存在三點 $U,U_1,U_2$ 使得在 $ABC$ 上，
-$$\mathfrak{p}_\mathcal{G}=U\times \ell,\,\mathfrak{p}_{\mathcal{C}_1}=U_1\times \ell,\,\mathfrak{p}_{\mathcal{C}_2}=U_2\times \ell$$
-由 @lem-conicpolar，$\mathfrak{p}_{\mathcal{C}_1}( \mathfrak{p}_{\mathcal{G}}(X))=\mathfrak{p}_{\mathcal{G}}( \mathfrak{p}_{\mathcal{C}_2}(X))$，也就是
-$$U_1\times \ell\div (U\times \ell\div X)=U\times \ell\div (U_2\times \ell\div X)\iff U_1\times U_2=U\times U$$
-故 $U$ 為 $U_1\times U_2$ 的等共軛的不動點，故有四種可能的 $U$，$\mathfrak{p}_\mathcal{G}=U\times \ell$ 也有四種可能。由此構造出恰四個錐線滿足 $\mathfrak{p}_\mathcal{G}(\mathcal{C}_1)=\mathcal{C}_2$。
+Suppose that conic $\mathcal{G}$ satisfies $\mathfrak{p}_\mathcal{G}(\mathcal{C}_1)=\mathcal{C}_2$. If $\mathcal{G}$ and $\mathcal{C}_1$ are tangent, then $\mathcal{G}$ and $\mathcal{C}_2$ are tangent at the same point, contradiction, so $\mathcal{G}$ and $\mathcal{C}_1$ intersect at $4$ distinct points, whose cevian triangle is $ABC$. By @lem-conicpolar, $ABC$ is a self-conjugate triangle with respect to the conics $\mathcal{G},\,\mathcal{C}_1,\,\mathcal{C}_2$. Fix a line $\ell$, there exists three points $U,U_1,U_2$ such that on $ABC$,
+$$
+\mathfrak{p}_\mathcal{G}=U\times \ell,\,\mathfrak{p}_{\mathcal{C}_1}=U_1\times \ell,\,\mathfrak{p}_{\mathcal{C}_2}=U_2\times \ell
+$$
+By @lem-conicpolar, $\mathfrak{p}_{\mathcal{C}_1}( \mathfrak{p}_{\mathcal{G}}(X))=\mathfrak{p}_{\mathcal{G}}( \mathfrak{p}_{\mathcal{C}_2}(X))$, i.e.
+$$
+U_1\times \ell\div (U\times \ell\div X)=U\times \ell\div (U_2\times \ell\div X)\iff U_1\times U_2=U\times U
+$$
+We conclude that $U$ is a fixed point of the isoconjugation $U_1\times U_2$. There are $4$ fixed points, so there are $4$ possibilities of the polar transformation $\mathfrak{p}_\mathcal{G}=U\times \ell$. This gives the construction of the $4$ conics such that $\mathfrak{p}_\mathcal{G}(\mathcal{C}_1)=\mathcal{C}_2$.
 :::
 
 :::{#lem-commontangentintersectionperspective}
-給定兩不相切的錐線 $\mathcal{C}_1,\mathcal{C}_2$，若兩錐線皆經過 $P_1,P_2,P_3$，且與 $\ell_1,\ell_2,\ell_3$ 相切，則三角形 $P_1P_2P_3$ 與 $\ell_1,\ell_2,\ell_3$ 所形成的三角形透視（順序不一定）。
+Let $\mathcal{C}_1,\mathcal{C}_2$ be two conics that are not tangent. Suppose that the conics both pass through $P_1,P_2,P_3$, and are both tangent to $\ell_1,\ell_2,\ell_3$. The triangle $P_1P_2P_3$ and the triangles formed by $\ell_1,\ell_2,\ell_3$ are perspective (not necessarily in this order).
 :::
 
 :::{.callout-note collapse="true" icon="false"}
 ## Proof
-假設兩錐線的第四個交點為 $A_4$，第四條切線為 $\ell_4$。考慮四個錐線 $\mathcal{G}_i$，$i=1,2,3,4$ 滿足 $\mathfrak{p}_{\mathcal{G}_i}(\mathcal{C}_1)=\mathcal{C}_2$，並令 $ABC$ 為 $\mathcal{C}_1,\mathcal{C}_2,\mathcal{G}_i$ 的自共軛三角形。注意到 $\mathcal{C}_1,\mathcal{C}_2$ 三對軸與三對樞的對應就是由 $ABC$ 的對應頂點與邊定義的。注意到 $\mathcal{C}_1,\mathcal{C}_2$ 的四交點對 $\mathcal{G}_i$ 的極線會是四條公切線，且配極會保持三對軸與三對樞的對應。
+Suppose that the fourth intersection of the conics is $A_4$, and the fourth common tangents of them is $\ell_4$. Consider the four conics $\mathcal{G}_i$ ($i=1,2,3,4$) such that $\mathfrak{p}_{\mathcal{G}_i}(\mathcal{C}_1)=\mathcal{C}_2$, and let $ABC$ be the self-conjugate triangle with respect to $\mathcal{C}_1,\mathcal{C}_2,\mathcal{G}_i$. Note that the correspondence between the three pairs of opposite axes and the three pairs of opposite pivots of $\mathcal{C}_1,\mathcal{C}_2$ is defined by the correspondence of the vertices and sides of $ABC$. Note that the polar of the four intersections of $\mathcal{C}_1,\mathcal{C}_2$ with respect to $\mathcal{G}_i$ are the four common tangents, and the polar transformations preserves the correspondence of the pairs of axes and pivots.
 
-以下證明 $P_1P_2P_3$ 被 $\mathcal{G}_i$ 配極後（$i=1,2,3,4$）的四種可能就是四條公切線形成的四個三角形。不失一般性，令對軸 $P_1P_2,\,P_3P_4$ 對應到對樞 $\ell_1\cap \ell_2,\,\ell_3\cap \ell_4$，另外兩對軸與樞的對應也是用足標對應（$P_1P_3,\,P_2P_4$ 對應到 $\ell_1\cap \ell_3,\,\ell_2\cap \ell_4$）。再不失一般性假設對於 $i=1,2,3,4$，$\mathfrak{p}_{\mathcal{G}_i}(P_4)=\ell_i$，則由三對軸與三對樞的對應，有 $\mathfrak{p}_{\mathcal{G}_4}(P_j)=\ell_j$，及
-$$\mathfrak{p}_{\mathcal{G}_1}:(P_1,P_2,P_3)\mapsto (\ell_4, \ell_3, \ell_2),\quad \mathfrak{p}_{\mathcal{G}_2}:(P_1,P_2,P_3)\mapsto (\ell_3, \ell_4, \ell_1),\quad \mathfrak{p}_{\mathcal{G}_3}:(P_1,P_2,P_3)\mapsto (\ell_2, \ell_1, \ell_4)$$
-故四條公切線形成的三角形都有可能是 $P_1P_2P_3$ 的對 $\mathcal{G}_i$ 配極。因為 $P_1P_2P_3$ 對某個 $\mathcal{G}_i$ 配極會得到 $\ell_1,\ell_2,\ell_3$ 形成的三角形，故由 @lem-poleperspective 得證。
+We aim to show that the four possible images of $P_1P_2P_3$ under the polar transformation with respect to $\mathcal{G}_i$ ($i=1,2,3,4$) are the four triangles formed by three of the four common tangents. Without loss of generality, let the pair of axes $(P_1P_2,\,P_3P_4)$ correspond to the pair of pivots $(\ell_1\cap \ell_2,\,\ell_3\cap \ell_4)$, and the correspondence of the other two pairs are by the indices ($(P_1P_3,\,P_2P_4)$ correspond to $(\ell_1\cap \ell_3,\,\ell_2\cap \ell_4)$). We may furthermore assume that for $i=1,2,3,4$, $\mathfrak{p}_{\mathcal{G}_i}(P_4)=\ell_i$, then by the correspondence between the axes and pivots, $\mathfrak{p}_{\mathcal{G}_4}(P_j)=\ell_j$, and
+$$
+\mathfrak{p}_{\mathcal{G}_1}:(P_1,P_2,P_3)\mapsto (\ell_4, \ell_3, \ell_2),\quad \mathfrak{p}_{\mathcal{G}_2}:(P_1,P_2,P_3)\mapsto (\ell_3, \ell_4, \ell_1),\quad \mathfrak{p}_{\mathcal{G}_3}:(P_1,P_2,P_3)\mapsto (\ell_2, \ell_1, \ell_4)
+$$
+We conclude that the four triangles formed by three of the common tangents are all possible images of $P_1P_2P_3$ under the polar transformation with respect to $\mathcal{G}_i$. Since there exists an $i$ such that the polar transformation of $P_1P_2P_3$ with respect to $\mathcal{G}_i$ is the triangle formed by $\ell_1,\ell_2,\ell_3$ (not necessarily in this order), this follows from @thm-poleperspective.
 :::
 
 :::{.unnumbered-env}
 **Definition.**
-假設錐線 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 交於四相異點。令 $\mathscr{F}$ 為包含 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 的錐線族，$\mathscr{E}$ 為包含 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 的錐點族。由 @thm-existsfourconic，存在錐線 $\mathcal{G}$ 使得 $\mathfrak{p}_{\mathcal{G}}(\mathcal{C}_1)=\mathcal{C}_2$。考慮
-$$f_{\mathcal{G}}:\mathscr{F}\to \mathscr{E},\,\mathcal{C}\mapsto \mathfrak{p}_{\mathcal{G}}(\mathcal{C}),\,\mathcal{C}\in \mathscr{F}$$
-$f_\mathcal{G}$ 保交比，且由 @lem-commontangentintersectionperspective 的證明，$f_{\mathcal{G}}$ 將三對軸送到對應的三對樞，並交換 $\mathcal{C}_1$ 與 $\mathcal{C}_2$，這說明了 $f_{\mathcal{G}}$ 並不依賴於 $\mathcal{G}$ 的選取。定義 $\mathfrak{p}_{\mathcal{C}_1,\mathcal{C}_2}=f_\mathcal{G}$，則 $\mathfrak{p}_{\mathcal{C}_1,\mathcal{C}_2}:\mathscr{F}\to \mathscr{E}$ 是一個自然的函數。對偶地，有自然的函數 $\mathscr{E}\to \mathscr{F}$，也就是 $\mathfrak{p}_{\mathcal{C}_1,\mathcal{C}_2}^{-1}$。同樣記為 $\mathfrak{p}_{\mathcal{C}_1,\mathcal{C}_2}:\mathscr{E}\to \mathscr{F}$。
+Suppose that the conics $\mathcal{C}_1$ and $\mathcal{C}_2$ intersect at four distinct points. Let $\mathscr{F}$ be the pencil of conics containing $\mathcal{C}_1$ and $\mathcal{C}_2$, and $\mathscr{E}$ be the pencil of dual conics containing $\mathcal{T}_{\mathcal{C}_1}$ and 與 $\mathcal{T}_{\mathcal{C}_2}$. From @thm-existsfourconic, there exists a conic $\mathcal{G}$ such that $\mathfrak{p}_{\mathcal{G}}(\mathcal{C}_1)=\mathcal{C}_2$. Consider
+$$
+f_{\mathcal{G}}:\mathscr{F}\to \mathscr{E},\,\mathcal{C}\mapsto \mathfrak{p}_{\mathcal{G}}(\mathcal{C}),\,\mathcal{C}\in \mathscr{F}
+$$
+The map $f_\mathcal{G}$ is projective, and from the proof of @lem-commontangentintersectionperspective, $f_{\mathcal{G}}$ sends the three pairs of axes to the corresponding three pairs of pivots, and it swaps $\mathcal{C}_1$ and $\mathcal{C}_2$. This shows that $f_{\mathcal{G}}$ does not depend on the choice of $\mathcal{G}$. Define $\mathfrak{p}_{\mathcal{C}_1,\mathcal{C}_2}=f_\mathcal{G}$, then $\mathfrak{p}_{\mathcal{C}_1,\mathcal{C}_2}:\mathscr{F}\to \mathscr{E}$ is a natural map. Dually, there is a natural map $\mathscr{E}\to \mathscr{F}$, i.e. the map $\mathfrak{p}_{\mathcal{C}_1,\mathcal{C}_2}^{-1}$. We abuse of notation and write $\mathfrak{p}_{\mathcal{C}_1,\mathcal{C}_2}:\mathscr{E}\to \mathscr{F}$.
 :::
 
 :::{#thm-pencil-polar-locus}
-假設 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 交於四相異點。令 $\mathscr{F}$ 為包含 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 的錐線族。給定 $\mathcal{C}\in \mathscr{F}$。對於 $P\in \mathcal{C}$，令 $X\in \mathcal{C}_1$ 且 $X$ 對 $\mathcal{C}_1$ 的切線過 $P$，令 $Y\in \mathcal{C}_2$ 且 $Y$ 對 $\mathcal{C}_2$ 的切線過 $P$，則 $XY\in \mathfrak{p}_{\mathcal{C}_1,\mathcal{C}_2}(\mathcal{C})$。
+Assume that $\mathcal{C}_1$ and $\mathcal{C}_2$ intersect at four distinct points. Let $\mathscr{F}$ be the pencil of conics containing $\mathcal{C}_1$ and $\mathcal{C}_2$. Let $\mathcal{C}\in \mathscr{F}$. For any $P\in \mathcal{C}$, choose $X\in \mathcal{C}_1$ such that the tangent of $X$ to $\mathcal{C}_1$ passes through $P$, and choose $Y\in \mathcal{C}_2$ such that the tangent of $Y$ to $\mathcal{C}_2$ passes through $P$, then $XY\in \mathfrak{p}_{\mathcal{C}_1,\mathcal{C}_2}(\mathcal{C})$.
 :::
 
 :::{.callout-note collapse="true" icon="false"}
 ## Proof
-令 $\ell=XY$，$\ell$ 與 $\mathcal{C}_1,\mathcal{C}_2$ 分別再交於 $X',Y'$。令 $\ell_X,\ell_{X'}$ 為 $X,X'$ 分別對 $\mathcal{C}_1$ 的切線，$\ell_Y,\ell_{Y'}$ 為 $Y,Y'$ 分別對 $\mathcal{C}_2$ 的切線。定義
-$$\ell_X\cap \ell_Y=P,\quad \ell_X\cap \ell_{Y'}=Q,\quad \ell_{X'}\cap \ell_{Y'}=R,\quad \ell_{X'}\cap \ell_{Y}=S,\quad \ell_X\cap \ell_{X'}=U_1,\quad \ell_Y\cap \ell_{Y'}=U_2$$
-令 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 交於 $W_1,W_2,W_3,W_4$。對 $\mathcal{C}_1$ 上的四點 $X,X,X',X'$ 及直線 $W_1W_2$ 使用 DIT，
-$$(W_1,W_2),(\ell\cap W_1W_2,\ell\cap W_1W_2), (\ell_X\cap W_1W_2,\ell_{X'}\cap W_1W_2)$$
-為對合，同理 $(\ell_Y\cap W_1W_2,\ell_{Y'}\cap W_1W_2)$ 也在這個對合中。對四點 $PQRS$ 及直線 $\ell$ 使用 DIT 可知 $PQRSW_1W_2$ 共錐線，同理 $W_3,W_4$ 也在這條錐線上，故 $P,Q,R,S\in \mathcal{C}$。
+Let $\ell=XY$, and $\ell$ intersects $\mathcal{C}_1,\mathcal{C}_2$ again at $X',Y'$. Let $\ell_X,\ell_{X'}$ be the tangents of $X,X'$ to $\mathcal{C}_1$, respectively, and let $\ell_Y,\ell_{Y'}$ be the tangents of $Y,Y'$ to $\mathcal{C}_2$, respectively. Define
+$$
+\ell_X\cap \ell_Y=P,\quad \ell_X\cap \ell_{Y'}=Q,\quad \ell_{X'}\cap \ell_{Y'}=R,\quad \ell_{X'}\cap \ell_{Y}=S,\quad \ell_X\cap \ell_{X'}=U_1,\quad \ell_Y\cap \ell_{Y'}=U_2
+$$
+Let $\mathcal{C}_1$ and $\mathcal{C}_2$ intersect at $W_1,W_2,W_3,W_4$. Apply DIT to the four points $X,X,X',X'$ on $\mathcal{C}_1$ and the line $W_1W_2$,
+$$
+(W_1,W_2),(\ell\cap W_1W_2,\ell\cap W_1W_2), (\ell_X\cap W_1W_2,\ell_{X'}\cap W_1W_2)
+$$
+is an involution. Similarly, $(\ell_Y\cap W_1W_2,\ell_{Y'}\cap W_1W_2)$ is in this involution. Apply DIT to the quadrangle $PQRS$ and the line $\ell$, we see that $PQRSW_1W_2$ are conconic, and similarly, $W_3,W_4$ are on this conic. We conclude that $P,Q,R,S\in \mathcal{C}$.
 
-令 $ABC$ 為 $W_1W_2W_3W_4$ 的西瓦三角形，則 $ABC$ 關於 $\mathcal{C}_1,\mathcal{C}_2,\mathcal{C}$ 自共軛，且以 $ABC$ 為基底三角形時，$\mathfrak{p}_{\mathcal{C}_i}=U_i\times\ell$（$i=1,2$）。由 Brocard 定理，$U_1,U_2$ 關於 $\mathcal{C}$ 共軛。令 $U$ 為等共軛 $U_1\times U_2$ 的不動點，則 $U\in \mathcal{C}$。定義 $\mathfrak{p}_\mathcal{G}=U\times \ell$，則 $\mathfrak{p}_{\mathcal{G}}(\ell)=U\in \mathcal{C}$，由 @thm-existsfourconic 的證明，$\ell\in \mathfrak{p}_{\mathcal{C}_1,\mathcal{C}_2}(\mathcal{C})$。
+Let $ABC$ be the cevian triangle of $W_1W_2W_3W_4$, then $ABC$ is self-conjugate with respect to $\mathcal{C}_1,\mathcal{C}_2,\mathcal{C}$. Let $ABC$ be the reference triangle, then $\mathfrak{p}_{\mathcal{C}_i}=U_i\times\ell$ ($i=1,2$). By Brocard theorem, $U_1,U_2$ are conjugate with respect to $\mathcal{C}$. Let $U$ be a fixed point of $U_1\times U_2$, then $U\in \mathcal{C}$. Define $\mathfrak{p}_\mathcal{G}=U\times \ell$, then $\mathfrak{p}_{\mathcal{G}}(\ell)=U\in \mathcal{C}$. By the proof of @thm-existsfourconic, $\ell\in \mathfrak{p}_{\mathcal{C}_1,\mathcal{C}_2}(\mathcal{C})$.
 :::
 
-這給了一個 $\mathfrak{p}_{\mathcal{C}_1,\mathcal{C}_2}(\mathcal{C})$ 的構造，且不依賴於其他錐線的選取。
+This gives a construction of $\mathfrak{p}_{\mathcal{C}_1,\mathcal{C}_2}(\mathcal{C})$ that does not depend on the choice of other conics.
 
 :::{#lem-conicpolarexchangeponcelet}
 假設 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 交於四相異點，且滿足 $\mathfrak{p}_{\mathcal{C}_1}(\mathcal{C}_2)=\mathfrak{p}_{\mathcal{C}_2}(\mathcal{C}_1)$，則存在一三角形 $UVW$ 使得 $\mathcal{C}_1$ 通過 $U,V,W$ 且 $\mathcal{C}_2$ 為 $UVW$ 的內切錐線（$\mathcal{C}_1,\mathcal{C}_2$ 交換也存在）。
