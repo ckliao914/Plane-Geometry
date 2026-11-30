@@ -700,15 +700,25 @@ Let $\mathcal{C}_a,\mathcal{C}_b,\mathcal{C}_c$ be conics. Assume that $\mathcal
 
 :::{.callout-note collapse="true" icon="false"}
 ## Proof
-令 $A=A_1A_2\cap A_3A_4$，$\ell_a=S_aT_a$，對稱地定義 $B,\,\ell_b,\,C,\,\ell_c$。由 @lem-axisconcurrentsym，有另外三組共點在 $P$ 關於 $ABC$ 的反西瓦三角形頂點。令 $g_a$ 為 $\mathbb{L}_A$ 上對 $(A_1A_2|A_3A_4)$ 的調和共軛，則 $g_a(AB)=AC$。注意到 $A$ 對 $\mathcal{C}_b$ 與 $\mathcal{C}_c$ 的極線皆為 $\ell_a$，考慮函數
-$$f_a:\ell_a\to \ell_a,\,X\mapsto \mathfrak{p}_{\mathcal{C}_c}(g_a(\mathfrak{p}_{\mathcal{C}_b}(X)))$$
-則由 Brocard 定理有 $(A_1A_3\cap A_2A_4,A_1A_4\cap A_2A_3)$ 為 $f_a$ 下的對合相互對（故 $f$ 為對合），且 $f_a(\ell_a\cap \ell_c)=\mathfrak{p}_{\mathcal{C}_c}(g_a(AC))=\ell_a\cap \ell_b$。由 @lem-perspectiveviacommontangent，$g_a(\mathfrak{p}_{\mathcal{C}_b}(S_a))=\mathfrak{p}_{\mathcal{C}_c}(S_a)$，也就是 $S_a$（$T_a$ 同理）為 $f_a$ 的不動點，故 $f_a$ 為對 $S_a|T_a$ 的調和共軛。對稱地定義 $f_b,f_c$。
+Define $A=A_1A_2\cap A_3A_4$, $\ell_a=S_aT_a$, and define $B,\,\ell_b,\,C,\,\ell_c$ analogously. By @lem-axisconcurrentsym, there are three other concurrent triples, and the concurrency points are the vertices of the anticevian triangle of $P$ with respect to $ABC$. Let $g_a$ be the harmonic conjugation on $\mathbb{L}_A$ with respect to $A_1A_2|A_3A_4$, then $g_a(AB)=AC$. Note that the polars of $A$ with respect to $\mathcal{C}_b$ and $\mathcal{C}_c$ are both $\ell_a$. Consider the map
+$$
+f_a:\ell_a\to \ell_a,\,X\mapsto \mathfrak{p}_{\mathcal{C}_c}(g_a(\mathfrak{p}_{\mathcal{C}_b}(X)))
+$$
+By Brocard theorem, $f_a$ swaps the pair $(A_1A_3\cap A_2A_4,A_1A_4\cap A_2A_3)$ (so $f_a$ is an involution), and 
+$$
+f_a(\ell_a\cap \ell_c)=\mathfrak{p}_{\mathcal{C}_c}(g_a(AC))=\ell_a\cap \ell_b
+$$
+By @lem-perspectiveviacommontangent, $g_a(\mathfrak{p}_{\mathcal{C}_b}(S_a))=\mathfrak{p}_{\mathcal{C}_c}(S_a)$, i.e. $S_a$ (and $T_a$ similarly) is a fixed point of $f_a$. We see that $f_a$ is the harmonic conjugation with respect to $S_a|T_a$. Define $f_b,f_c$ similarly.
 
-考慮 $\ell_a,\ell_b,\ell_c$ 構成的三角形 $A'B'C'$，則 $(S_a,T_a)(S_b,T_b)(S_c,T_c)$ 為完全四線形若且唯若 $f_a,f_b,f_c$ 在 $A'B'C'$ 上定義了一個等共軛，由 Carnot 定理（@lem-carnot），僅需證明 $X,f_a(X),Y,f_b(Y),Z,f_c(Z)$ 共錐線對於某組 $X\in \ell_a,Y\in \ell_b,Z\in \ell_c$ 的選取。考慮選取 $X=\mathfrak{p}_{\mathcal{C}_b}(A_1A_2)$，此時 $f_a(X)=\mathfrak{p}_{\mathcal{C}_c}(A_1A_2)$，對稱地取 $Y$ 與 $Z$，則要證明
-$$\mathfrak{p}_{\mathcal{C}_b}(A_1A_2),\,\mathfrak{p}_{\mathcal{C}_c}(A_1A_2),\,\mathfrak{p}_{\mathcal{C}_c}(B_1B_2),\,\mathfrak{p}_{\mathcal{C}_a}(B_1B_2),\,\mathfrak{p}_{\mathcal{C}_a}(C_1C_2),\,\mathfrak{p}_{\mathcal{C}_b}(C_1C_2)\text{ 共錐線}$$
-注意到 $B_1,\,B_2,\,C_1,\,C_2,\,\mathfrak{p}_{\mathcal{C}_a}(B_1B_2),\,\mathfrak{p}_{\mathcal{C}_a}(C_1C_2)$ 共錐線 $\mathcal{C}_A$，因為
-$$B_1(\mathfrak{p}_{\mathcal{C}_a}(B_1B_2),\mathfrak{p}_{\mathcal{C}_a}(C_1C_2);C_1,C_2)=-1=B_2(\mathfrak{p}_{\mathcal{C}_a}(B_1B_2),\mathfrak{p}_{\mathcal{C}_a}(C_1C_2);C_1,C_2)$$
-同理定義錐線 $\mathcal{C}_B,\,\mathcal{C}_C$。因為 $\mathfrak{p}_{\mathcal{C}_A}(P)$ 交 $\mathcal{C}_A$ 於 $\mathfrak{p}_{\mathcal{C}_a}(B_1B_2),\,\mathfrak{p}_{\mathcal{C}_a}(C_1C_2)$，同理由 @lem-axisconcurrentcarnot 可知 $\mathfrak{p}_{\mathcal{C}_b}(A_1A_2),\,\mathfrak{p}_{\mathcal{C}_c}(A_1A_2),\,\mathfrak{p}_{\mathcal{C}_c}(B_1B_2),\,\mathfrak{p}_{\mathcal{C}_a}(B_1B_2),\,\mathfrak{p}_{\mathcal{C}_a}(C_1C_2),\,\mathfrak{p}_{\mathcal{C}_b}(C_1C_2)$ 共錐線，這說明了 $(S_a,T_a)(S_b,T_b)(S_c,T_c)$ 為完全四線形。
+Consider the triangle $A'B'C'$ formed by $\ell_a,\ell_b,\ell_c$, then $(S_a,T_a)(S_b,T_b)(S_c,T_c)$ is a complete quadrilateral if and only if $f_a,f_b,f_c$ define an isoconjugation on $A'B'C'$, and by Carnot theorem (@lem-carnot), it suffices to show that $X,f_a(X),Y,f_b(Y),Z,f_c(Z)$ are conconic for some choices of points $X\in \ell_a,Y\in \ell_b,Z\in \ell_c$. Consider $X=\mathfrak{p}_{\mathcal{C}_b}(A_1A_2)$ and $Y,Z$ similarly. In this case, $f_a(X)=\mathfrak{p}_{\mathcal{C}_c}(A_1A_2)$. We have to show that
+$$
+\mathfrak{p}_{\mathcal{C}_b}(A_1A_2),\,\mathfrak{p}_{\mathcal{C}_c}(A_1A_2),\,\mathfrak{p}_{\mathcal{C}_c}(B_1B_2),\,\mathfrak{p}_{\mathcal{C}_a}(B_1B_2),\,\mathfrak{p}_{\mathcal{C}_a}(C_1C_2),\,\mathfrak{p}_{\mathcal{C}_b}(C_1C_2)
+$$
+are conconic. Note that $B_1,\,B_2,\,C_1,\,C_2,\,\mathfrak{p}_{\mathcal{C}_a}(B_1B_2),\,\mathfrak{p}_{\mathcal{C}_a}(C_1C_2)$ lie on the same conic since
+$$
+B_1(\mathfrak{p}_{\mathcal{C}_a}(B_1B_2),\mathfrak{p}_{\mathcal{C}_a}(C_1C_2);C_1,C_2)=-1=B_2(\mathfrak{p}_{\mathcal{C}_a}(B_1B_2),\mathfrak{p}_{\mathcal{C}_a}(C_1C_2);C_1,C_2)
+$$
+Call this conic $\mathcal{C}_A$, and analogously define the conics $\mathcal{C}_B,\,\mathcal{C}_C$. Since $\mathfrak{p}_{\mathcal{C}_A}(P)$ intersects $\mathcal{C}_A$ at $\mathfrak{p}_{\mathcal{C}_a}(B_1B_2),\,\mathfrak{p}_{\mathcal{C}_a}(C_1C_2)$, and similarly by @lem-axisconcurrentcarnot, it follows that $\mathfrak{p}_{\mathcal{C}_b}(A_1A_2),\,\mathfrak{p}_{\mathcal{C}_c}(A_1A_2),\,\mathfrak{p}_{\mathcal{C}_c}(B_1B_2),\,\mathfrak{p}_{\mathcal{C}_a}(B_1B_2),\,\mathfrak{p}_{\mathcal{C}_a}(C_1C_2),\,\mathfrak{p}_{\mathcal{C}_b}(C_1C_2)$ are conconic. This shows that $(S_a,T_a)(S_b,T_b)(S_c,T_c)$ is a complete quadrilateral.
 :::
 
 :::{.unnumbered-env}
