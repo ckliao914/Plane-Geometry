@@ -746,16 +746,16 @@ Let $\mathcal{C}$, $\mathcal{C}_1$ be conics, and let $\mathfrak{p}_\mathcal{C}(
 
 (1) For $X\in \mathbb{P}$, $\mathfrak{p}_{\mathcal{C}_2}(X)=\mathfrak{p}_{\mathcal{C}}( \mathfrak{p}_{\mathcal{C}_1}( \mathfrak{p}_{\mathcal{C}}(X)))$.
 
-(2) If $\mathcal{C}$ and $\mathcal{C}_1$ intersect at four distinct points whose cevian triangle is $ABC$, then $\mathcal{C}$ and $\mathcal{C}_2$ also intersect at four distinct poiints whose cevian triangle is $ABC$.
+(2) If $\mathcal{C}$ and $\mathcal{C}_1$ intersect at four distinct points whose cevian triangle is $ABC$, then $\mathcal{C}$ and $\mathcal{C}_2$ also intersect at four distinct points whose cevian triangle is $ABC$.
 
 (3) Suppose that $\mathcal{C}_1=\mathcal{C}_2\neq \mathcal{C}$, then $\mathcal{C}$ and $\mathcal{C}_1$ are tangent at two distinct points.
 :::
 
 :::{.callout-note collapse="true" icon="false"}
 ## Proof
-Since $\mathfrak{p}=\mathfrak{p}_{\mathcal{C}}\circ \mathfrak{p}_{\mathcal{C}_1}\circ \mathfrak{p}_{\mathcal{C}}$ is a dual transformation and $\mathfrak{p}(X)=\mathfrak{p}_{\mathcal{C}_2}(X)$ for all $X\in \mathcal{C}_2$, we see that (1) is true.
+Since $\mathfrak{p}=\mathfrak{p}_{\mathcal{C}}\circ \mathfrak{p}_{\mathcal{C}_1}\circ \mathfrak{p}_{\mathcal{C}}$ is a dual transformation and $\mathfrak{p}(X)=\mathfrak{p}_{\mathcal{C}_2}(X)$ for all $X\in \mathcal{C}_2$, (1) holds.
 
-By (1), $\mathfrak{p}_{\mathcal{C}_1}( \mathfrak{p}_{\mathcal{C}}(X))=\mathfrak{p}_{\mathcal{C}}( \mathfrak{p}_{\mathcal{C}_2}(X))$, so the cevian triangle $ABC$ of the fixed points of $\mathfrak{p}_{\mathcal{C}_1}\circ \mathfrak{p}_{\mathcal{C}}$ and $\mathfrak{p}_{\mathcal{C}}\circ \mathfrak{p}_{\mathcal{C}_2}$, i.e. the four distinct intersections ($\mathcal{C},\mathcal{C}_1$ intersect at four distinct points, and apply @thm-intersectmulti), are the same. This proves (2).
+By (1), $\mathfrak{p}_{\mathcal{C}_1}( \mathfrak{p}_{\mathcal{C}}(X))=\mathfrak{p}_{\mathcal{C}}( \mathfrak{p}_{\mathcal{C}_2}(X))$, so the fixed points of $\mathfrak{p}_{\mathcal{C}_1}\circ \mathfrak{p}_{\mathcal{C}}$ and that of $\mathfrak{p}_{\mathcal{C}}\circ \mathfrak{p}_{\mathcal{C}_2}$, i.e. the four distinct intersections ($\mathcal{C},\mathcal{C}_1$ intersect at four distinct points, and apply @thm-intersectmulti), share the same cevian triangle $ABC$. This proves (2).
 
 Suppose that $\mathcal{C}_1=\mathcal{C}_2$. From (1), let $\rho=\mathfrak{p}_{\mathcal{C}_1}\circ \mathfrak{p}_{\mathcal{C}}$, then $\rho\circ\rho$ is the identity. By @lem-perspectiveinvolution, $\rho$ is an involutive transformation ($\rho$ is not the identity, otherwise $\mathcal{C}=\mathcal{C}_1$). By @thm-intersectmulti, $\mathcal{C},\,\mathcal{C}_1$ are tangent at two distinct points.
 :::
@@ -766,12 +766,12 @@ In @lem-conicpolar (3), let $\mathcal{C}$ and $\mathcal{C}_1$ be tangent at $P,Q
 :::
 
 :::{#thm-existsfourconic}
-Suppose that $\mathcal{C}_1$ and $\mathcal{C}_2$ intersect at $4$ distinct points, then there exists exactly $4$ conics $\mathcal{G}$ such that $\mathfrak{p}_\mathcal{G}(\mathcal{C}_1)=\mathcal{C}_2$.
+Suppose that $\mathcal{C}_1$ and $\mathcal{C}_2$ intersect at $4$ distinct points, then there exist exactly $4$ conics $\mathcal{G}$ such that $\mathfrak{p}_\mathcal{G}(\mathcal{C}_1)=\mathcal{C}_2$.
 :::
 
 :::{.callout-note collapse="true" icon="false"}
 ## Proof
-Suppose that conic $\mathcal{G}$ satisfies $\mathfrak{p}_\mathcal{G}(\mathcal{C}_1)=\mathcal{C}_2$. If $\mathcal{G}$ and $\mathcal{C}_1$ are tangent, then $\mathcal{G}$ and $\mathcal{C}_2$ are tangent at the same point, contradiction, so $\mathcal{G}$ and $\mathcal{C}_1$ intersect at $4$ distinct points, whose cevian triangle is $ABC$. By @lem-conicpolar, $ABC$ is a self-conjugate triangle with respect to the conics $\mathcal{G},\,\mathcal{C}_1,\,\mathcal{C}_2$. Fix a line $\ell$, there exists three points $U,U_1,U_2$ such that on $ABC$,
+Suppose that conic $\mathcal{G}$ satisfies $\mathfrak{p}_\mathcal{G}(\mathcal{C}_1)=\mathcal{C}_2$. If $\mathcal{G}$ and $\mathcal{C}_1$ are tangent, then $\mathcal{G}$ and $\mathcal{C}_2$ are tangent at the same point, contradiction, so $\mathcal{G}$ and $\mathcal{C}_1$ intersect at $4$ distinct points, whose cevian triangle is $ABC$. By @lem-conicpolar, $ABC$ is a self-conjugate triangle with respect to the conics $\mathcal{G},\,\mathcal{C}_1,\,\mathcal{C}_2$. Fix a line $\ell$, there exist three points $U,U_1,U_2$ such that on $ABC$,
 $$
 \mathfrak{p}_\mathcal{G}=U\times \ell,\,\mathfrak{p}_{\mathcal{C}_1}=U_1\times \ell,\,\mathfrak{p}_{\mathcal{C}_2}=U_2\times \ell
 $$
@@ -779,7 +779,7 @@ By @lem-conicpolar, $\mathfrak{p}_{\mathcal{C}_1}( \mathfrak{p}_{\mathcal{G}}(X)
 $$
 U_1\times \ell\div (U\times \ell\div X)=U\times \ell\div (U_2\times \ell\div X)\iff U_1\times U_2=U\times U
 $$
-We conclude that $U$ is a fixed point of the isoconjugation $U_1\times U_2$. There are $4$ fixed points, so there are $4$ possibilities of the polar transformation $\mathfrak{p}_\mathcal{G}=U\times \ell$. This gives the construction of the $4$ conics such that $\mathfrak{p}_\mathcal{G}(\mathcal{C}_1)=\mathcal{C}_2$.
+We conclude that $U$ is a fixed point of the isoconjugation $U_1\times U_2$. There are $4$ fixed points, so there are $4$ possibilities for the polar transformation $\mathfrak{p}_\mathcal{G}=U\times \ell$. This gives the construction of the $4$ conics such that $\mathfrak{p}_\mathcal{G}(\mathcal{C}_1)=\mathcal{C}_2$.
 :::
 
 :::{#lem-commontangentintersectionperspective}
@@ -788,9 +788,9 @@ Let $\mathcal{C}_1,\mathcal{C}_2$ be two conics that are not tangent. Suppose th
 
 :::{.callout-note collapse="true" icon="false"}
 ## Proof
-Suppose that the fourth intersection of the conics is $A_4$, and the fourth common tangents of them is $\ell_4$. Consider the four conics $\mathcal{G}_i$ ($i=1,2,3,4$) such that $\mathfrak{p}_{\mathcal{G}_i}(\mathcal{C}_1)=\mathcal{C}_2$, and let $ABC$ be the self-conjugate triangle with respect to $\mathcal{C}_1,\mathcal{C}_2,\mathcal{G}_i$. Note that the correspondence between the three pairs of opposite axes and the three pairs of opposite pivots of $\mathcal{C}_1,\mathcal{C}_2$ is defined by the correspondence of the vertices and sides of $ABC$. Note that the polar of the four intersections of $\mathcal{C}_1,\mathcal{C}_2$ with respect to $\mathcal{G}_i$ are the four common tangents, and the polar transformations preserves the correspondence of the pairs of axes and pivots.
+Suppose that the fourth intersection of the conics is $A_4$, and the fourth common tangent of them is $\ell_4$. Consider the four conics $\mathcal{G}_i$ ($i=1,2,3,4$) such that $\mathfrak{p}_{\mathcal{G}_i}(\mathcal{C}_1)=\mathcal{C}_2$, and let $ABC$ be the self-conjugate triangle with respect to $\mathcal{C}_1,\mathcal{C}_2,\mathcal{G}_i$. Note that the correspondence between the three pairs of opposite axes and the three pairs of opposite pivots of $\mathcal{C}_1,\mathcal{C}_2$ is defined by the correspondence of the vertices and sides of $ABC$. Note that the polar of the four intersections of $\mathcal{C}_1,\mathcal{C}_2$ with respect to $\mathcal{G}_i$ are the four common tangents, and the polar transformations preserves the correspondence of the pairs of axes and pivots.
 
-We aim to show that the four possible images of $P_1P_2P_3$ under the polar transformation with respect to $\mathcal{G}_i$ ($i=1,2,3,4$) are the four triangles formed by three of the four common tangents. Without loss of generality, let the pair of axes $(P_1P_2,\,P_3P_4)$ correspond to the pair of pivots $(\ell_1\cap \ell_2,\,\ell_3\cap \ell_4)$, and the correspondence of the other two pairs are by the indices ($(P_1P_3,\,P_2P_4)$ correspond to $(\ell_1\cap \ell_3,\,\ell_2\cap \ell_4)$). We may furthermore assume that for $i=1,2,3,4$, $\mathfrak{p}_{\mathcal{G}_i}(P_4)=\ell_i$, then by the correspondence between the axes and pivots, $\mathfrak{p}_{\mathcal{G}_4}(P_j)=\ell_j$, and
+We aim to show that the four possible images of $P_1P_2P_3$ under the polar transformation with respect to $\mathcal{G}_i$ ($i=1,2,3,4$) are the four triangles formed by three of the four common tangents. Without loss of generality, let the pair of axes $(P_1P_2,\,P_3P_4)$ correspond to the pair of pivots $(\ell_1\cap \ell_2,\,\ell_3\cap \ell_4)$, and let the correspondence of the other two pairs follow the indices ($(P_1P_3,\,P_2P_4)$ correspond to $(\ell_1\cap \ell_3,\,\ell_2\cap \ell_4)$). We may furthermore assume that for $i=1,2,3,4$, $\mathfrak{p}_{\mathcal{G}_i}(P_4)=\ell_i$, then by the correspondence between the axes and pivots, $\mathfrak{p}_{\mathcal{G}_4}(P_j)=\ell_j$, and
 $$
 \mathfrak{p}_{\mathcal{G}_1}:(P_1,P_2,P_3)\mapsto (\ell_4, \ell_3, \ell_2),\quad \mathfrak{p}_{\mathcal{G}_2}:(P_1,P_2,P_3)\mapsto (\ell_3, \ell_4, \ell_1),\quad \mathfrak{p}_{\mathcal{G}_3}:(P_1,P_2,P_3)\mapsto (\ell_2, \ell_1, \ell_4)
 $$
@@ -799,11 +799,11 @@ We conclude that the four triangles formed by three of the common tangents are a
 
 :::{.unnumbered-env}
 **Definition.**
-Suppose that the conics $\mathcal{C}_1$ and $\mathcal{C}_2$ intersect at four distinct points. Let $\mathscr{F}$ be the pencil of conics containing $\mathcal{C}_1$ and $\mathcal{C}_2$, and $\mathscr{E}$ be the pencil of dual conics containing $\mathcal{T}_{\mathcal{C}_1}$ and 與 $\mathcal{T}_{\mathcal{C}_2}$. From @thm-existsfourconic, there exists a conic $\mathcal{G}$ such that $\mathfrak{p}_{\mathcal{G}}(\mathcal{C}_1)=\mathcal{C}_2$. Consider
+Suppose that the conics $\mathcal{C}_1$ and $\mathcal{C}_2$ intersect at four distinct points. Let $\mathscr{F}$ be the pencil of conics containing $\mathcal{C}_1$ and $\mathcal{C}_2$, and $\mathscr{E}$ be the pencil of dual conics containing $\mathcal{T}_{\mathcal{C}_1}$ and $\mathcal{T}_{\mathcal{C}_2}$. From @thm-existsfourconic, there exists a conic $\mathcal{G}$ such that $\mathfrak{p}_{\mathcal{G}}(\mathcal{C}_1)=\mathcal{C}_2$. Consider
 $$
 f_{\mathcal{G}}:\mathscr{F}\to \mathscr{E},\,\mathcal{C}\mapsto \mathfrak{p}_{\mathcal{G}}(\mathcal{C}),\,\mathcal{C}\in \mathscr{F}
 $$
-The map $f_\mathcal{G}$ is projective, and from the proof of @lem-commontangentintersectionperspective, $f_{\mathcal{G}}$ sends the three pairs of axes to the corresponding three pairs of pivots, and it swaps $\mathcal{C}_1$ and $\mathcal{C}_2$. This shows that $f_{\mathcal{G}}$ does not depend on the choice of $\mathcal{G}$. Define $\mathfrak{p}_{\mathcal{C}_1,\mathcal{C}_2}=f_\mathcal{G}$, then $\mathfrak{p}_{\mathcal{C}_1,\mathcal{C}_2}:\mathscr{F}\to \mathscr{E}$ is a natural map. Dually, there is a natural map $\mathscr{E}\to \mathscr{F}$, i.e. the map $\mathfrak{p}_{\mathcal{C}_1,\mathcal{C}_2}^{-1}$. We abuse of notation and write $\mathfrak{p}_{\mathcal{C}_1,\mathcal{C}_2}:\mathscr{E}\to \mathscr{F}$.
+The map $f_\mathcal{G}$ is projective, and from the proof of @lem-commontangentintersectionperspective, $f_{\mathcal{G}}$ sends the three pairs of axes to the corresponding three pairs of pivots, and it swaps $\mathcal{C}_1$ and $\mathcal{C}_2$. This shows that $f_{\mathcal{G}}$ does not depend on the choice of $\mathcal{G}$. Define $\mathfrak{p}_{\mathcal{C}_1,\mathcal{C}_2}=f_\mathcal{G}$, then $\mathfrak{p}_{\mathcal{C}_1,\mathcal{C}_2}:\mathscr{F}\to \mathscr{E}$ is a natural map. Dually, there is a natural map $\mathscr{E}\to \mathscr{F}$, i.e. the map $\mathfrak{p}_{\mathcal{C}_1,\mathcal{C}_2}^{-1}$. By a slight abuse of notation, we also write $\mathfrak{p}_{\mathcal{C}_1,\mathcal{C}_2}:\mathscr{E}\to \mathscr{F}$.
 :::
 
 :::{#thm-pencil-polar-locus}
@@ -812,7 +812,7 @@ Assume that $\mathcal{C}_1$ and $\mathcal{C}_2$ intersect at four distinct point
 
 :::{.callout-note collapse="true" icon="false"}
 ## Proof
-Let $\ell=XY$, and $\ell$ intersects $\mathcal{C}_1,\mathcal{C}_2$ again at $X',Y'$. Let $\ell_X,\ell_{X'}$ be the tangents of $X,X'$ to $\mathcal{C}_1$, respectively, and let $\ell_Y,\ell_{Y'}$ be the tangents of $Y,Y'$ to $\mathcal{C}_2$, respectively. Define
+Let $\ell=XY$ intersect $\mathcal{C}_1,\mathcal{C}_2$ again at $X',Y'$. Let $\ell_X,\ell_{X'}$ be the tangents of $X,X'$ to $\mathcal{C}_1$, respectively, and let $\ell_Y,\ell_{Y'}$ be the tangents of $Y,Y'$ to $\mathcal{C}_2$, respectively. Define
 $$
 \ell_X\cap \ell_Y=P,\quad \ell_X\cap \ell_{Y'}=Q,\quad \ell_{X'}\cap \ell_{Y'}=R,\quad \ell_{X'}\cap \ell_{Y}=S,\quad \ell_X\cap \ell_{X'}=U_1,\quad \ell_Y\cap \ell_{Y'}=U_2
 $$
@@ -822,34 +822,38 @@ $$
 $$
 is an involution. Similarly, $(\ell_Y\cap W_1W_2,\ell_{Y'}\cap W_1W_2)$ is in this involution. Apply DIT to the quadrangle $PQRS$ and the line $\ell$, we see that $PQRSW_1W_2$ are conconic, and similarly, $W_3,W_4$ are on this conic. We conclude that $P,Q,R,S\in \mathcal{C}$.
 
-Let $ABC$ be the cevian triangle of $W_1W_2W_3W_4$, then $ABC$ is self-conjugate with respect to $\mathcal{C}_1,\mathcal{C}_2,\mathcal{C}$. Let $ABC$ be the reference triangle, then $\mathfrak{p}_{\mathcal{C}_i}=U_i\times\ell$ ($i=1,2$). By Brocard theorem, $U_1,U_2$ are conjugate with respect to $\mathcal{C}$. Let $U$ be a fixed point of $U_1\times U_2$, then $U\in \mathcal{C}$. Define $\mathfrak{p}_\mathcal{G}=U\times \ell$, then $\mathfrak{p}_{\mathcal{G}}(\ell)=U\in \mathcal{C}$. By the proof of @thm-existsfourconic, $\ell\in \mathfrak{p}_{\mathcal{C}_1,\mathcal{C}_2}(\mathcal{C})$.
+Let $ABC$ be the cevian triangle of $W_1W_2W_3W_4$, then $ABC$ is self-conjugate with respect to $\mathcal{C}_1,\mathcal{C}_2,\mathcal{C}$. Taking $ABC$ as the reference triangle, we have $\mathfrak{p}_{\mathcal{C}_i}=U_i\times\ell$ ($i=1,2$). By Brocard theorem, $U_1,U_2$ are conjugate with respect to $\mathcal{C}$. Let $U$ be a fixed point of $U_1\times U_2$, then $U\in \mathcal{C}$. Define $\mathfrak{p}_\mathcal{G}=U\times \ell$, then $\mathfrak{p}_{\mathcal{G}}(\ell)=U\in \mathcal{C}$. By the proof of @thm-existsfourconic, $\ell\in \mathfrak{p}_{\mathcal{C}_1,\mathcal{C}_2}(\mathcal{C})$.
 :::
 
 This gives a construction of $\mathfrak{p}_{\mathcal{C}_1,\mathcal{C}_2}(\mathcal{C})$ that does not depend on the choice of other conics.
 
 :::{#lem-conicpolarexchangeponcelet}
-假設 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 交於四相異點，且滿足 $\mathfrak{p}_{\mathcal{C}_1}(\mathcal{C}_2)=\mathfrak{p}_{\mathcal{C}_2}(\mathcal{C}_1)$，則存在一三角形 $UVW$ 使得 $\mathcal{C}_1$ 通過 $U,V,W$ 且 $\mathcal{C}_2$ 為 $UVW$ 的內切錐線（$\mathcal{C}_1,\mathcal{C}_2$ 交換也存在）。
+Assume that $\mathcal{C}_1$ and $\mathcal{C}_2$ intersect at four distinct points such that $\mathfrak{p}_{\mathcal{C}_1}(\mathcal{C}_2)=\mathfrak{p}_{\mathcal{C}_2}(\mathcal{C}_1)$. There exists a triangle $UVW$ such that $\mathcal{C}_1$ is a circumconic of $U,V,W$ and $\mathcal{C}_2$ is an inconic of $UVW$ (such triangle also exists when $\mathcal{C}_1,\mathcal{C}_2$ are swapped).
 :::
 
 :::{.callout-note collapse="true" icon="false"}
 ## Proof
-令 $ABC$ 為 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 的自共軛三角形。令 $\ell$ 為 $\mathcal{C}_1$ 與 $\mathcal{C}_2$ 的公切線，且 $\ell$ 分別切 $\mathcal{C}_1,\mathcal{C}_2$ 於 $Q,R$，$\ell$ 的三線性極點為 $P$。令 $\mathcal{C}_3=\mathfrak{p}_{\mathcal{C}_1}(\mathcal{C}_2)=\mathfrak{p}_{\mathcal{C}_2}(\mathcal{C}_1)$，則由 @lem-conicpolar，
-$$\mathfrak{p}_{\mathcal{C}_3}=\mathfrak{p}_{\mathcal{C}_1}\circ \mathfrak{p}_{\mathcal{C}_2}\circ \mathfrak{p}_{\mathcal{C}_1}=\mathfrak{p}_{\mathcal{C}_2}\circ \mathfrak{p}_{\mathcal{C}_1}\circ \mathfrak{p}_{\mathcal{C}_2}$$
-因為 $\mathfrak{p}_{\mathcal{C}_1}=\ell\times Q,\,\mathfrak{p}_{\mathcal{C}_2}=\ell\times R$，代入上式可知 $Q\times Q\times Q=R\times R\times R$，且 $QR$ 不通過 $ABC$ 三頂點。在 $Q$-座標下，$Q=(1:1:1)$，$R$ 只可能是 $(1:\zeta_3^1:\zeta_3^2)$ 或 $(1:\zeta_3^2:\zeta_3^1)$，其中 $\zeta_3=e^{\frac{2\pi i}3}$ 為三次單位根，故 $R$ 在 $Q$ 的三線性極線上，同理 $Q$ 亦在 $R$ 的三線性極線上。由 @lem-thirdrootofunitypoints，$P,Q,R$ 其中一點的三線性極線通過另外兩點。
+Let $ABC$ be the self-conjugate triangle with respect to $\mathcal{C}_1$ and $\mathcal{C}_2$ (and let the reference triangle be $ABC$). Let $\ell$ be a common tangent of $\mathcal{C}_1$ and $\mathcal{C}_2$ that is tangent to $\mathcal{C}_1,\mathcal{C}_2$ at $Q,R$, and let the tripole of $\ell$ be $P$. Let $\mathcal{C}_3=\mathfrak{p}_{\mathcal{C}_1}(\mathcal{C}_2)=\mathfrak{p}_{\mathcal{C}_2}(\mathcal{C}_1)$, then by @lem-conicpolar,
+$$
+\mathfrak{p}_{\mathcal{C}_3}=\mathfrak{p}_{\mathcal{C}_1}\circ \mathfrak{p}_{\mathcal{C}_2}\circ \mathfrak{p}_{\mathcal{C}_1}=\mathfrak{p}_{\mathcal{C}_2}\circ \mathfrak{p}_{\mathcal{C}_1}\circ \mathfrak{p}_{\mathcal{C}_2}
+$$
+Since $\mathfrak{p}_{\mathcal{C}_1}=\ell\times Q,\,\mathfrak{p}_{\mathcal{C}_2}=\ell\times R$, plugging into the above equation, we see that $Q\times Q\times Q=R\times R\times R$, and $QR$ does not pass through the vertices of $ABC$. Under the $Q$-coordinate, $Q=(1:1:1)$, then $R$ is equal to $(1:\zeta_3^1:\zeta_3^2)$ or $(1:\zeta_3^2:\zeta_3^1)$, where $\zeta_3=e^{\frac{2\pi i}3}$ is the third root of unity. We see that $R$ is on the tripolar of $Q$, and similarly $Q$ is also on the tripolar of $R$. By @lem-thirdrootofunitypoints, the tripolar of any point among $P,Q,R$ passes through the other two.
 
-注意到 $\mathfrak{p}_{\mathcal{C}_1}=\ell\times Q=P\times PR$（取三線性極點/線），故 $P\in \mathcal{C}_1$，同理 $P$ 為 $\mathcal{C}_1,\mathcal{C}_2$ 的交點。視 $P\in \mathcal{C}_1$，$P$ 對 $\mathcal{C}_2$ 的兩切線皆為 $PQ$，故皆再交 $\mathcal{C}_1$ 於 $Q$，且 $Q$ 對 $\mathcal{C}_1$ 的切線（也就是 $QQ=\ell$）切 $\mathcal{C}_2$，由 Poncelet 閉合定理可知存在三角形 $UVW$。
+Note that $\mathfrak{p}_{\mathcal{C}_1}=\ell\times Q=P\times PR$ (take the tripole/tripolars), so $P\in \mathcal{C}_1$, and similarly $P$ is an intersection of $\mathcal{C}_1,\mathcal{C}_2$. View $P\in \mathcal{C}_1$, and the two tangents from $P$ to $\mathcal{C}_2$ are both $PQ$, so they both intersect $\mathcal{C}_1$ again at $Q$. The tangent of $Q$ to $\mathcal{C}_1$ (i.e. $QQ=\ell$) is tangent to $\mathcal{C}_2$, so by Poncelet closure theorem, such a triangle $UVW$ exists.
 :::
 
-注意到 $\mathcal{C}_1=\mathfrak{p}_{\mathcal{C}_2}(\mathcal{C}_3)=\mathfrak{p}_{\mathcal{C}_3}(\mathcal{C}_2)$，所以 $\mathcal{C}_1,\,\mathcal{C}_2,\,\mathcal{C}_3$ 三個錐線的關係是對稱的。
+Note that $\mathcal{C}_1=\mathfrak{p}_{\mathcal{C}_2}(\mathcal{C}_3)=\mathfrak{p}_{\mathcal{C}_3}(\mathcal{C}_2)$, so the relation among the three conics $\mathcal{C}_1,\,\mathcal{C}_2,\,\mathcal{C}_3$ is symmetric.
 
 :::{.unnumbered-env}
 **Remark.**
-一般來說，若 $\mathfrak{p}_{\mathcal{C}_1}(\mathcal{C}_2)=\mathfrak{p}_{\mathcal{C}_2}(\mathcal{C}_1)$，則 $\mathfrak{p}_{\mathcal{C}_1}\circ\mathfrak{p}_{\mathcal{C}_2}$ 的不動點集為三點或是一點一線（由 Jordan form 可看出），當不動點集為一點一線時，$\mathcal{C}_1$ 與 $\mathcal{C}_2$ 切於兩相異點，此時 @lem-conicpolarexchangeponcelet 的敘述是錯的。
+In general, if $\mathfrak{p}_{\mathcal{C}_1}(\mathcal{C}_2)=\mathfrak{p}_{\mathcal{C}_2}(\mathcal{C}_1)$, then the fixed point set of $\mathfrak{p}_{\mathcal{C}_1}\circ\mathfrak{p}_{\mathcal{C}_2}$ is either three points or a point and a line (we can see this by Jordan form). When the fixed point set is a point and a line, $\mathcal{C}_1$ and $\mathcal{C}_2$ are tangent at two points. In this case, @lem-conicpolarexchangeponcelet fails.
 :::
 
 :::{.unnumbered-env}
 **Example.**
-給定三角形 $ABC$，令 $\mathcal{C}_1$ 為一 $ABC$ 的外接錐線，且 $P\in \mathcal{C}_1$，$\mathcal{C}_2$ 為 $P$ 關於 $ABC$ 的內切錐線，則 $\mathfrak{p}_{\mathcal{C}_1}(\mathcal{C}_2)=\mathfrak{p}_{\mathcal{C}_2}(\mathcal{C}_1)$。（令 $\rho=\mathfrak{p}_{\mathcal{C}_1}\circ\mathfrak{p}_{\mathcal{C}_2}$，則這等價證明 $\rho^3$ 為恆同變換。令 $P$ 的西瓦三角形為 $P_aP_bP_c$，由 Brocard 定理，$P_aP_bP_c$ 為關於 $\mathcal{C}_1$ 的自共軛三角形，$\rho(A)=P_a$，$\rho^2(A)=\mathfrak{p}_{\mathcal{C}_1}(BC)$，且
-$$(\mathfrak{p}_{\mathcal{C}_1}(BC),\mathfrak{p}_{\mathcal{C}_1}(AP);P_b,P_c)\mathop{=}\limits^{\mathfrak{p}_{\mathcal{C}_1}}(BC,AP;P_aP_c,P_aP_b)=-1$$
-故 $\rho^3(A)=A$。同理可知對於 $X=A,P_b,P_c,P_a$，$\rho^3(X)=X$，故 $\rho^3$ 為恆同變換。）
+Given triangle $ABC$, let $\mathcal{C}_1$ be a circumconic of $ABC$. Let $P\in \mathcal{C}_1$, and let $\mathcal{C}_2$ be the inconic of $P$ with respect to $ABC$, then $\mathfrak{p}_{\mathcal{C}_1}(\mathcal{C}_2)=\mathfrak{p}_{\mathcal{C}_2}(\mathcal{C}_1)$. (Let $\rho=\mathfrak{p}_{\mathcal{C}_1}\circ\mathfrak{p}_{\mathcal{C}_2}$, then this is equivalent to showing that $\rho^3$ is the identity. Let the cevian triangle of $P$ be $P_aP_bP_c$. By Brocard theorem, $P_aP_bP_c$ is self-conjugate with respect to $\mathcal{C}_1$, and $\rho(A)=P_a$, $\rho^2(A)=\mathfrak{p}_{\mathcal{C}_1}(BC)$. Moreover,
+$$
+(\mathfrak{p}_{\mathcal{C}_1}(BC),\mathfrak{p}_{\mathcal{C}_1}(AP);P_b,P_c)\mathop{=}\limits^{\mathfrak{p}_{\mathcal{C}_1}}(BC,AP;P_aP_c,P_aP_b)=-1
+$$
+so $\rho^3(A)=A$. Similarly, for $X=A,P_b,P_c,P_a$, $\rho^3(X)=X$, so $\rho^3$ is the identity.)
 :::
