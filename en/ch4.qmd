@@ -549,15 +549,15 @@ This directly proves @thm-familyofconicisoconjugate and @thm-familyofconiccrossr
 
 ## Relations Between Intersections and Common Tangents of Conics
 
-We defined the intersection of conics, and dually, we define the intersections of dual conics. Namely, given two conics, there exists four lines tangent to the two conics, called the **common tangents**. In this way, we may define pencils of dual conics and the line-isoconjugations with respect to them. Likewise, we define the cross ratio on pencils of dual conics.
+We defined the intersection of conics, and dually, we define the intersections of dual conics. Namely, given two conics, there exist four lines tangent to the two conics, called the **common tangents**. In this way, we may define pencils of dual conics and the line-isoconjugations with respect to them. Likewise, we define the cross ratio on pencils of dual conics.
 
 :::{.unnumbered-env}
 **Example**
-Given a complete quadrilateral $(A,C)(B,D)(E,F)$, then the line-isoconjugate of $\ell_\infty$ with respective to this complete quadrilateral is the locus of the centers of all conics that is tangent to the four sides, i.e. the line passing through the midpoints of $AC,BD,EF$. This line is called the **Newton Line** of the complete quadrilateral.
+Given a complete quadrilateral $(A,C)(B,D)(E,F)$, then the line-isoconjugate of $\ell_\infty$ with respect to this complete quadrilateral is the locus of the centers of all conics that are tangent to the four sides, i.e. the line passing through the midpoints of $AC,BD,EF$. This line is called the **Newton line** of the complete quadrilateral.
 :::
 
 :::{#lem-bigbrianchon}
-If $\mathcal{C}$ and the complete quadrilateral $(A,C)(B,D)(E,F)$ are tangent, and let $P,Q,R,S$ be the tangency points on $AB,BC,CD,DA$, then the cevian triangle of $PQRS$ is the triangle formed by $AC,BD,EF$.
+Suppose that a conic $\mathcal{C}$ is tangent to the complete quadrilateral $(A,C)(B,D)(E,F)$, and let $P,Q,R,S$ be the tangency points on $AB,BC,CD,DA$, then the cevian triangle of $PQRS$ is the triangle formed by $AC,BD,EF$.
 :::
 
 :::{.callout-note collapse="true" icon="false"}
@@ -581,22 +581,22 @@ Let $\mathcal{C}_1$, $\mathcal{C}_2$ be two conics, and let $A,B$ be two of thei
 
 :::{.unnumbered-env}
 **Definition**
-Suppose that conics $\mathcal{C}_1$ and $\mathcal{C}_2$ intersect at $P,Q,R,S$, and $k,\ell,m,n$ are the common tangents of $\mathcal{C}_1$ and $\mathcal{C}_2$. Consider the fixed points projective transformation
+Suppose that conics $\mathcal{C}_1$ and $\mathcal{C}_2$ intersect at $P,Q,R,S$, and $k,\ell,m,n$ are the common tangents of $\mathcal{C}_1$ and $\mathcal{C}_2$. Consider the fixed points of the projective transformation
 $$
 \rho(X)=\mathfrak{p}_{\mathcal{C}_1}(\mathfrak{p}_{\mathcal{C}_2}(X))
 $$
-That is, the vertices of the cevian triangle of $PQRS$. Dually, the fixed lines of $\rho$ is the three diagonals of the complete quadrilateral $(k,\ell,m,n)$. Since the triangle formed by the three fixed points coincides with that formed by the three fixed lines, this establishes the correspondence between the three pairs of opposite axes and three pairs of opposite pivots of two conics.
+that is, the vertices of the cevian triangle of $PQRS$. Dually, the fixed lines of $\rho$ are the three diagonals of the complete quadrilateral $(k,\ell,m,n)$. Since the triangle formed by the three fixed points coincides with that formed by the three fixed lines, this establishes the correspondence between the three pairs of opposite axes and the three pairs of opposite pivots of two conics.
 :::
 
 :::{.unnumbered-env}
 **Example**
-Suppose that the line connecting $k\cap \ell$ and $m\cap n$ is the side corresponding to $PR\cap QS$, then the pair $(PR,QS)$ of opposite axes corresponds to the pair $(k\cap\ell,m\cap n)$ of opposite pivots. Note that the polar of $PR\cap QS$ with respect to both conics is the line connecting $k\cap \ell$ and $m\cap n$. In particluar, we may define the correspondence of opposite axes and opposite pivots by polarity, and this definition extends to the case when the conics are tangent.
+Suppose that the line connecting $k\cap \ell$ and $m\cap n$ is the side corresponding to $PR\cap QS$, then the pair $(PR,QS)$ of opposite axes corresponds to the pair $(k\cap\ell,m\cap n)$ of opposite pivots. Note that the polar of $PR\cap QS$ with respect to both conics is the line connecting $k\cap \ell$ and $m\cap n$. In particular, we may define the correspondence of opposite axes and opposite pivots by polarity, and this definition extends to the case when the conics are tangent.
 :::
 
 :::{#lem-perspectiveviacommontangent}
 Let $\mathcal{C}_1$ and $\mathcal{C}_2$ intersect at four distinct points $P,Q,R,S$, and let $k,\ell,m,n$ be the four common tangents of $\mathcal{C}_1$ and $\mathcal{C}_2$. Moreover, assume that the pair $(k\cap\ell,m\cap n)$ of pivots corresponds to the pair $(PQ,RS)$ of axes.
 
-(1) Suppose that $k$ is tangent to $\mathcal{C}_1$ and $\mathcal{C}_2$ at $A_1,A_2$, respectively, and $\ell$ is tangent $\mathcal{C}_1$ and $\mathcal{C}_2$ at $B_1,B_2$, respectively. The four lines $A_1B_1,\, A_2B_2,\, PQ, \,RS$ are concurrent, and $(A_1B_1,A_2B_2;PQ,RS)=-1$.
+(1) Suppose that $k$ is tangent to $\mathcal{C}_1$ and $\mathcal{C}_2$ at $A_1,A_2$, respectively, and $\ell$ is tangent to $\mathcal{C}_1$ and $\mathcal{C}_2$ at $B_1,B_2$, respectively. The four lines $A_1B_1,\, A_2B_2,\, PQ, \,RS$ are concurrent, and $(A_1B_1,A_2B_2;PQ,RS)=-1$.
 
 (2) There exists a perspective transformation $\rho$ with perspector $k\cap \ell$ and perspectrix $PQ$, and $\rho(\mathcal{C}_1)=\mathcal{C}_2$.
 :::
@@ -605,7 +605,7 @@ Let $\mathcal{C}_1$ and $\mathcal{C}_2$ intersect at four distinct points $P,Q,R
 ## Proof
 Set $A_1B_1\cap A_2B_2=U$, $k\cap\ell=T$. The polars of $U$ with respect to $\mathcal{C}_1$ and $\mathcal{C}_2$ are both the harmonic conjugate of $TU$ with respect to $k|\ell$, and the polars of $PQ\cap RS$ with respect to the two conics also pass through $T,\,m\cap n$. This shows that $U=PQ\cap RS$.
 
-Let $A_1P,\,A_1Q$ intersect $\mathcal{C}_2$ again $X,Y$. From @lem-restintersect, $XY,\,k,\,RS$ are concurrent. Apply DIT to the quadrangle $PQXY$ on $\mathcal{C}_2$ and the line $k$,  
+Let $A_1P,\,A_1Q$ intersect $\mathcal{C}_2$ again at $X,Y$. From @lem-restintersect, $XY,\,k,\,RS$ are concurrent. Apply DIT to the quadrangle $PQXY$ on $\mathcal{C}_2$ and the line $k$,  
 $$
 (A_2,A_2),(A_1,A_1),(PQ\cap k,XY\cap k)
 $$
@@ -620,33 +620,37 @@ and let $\rho(X)$ be a point on $XT$ such that $(X,\rho(X);T,PQ\cap XT)=c$. By @
 
 :::{.unnumbered-env}
 **Remark**
-Let $\mathcal{C}_1$ and $\mathcal{C}_2$ be conics with the pair of pivots $(k\cap\ell,m\cap n)$ corresponding to the pair of axes $(PQ,RS)$. Suppose that $\rho$ is a perspective transformation with perspectrix $PQ$ such that $\rho(\mathcal{C}_1)=\mathcal{C}_2$. The perspector of $\rho$ must be on $\mathfrak{p}_{\mathcal{C}_1}(PQ)\mathfrak{p}_{\mathcal{C}_2}(PQ)$, i.e. $k\cap \ell$ or $m\cap n$（since the perspector must be a pivot). By @lem-perspectiveviacommontangent, such perspective transformation $\rho$ exists in each case.
+Let $\mathcal{C}_1$ and $\mathcal{C}_2$ be conics with the pair of pivots $(k\cap\ell,m\cap n)$ corresponding to the pair of axes $(PQ,RS)$. Suppose that $\rho$ is a perspective transformation with perspectrix $PQ$ such that $\rho(\mathcal{C}_1)=\mathcal{C}_2$. The perspector of $\rho$ must be on $\mathfrak{p}_{\mathcal{C}_1}(PQ)\mathfrak{p}_{\mathcal{C}_2}(PQ)$, i.e. $k\cap \ell$ or $m\cap n$ (since the perspector must be a pivot). By @lem-perspectiveviacommontangent, such a perspective transformation $\rho$ exists in each case.
 :::
 
 From this, we deduce Monge theorem.
 
 :::{#thm-monge}
-## Monge
-$\mathcal{C}_1,\mathcal{C}_2,\mathcal{C}_3$ 有兩共同交點 $P,Q$。對於 $\mathcal{C}_2$ 與 $\mathcal{C}_3$，$PQ$ 與其對軸對應到 $k_{23}\cap\ell_{23}$ 與 $m_{23}\cap n_{23}$ 這組對樞（$k_{23},\ell_{23},m_{23},n_{23}$ 為 $\mathcal{C}_2,\mathcal{C}_3$ 的四公切線），令
-$$k_{23}\cap\ell_{23}=T_{23},\,m_{23}\cap n_{23}=T'_{23}$$
-類似的定義 $T_{31},T_{31}'$ 與 $T_{12}, T_{12}'$。則 $T_{31}T_{12}$ 會經過 $T_{23}$ 或是 $T_{23}'$ 其中一個點。同樣的會有四組共線，也就是 $(T_{23},T_{23}')(T_{31},T_{31}')(T_{12},T_{12}')$ 為完全四線形。
+## Monge theorem
+Let $\mathcal{C}_1,\mathcal{C}_2,\mathcal{C}_3$ be conics passing through $P,Q$. For $\mathcal{C}_2$ and $\mathcal{C}_3$, let $PQ$ and its opposite axis correspond to the pair $(k_{23}\cap\ell_{23},m_{23}\cap n_{23})$ of opposite pivots (where $k_{23},\ell_{23},m_{23},n_{23}$ are the common tangents of $\mathcal{C}_2,\mathcal{C}_3$). Let
+$$
+k_{23}\cap\ell_{23}=T_{23},\,m_{23}\cap n_{23}=T'_{23}
+$$
+and define $T_{31},T_{31}'$ and $T_{12}, T_{12}'$ similarly. The line $T_{31}T_{12}$ passes through one of $T_{23},T_{23}'$. Similarly, we obtain four collinear triples, i.e. $(T_{23},T_{23}')(T_{31},T_{31}')(T_{12},T_{12}')$ is a complete quadrilateral.
 :::
 
 :::{.callout-note collapse="true" icon="false"}
 ## Proof
-由 @lem-perspectiveviacommontangent，令 $\rho_{31}$ 為透視變換使透視軸為 $PQ$，透視點為 $T_{31}$，且 $\rho_{31}(\mathcal{C}_3)=\mathcal{C}_1$；$\rho_{12}$ 為透視變換使透視軸為 $PQ$，透視點為 $T_{12}$，且 $\rho_{12}(\mathcal{C}_1)=\mathcal{C}_2$。考慮 $\rho=\rho_{12}\circ\rho_{31}$，則 $\rho$ 為一透視軸是 $PQ$ 的透視變換滿足 $\rho(\mathcal{C}_3)=\mathcal{C}_2$，故 $\rho$ 的透視點為 $T_{23}$ 或 $T_{23}'$。因為直線 $T_{31}T_{12}$ 為 $\rho$ 的不動線，故 $\rho$ 的透視點 $T_{23}$ 或 $T_{23}'$ 在 $T_{31}T_{12}$ 上。
+By @lem-perspectiveviacommontangent, let $\rho_{31}$ be a perspective transformation with perspectrix $PQ$ and perspector $T_{31}$ such that $\rho_{31}(\mathcal{C}_3)=\mathcal{C}_1$; and let $\rho_{12}$ be a perspective transformation with perspectrix $PQ$ and perspector $T_{12}$ such that $\rho_{12}(\mathcal{C}_1)=\mathcal{C}_2$. The composition $\rho=\rho_{12}\circ\rho_{31}$ is a perspective transformation with perspectrix $PQ$ such that $\rho(\mathcal{C}_3)=\mathcal{C}_2$, so the perspector of $\rho$ is either $T_{23}$ or $T_{23}'$. Since $T_{31}T_{12}$ is the fixed line of $\rho$, the perspector $T_{23}$ or $T_{23}'$ of $\rho$ is on the line $T_{31}T_{12}$.
 :::
+
+Taking $P,Q$ to be the circular points at infinity, we obtain the classical Monge theorem.
 
 :::{.unnumbered-env}
 **Remark**
-使用 Monge 定理時，比較好的做法還是把 $\rho_{31}$ 與 $\rho_{12}$ 寫出來並找到 $\rho_{12}\circ\rho_{31}$ 的透視點才會確切知道是哪三點共線。
+When applying Monge theorem, a better way is to write $\rho_{31}$ and $\rho_{12}$ out and to find the perspector of $\rho_{12}\circ\rho_{31}$, so we know explicitly which three points are collinear.
 :::
 
-考慮 Monge 定理的對偶，可知若 $\mathcal{C}_1,\mathcal{C}_2,\mathcal{C}_3$ 有一個共同的樞 $P$，$P$ 把 $\mathcal{C}_2$ 與 $\mathcal{C}_3$ 的軸分為 $\ell_{23}$，$\ell'_{23}$，類似的定義其他兩兩錐線的軸，則
+We consider the dual of Monge theorem. Suppose that $\mathcal{C}_1,\mathcal{C}_2,\mathcal{C}_3$ have a common pivot $P$. Let $P$ correspond to the pair $(\ell_{23},\ell'_{23})$ of opposite axes of $\mathcal{C}_2$ and $\mathcal{C}_3$, and label the pairs of opposite axes of the other two pairs similarly. We have
 $$\ell_{12}\cap \ell_{31}\in\ell_{23}\cup \ell'_{23}$$
-同樣的道理，會有其他三組共點。
+and similarly, we have three other concurrent triples.
 
 :::{.unnumbered-env}
 **Example**
-若 $F$ 為三個錐線 $\mathcal{C}_1,\,\mathcal{C}_2,\,\mathcal{C}_3$ 的共同焦點，則存在 $\mathcal{C}_2,\,\mathcal{C}_3$ 的一軸 $\ell_{23}$，$\mathcal{C}_3,\,\mathcal{C}_1$ 的一軸 $\ell_{31}$，$\mathcal{C}_1,\,\mathcal{C}_2$ 的一軸 $\ell_{12}$，使這三軸共點。
+Suppose that $F$ is a common focus of $\mathcal{C}_1,\,\mathcal{C}_2,\,\mathcal{C}_3$. There exist an axis $\ell_{23}$ of $\mathcal{C}_2,\,\mathcal{C}_3$, an axis $\ell_{31}$ of $\mathcal{C}_3,\,\mathcal{C}_1$, and an axis $\ell_{12}$ of $\mathcal{C}_1,\,\mathcal{C}_2$ such that the three axes are concurrent.
 :::
