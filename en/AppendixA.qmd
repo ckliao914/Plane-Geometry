@@ -2,7 +2,102 @@
 
 ## Generalized Cross Ratio {.unnumbered}
 
+::: {.unnumbered-env}
+**Definition.**
+Let $\mathcal{P}=(\mathbb{P},\mathbb{L},\mathcal{I})$ be a projective space, and $\mathcal{S}$ be a set. For any collinear points $P_1,P_2,P_3,P_4$ (there are at least three distinct points among the four), a (generalized) cross ratio $(P_1,P_2,P_3,P_4)_\mathcal{S}\in \mathcal{S}$ is a function satisfying the following.
 
+(1) Let $\ell$ be a line and $P_1,P_2,P_3,P_4\in \ell$ be distinct points. For any $s\in \mathcal{S}$, there uniquely exists four points $Q_1,Q_2,Q_3,Q_4\in \ell$ such that
+$$
+(Q_1,P_2,P_3,P_4)_\mathcal{S}=(P_1,Q_2,P_3,P_4)_\mathcal{S}=(P_1,P_2,Q_3,P_4)_\mathcal{S}=(P_1,P_2,P_3,Q_4)_\mathcal{S}=s
+$$
+
+(2) For any $\ell_1,\ell_2,\ell_3,\ell_4\in \mathbb{L}_P$ (there are at least three distinct lines among the four), the value of 
+$$
+(\ell_1\cap m,\ell_2\cap m,\ell_3\cap m,\ell_4\cap m)_\mathcal{S}\in \mathcal{S}
+$$ 
+does not depend on the choice of $m\notin \mathbb{L}_P$.
+
+If $\mathcal{P}$ is endowed with an $\mathcal{S}$-valued (generalized) cross ratio, then $\mathcal{P}$ is said to be a cross-ratio plane. For $\ell_1,\ell_2,\ell_3,\ell_4\in\mathbb{L}_P$, define the cross ratio to be 
+$$
+(\ell_1,\ell_2,\ell_3,\ell_4)_\mathcal{S}:=(\ell_1\cap m,\ell_2\cap m,\ell_3\cap m,\ell_4\cap m)_\mathcal{S}
+$$
+:::
+
+Note that the condition in (1) shows that $|\mathbb{P}_\ell|=|\mathbb{L}_P|=\mathcal{S}$, i.e. $\mathcal{S}$ is only a set with the same cardinality as $\mathbb{P}_\ell$. In particular, the existence of a (generalized) cross ratio reflects the structure of $\mathcal{P}$ and has nothing to do with the set $\mathcal{S}$.
+
+::: {.unnumbered-env}
+**Remark.**
+We defined the complex cross ratio on $\mathbb{C}^\times$, which satisfies a relation 
+$$
+(P_1,P_2;Q_1,Q_2)=(P_1,P_3;Q_1,Q_2)\cdot (P_3,P_2;Q_1,Q_2)
+$$
+that is not so relevant to the structure of the projective plane. In fact, we added this relation so that angle chasing could be performed. Without this condition, the two remaining properties (the transition between points and lines and the bijectivity of cross ratio) have nothing to do with the multiplication structure on $\mathbb{C}^\times$. We may assume that $\mathcal{S}$ is the set where the cross ratio takes value, and we do not give any additional structure on $\mathcal{S}$. 
+
+In the definition of generalized cross ratio, we did not require that $P_1,P_2\neq P_3,P_4$. The reason is that we usually define $(P_1,P;P,P_4)=0$ and $(P,P_2;P,P_4)=\infty$, so we may take $\mathcal{S}=\mathbb{C}^\times\cup\{0,\infty\}$. This will coincide with the original definition of complex cross ratios (we will prove that $(P_1,P_2,P_3,P_4)_\mathcal{S}=(P_3,P_4,P_1,P_2)_{\mathcal{S}}$).
+:::
+
+::: {.unnumbered-env}
+**Definition.**
+Suppose that a function $f:\mathbb{P}_\ell\to \mathbb{P}_{\ell'}$ satisfies that for any $P_1,P_2,P_3,P_4\in \mathbb{P}_{\ell}$,
+$$
+(P_1,P_2,P_3,P_4)_\mathcal{S}=(P_1',P_2',P_3',P_4')_\mathcal{S}
+$$
+where $P_i'=f(P_i)$ ($i=1,2,3,4$), then $f$ is said to be a projective map ($\ell,\ell'$ need not be distinct). Projective maps are bijective.
+:::
+
+::: {#lem-analogue}
+Let $\ell,\ell'$ be lines. Suppose that $P_1,P_2,P_3\in \ell$ are distinct, $P_1',P_2',P_3'\in\ell'$ are distinct, then there exists a unique projective map $f:\mathbb{P}_\ell\to \mathbb{P}_{\ell'}$ such that $f(P_i)=P_i'$ for $i=1,2,3$.
+:::
+
+::: {.callout-note collapse="true" icon="false"}
+## Proof
+The proof of the uniqueness is the same as @thm-projunique. Note that the composition of projective maps is a projective map. Composing with a fixed projective map $g:\mathbb{P}_\ell\to \mathbb{P}_{\ell'}$, the construction in @lem-autexist shows the existence of $f$.
+:::
+
+::: {.unnumbered-env}
+**Definition.**
+Define $(P_1,P_2,P_3,P_1)_\mathcal{S}=\mathcal{S}_\infty$, $(P_1,P_2,P_3,P_2)_\mathcal{S}=\mathcal{S}_0$, and $(P_1,P_2,P_3,P_3)_\mathcal{S}=\mathcal{S}_1$.
+:::
+
+By @lem-analogue, $\mathcal{S}_\infty,\,\mathcal{S}_0,\,\mathcal{S}_1\in \mathcal{S}$ does not depend on the choice of $P_1,P_2,P_3$.
+
+::: {#lem-smallexchange}
+We have $(P_1,P,P,P_4)_\mathcal{S}=\mathcal{S}_{\infty}$, $(P,P_2,P,P_4)_\mathcal{S}=\mathcal{S}_{0}$, and $(P,P,P_3,P_4)_\mathcal{S}=\mathcal{S}_{1}$.
+:::
+
+::: {.callout-note collapse="true" icon="false"}
+## Proof
+Let $(P_1,P,P,P_4)_\mathcal{S}=s$, then $s\neq (P_1,P_4,P,P_4)_\mathcal{S}=\mathcal{S}_0$, and $s\neq (P_1,P,P_4,P_4)_\mathcal{S}=\mathcal{S}_1$. 
+
+Suppose that $s\neq \mathcal{S}_\infty$. Given distinct collinear $Q_1,Q_2,Q_3$, there exists $Q_4$ such that $(Q_1,Q_2,Q_3,Q_4)_\mathcal{S}=s$, then $Q_4$ and $Q_1,Q_2,Q_3$ are distinct (since $s\neq \mathcal{S}_\infty,\mathcal{S}_0,\mathcal{S}_1$). By @lem-analogue, consider the projective map $f$ such that $f(P_1)=Q_1,f(P)=Q_2,f(P_4)=Q_4$, then $(Q_1,Q_2,Q_2,Q_4)_\mathcal{S}=s$, i.e. $Q_2=Q_3$, which is a contradiction. We conclude that $s=\mathcal{S}_\infty$, and the other two relations follow similarly.
+:::
+
+::: {#lem-crossratiosymmetry}
+Given $P_1,P_2,P_3,P_4\in\ell$, $(P_1,P_2,P_3,P_4)_\mathcal{S}=(P_2,P_1,P_4,P_3)_{\mathcal{S}}$.
+:::
+
+::: {.callout-note collapse="true" icon="false"}
+## Proof
+In @lem-smallexchange, we proved the case where two of $P_1,P_2,P_3,P_4$ coincide, so we assume that $P_i$ are all distinct. Let the line $m\neq\ell$ pass through $P_2$, and choose $Q_2,Q_3\in m$ such that $P_2,Q_2,Q_3$ are pairwise distinct. Let 
+$$
+f:\mathbb{P}_\ell\to \mathbb{P}_m,\,f(P_1)=P_2,f(P_2)=Q_2,f(P_3)=Q_3
+$$
+be a projective map. Define $Q_4=f(P_4)$, then
+$$
+(P_1,P_2,P_3,P_4)_\mathcal{S}=(P_2,Q_2,Q_3,Q_4)_\mathcal{S}\mathop{=}\limits^{P_3}(P_1,Q_2,P_3Q_3\cap P_1Q_2,P_3Q_4\cap P_1Q_2)_\mathcal{S}
+$$
+Moreover, 
+$$
+(P_1,P_2,P_3,P_4)_\mathcal{S}\mathop{=}\limits^{Q_3}(P_1,Q_2,Q_3P_3\cap P_1Q_2,Q_3P_4\cap P_1Q_2)_\mathcal{S}
+$$
+so $P_1Q_2,P_3Q_4,P_4Q_3$ are concurrent, and
+$$
+(P_1,P_2,P_3,P_4)_\mathcal{S}=(P_2,Q_2,Q_3,Q_4)_\mathcal{S}\mathop{=}\limits^{R}(P_2,P_1,P_4,P_3)_\mathcal{S}
+$$
+where $R$ is the concurrency point of $P_1Q_2,P_3Q_4,P_4Q_3$, and $R\neq P_1,Q_2$.
+:::
+
+By symmetry, $(P_1,P_2,P_3,P_4)_\mathcal{S}=(P_3,P_4,P_1,P_2)_\mathcal{S}=(P_4,P_3,P_2,P_1)_\mathcal{S}$.
 
 ## The Multiplicative Group {.unnumbered}
 
