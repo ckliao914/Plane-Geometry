@@ -167,7 +167,7 @@ We mimic the linear hypothesis $(P_1,P_2;P_3,P_4)+(P_1,P_3;P_2,P_4)=1$ to define
 
 ::: {.unnumbered-env}
 **Definition.**
-Define $\iota:\mathcal{S}\to\mathcal{S},\,(P_1,P_2,P_3,P_4)_\mathcal{S}\mapsto (P_1,P_3,P_2,P_4)_\mathcal{S}$. This definition does not depend on the choice of $P_1,P_2,P_3,P_4$, for if there were another choice $P_i'$, there exists a projective map $f:P_i\mapsto P_i'$.
+Define $\iota:\mathcal{S}\to\mathcal{S},\,(P_1,P_2,P_3,P_4)_\mathcal{S}\mapsto (P_1,P_3,P_2,P_4)_\mathcal{S}$. This definition does not depend on the choice of $P_1,P_2,P_3,P_4$, for if there were another choice $P_i'$, there would exist a projective map $f:P_i\mapsto P_i'$.
 :::
 
 Note that $\iota$ satisfies $\iota(\iota(s))=s$, so $\iota$ is bijective, and $\iota(\mathcal{S}_\infty)=\mathcal{S}_\infty$, $\iota(\mathcal{S}_1)=\mathcal{S}_0$. Before addition, we first define harmonicity.
@@ -179,7 +179,7 @@ Let $\ell\neq m$ be lines, and $\ell\cap m=R$. Take distinct points $P,Q,R\in \e
 
 Note that the definition of $\mathcal{S}_{-1}$ does not depend on the choice of $\ell,m,R,P,Q,U,V$: given another choice $\ell',m',R',P',Q',U',V'$, which defines $Y',Z',X'$, it suffices to prove $(P,Q,R,X)_\mathcal{S}=(P',Q',R',X')_\mathcal{S}$; from @thm-projtransunique, there exists a projective transformation 
 $$
-\rho:P\mapsto P',\,Q'\mapsto Q',\,U\mapsto U',\,V\mapsto V'
+\rho:P\mapsto P',\,Q\mapsto Q',\,U\mapsto U',\,V\mapsto V'
 $$
 so $\rho(R)=R'$ and $\rho(X)=X'$; since $\rho:\mathbb{P}_\ell\to \mathbb{P}_{\ell'}$ is projective, $(P,Q,R,X)_\mathcal{S}=(P',Q',R',X')_\mathcal{S}$.
 
@@ -216,11 +216,11 @@ Let $ABC$ be a triangle, where $A,B,C\notin\ell$, and $Q_a,Q_b,Q_c$ are on $BC,C
 $$
 (X,Q_a,Q_b,Q_c)_\mathcal{S}\mathop{=}\limits^{A}(X_a,Q_a,C,B)_\mathcal{S}=(X_a,P_a,C,B)_\mathcal{S}\cdot (P_a,Q_a,C,B)_\mathcal{S}
 $$
-By definition of tripolars, $(P_a,Q_a,C,B)_\mathcal{S}=\mathcal{S}_{-1}$. By @lem-cevatriproduct，
+By definition of tripolars, $(P_a,Q_a,C,B)_\mathcal{S}=\mathcal{S}_{-1}$. By @lem-cevatriproduct,
 $$
 (X_a,P_a,C,B)_\mathcal{S}\cdot (X_b,P_b,A,C)_\mathcal{S}\cdot (X_c,P_c,B,A)_\mathcal{S}=\mathcal{S}_1
 $$
-Multiplying these up, $(X,Q_a,Q_b,Q_c)_\mathcal{S}\cdot(X,Q_b,Q_c,Q_a)_\mathcal{S}\cdot (X,Q_c,Q_a,Q_b)_\mathcal{S}=\mathcal{S}_{-1}$。
+Multiplying these up, $(X,Q_a,Q_b,Q_c)_\mathcal{S}\cdot(X,Q_b,Q_c,Q_a)_\mathcal{S}\cdot (X,Q_c,Q_a,Q_b)_\mathcal{S}=\mathcal{S}_{-1}$.
 :::
 
 ::: {.unnumbered-env}
@@ -230,7 +230,7 @@ Denote the set $\mathcal{S}\setminus\{\mathcal{S}_\infty\}$ by $\mathcal{S}^+$. 
 
 ::: {.unnumbered-env}
 **Remark.**
-We used the notation $\dot+$ to distinguish between the addition on $\mathbb{C}$. Intuitively, on the complex numbers with $\iota(x)=1-x$, this is the identity $x+y=y(1-(-xy^{-1}))$. Note that the definition of $s\cdot \mathcal{S}_0$ can be derived from the previous definition: 
+We used the notation $\dot+$ to distinguish from the addition on $\mathbb{C}$. Intuitively, on the complex numbers with $\iota(x)=1-x$, this is the identity $x+y=y(1-(-xy^{-1}))$. Note that the definition of $s\cdot \mathcal{S}_0$ can be derived from the previous definition: 
 $$
 (P_1,P_2,P_3,P_4)_\mathcal{S}\cdot(P_1,P_2,P_4,P_2)_\mathcal{S}=(P_1,P_2,P_3,P_2)_\mathcal{S}=\mathcal{S}_0
 $$
@@ -259,7 +259,7 @@ The addition $\dot+$ satisfies commutativity and associativity, $(\mathcal{S}^+,
 
 ::: {.callout-note collapse="true" icon="false"}
 ## Proof
-Note that $s_1\dot+ s_2=\mathcal{S}_0$ if and only if $s_2=\mathcal{S}_{-1}\cdot s_1 $ (when $s_2\neq 0$, $\iota(\mathcal{S}_{-1}\cdot s_1\cdot s_2^{-1})=\mathcal{S}_0$, i.e. $s_1\cdot s_2^{-1}=\mathcal{S}^{-1}$; when $s_2=0$, then $s_1=0$), so the additive inverse of $s$ is $\mathcal{S}_{-1}\cdot s$.
+Note that $s_1\dot+ s_2=\mathcal{S}_0$ if and only if $s_2=\mathcal{S}_{-1}\cdot s_1$ (when $s_2\neq 0$, $\iota(\mathcal{S}_{-1}\cdot s_1\cdot s_2^{-1})=\mathcal{S}_0$, i.e. $s_1\cdot s_2^{-1}=\mathcal{S}_{-1}$; when $s_2=0$, then $s_1=0$), so the additive inverse of $s$ is $\mathcal{S}_{-1}\cdot s$.
 
 We verify commutativity. It suffices to show that for $s_1,s_2\in \mathcal{S}^\times$, $s_1\dot+s_2=s_2\dot+s_1$, i.e.
 $$
@@ -275,23 +275,23 @@ Let $\mathcal{S}_{-1}\cdot s_1\cdot s_2^{-1}=s$, $\mathcal{S}_{-1}\cdot s_3\cdot
 :::
 
 ::: {#thm-underlyingField}
-前面定義的加法與乘法滿足分配律，故 $(\mathcal{S}^+,\dot+,\cdot)$ 是一個體（field）。
+The defined addition and multiplication satisfy the distributive law, so $(\mathcal{S}^+,\dot+,\cdot)$ is a field.
 :::
 
 ::: {.callout-note collapse="true" icon="false"}
 ## Proof
-給定 $s,s_1,s_2\in \mathcal{S}^+$，要驗證 $s\cdot(s_1\dot+ s_2)=s\cdot s_1\dot+s\cdot s_2$。若 $s,s_1,s_2$ 有一個是 $\mathcal{S}_0$ 時，分配律自然成立；若 $s,s_1,s_2\in \mathcal{S}^\times$，則
+Given $s,s_1,s_2\in \mathcal{S}^+$, it suffices to show that $s\cdot(s_1\dot+ s_2)=s\cdot s_1\dot+s\cdot s_2$. When one of $s,s_1,s_2$ is  $\mathcal{S}_0$, the distributive law holds automatically; when $s,s_1,s_2\in \mathcal{S}^\times$, then
 $$
 s\cdot(s_1\dot+s_2)=s\cdot (s_2\cdot\iota(\mathcal{S}_{-1}\cdot s_1\cdot s_2^{-1}))=(s\cdot s_2)\cdot \iota(\mathcal{S}_{-1}\cdot (s\cdot s_1)\cdot (s\cdot s_2)^{-1})=s\cdot s_1\dot+s\cdot s_2
 $$
-故分配律成立，$(\mathcal{S}^+,\dot+,\cdot)$ 是一個體。
+We conclude that the distributive law holds, and $(\mathcal{S}^+,\dot+,\cdot)$ is a field.
 :::
 
-由加法定義可知 $s\dot+ \mathcal{S}_{-1}=\mathcal{S}_{-1}\cdot \iota(s)$，故由分配律，$\iota(s)=\mathcal{S}_1+\mathcal{S}_{-1}\cdot s$。這與一開始預期的一樣。@thm-underlyingField 說明了給定一個交比平面，就能構造出一個體的結構，也就是前面的乘法群 $\mathcal{S}^\times$ 必須與某個體的乘法群同構。
+By the definition of addition, $s\dot+ \mathcal{S}_{-1}=\mathcal{S}_{-1}\cdot \iota(s)$, so by the distributive law, $\iota(s)=\mathcal{S}_1+\mathcal{S}_{-1}\cdot s$, which is as expected. @thm-underlyingField shows that we can construct a field from a cross-ratio plane. In particular, the multiplicative group $\mathcal{S}^\times$ must be isomorphic to the multiplicative group of some field.
 
 ::: {.unnumbered-env}
 **Remark.**
-有了體的結構，可以注意到 $\mathrm{char}\,\mathcal{S}^+=2$ 的情形（一個體 $F$ 的 characteristic 就是最小的正整數 $p$ 使得 $p=\underbrace{1+\cdots+1}_{p\text{次}}=0$，記做 $\mathrm{char}\,F=p$，若該 $p$ 不存在則記做 $\mathrm{char}\,F=0$），此時 $\mathcal{S}_{-1}=\mathcal{S}_1$，也就是說就只有在這時候會發生西瓦三角形的三個頂點共線的情況。前面舉的 $7$ 個點的交比平面就會發生這個問題，因為其定義的體就是有限體 $\mathbb{F}_2$（一個只有兩個元素的體）。
+With the field structure, we consider the case where $\mathrm{char}\,\mathcal{S}^+=2$ (the characteristic of a field $F$ is the smallest positive integer $p$ such that $p=\underbrace{1+\cdots+1}_{p\text{ times}}=0$, denoted $\mathrm{char}\,F=p$, and if such a $p$ does not exist, we say $\mathrm{char}\,F=0$). We have $\mathcal{S}_{-1}=\mathcal{S}_1$, i.e. the vertices of a cevian triangle are collinear if and only if $\mathrm{char}\,\mathcal{S}^+=2$. For instance, this occurs in the seven-point cross ratio plane since the underlying field is $\mathbb{F}_2$ (a field with two elements).
 :::
 
 ## The Characterization of Cross-Ratio Planes {.unnumbered}
