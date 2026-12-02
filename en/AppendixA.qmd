@@ -101,7 +101,65 @@ By symmetry, $(P_1,P_2,P_3,P_4)_\mathcal{S}=(P_3,P_4,P_1,P_2)_\mathcal{S}=(P_4,P
 
 ## The Multiplicative Group {.unnumbered}
 
+We may define multiplication on $\mathcal{S}\setminus\{\mathcal{S}_0,\mathcal{S}_\infty\}$ in the similar way to the complex cross ratio.
 
+::: {.unnumbered-env}
+**Definition.**
+Given $s_1,s_2\in \mathcal{S}$, $s_1,s_2\notin\{ \mathcal{S}_0,\mathcal{S}_\infty\}$, we define multiplication as follows. Choosing three distinct points $P,Q,X$ on a line $\ell$, there uniquely exist $X_1,X_2\in \ell\setminus\{P,Q\}$ such that 
+$$
+(P,Q,X_1,X)_\mathcal{S}=s_1,\,(P,Q,X,X_2)_\mathcal{S}=s_2
+$$
+We define $s_1\cdot s_2=(P,Q,X_1,X_2)_\mathcal{S}$. This definition does not depend on the choice of $\ell,P,Q,X$: if $\ell',P',Q',X'$ are another choice, there exists a unique projective map $f:\mathbb{P}_\ell\to \mathbb{P}_{\ell'}$ such that $f(P)=P',\,f(Q)=Q',\,f(X)=X'$. Take $X_1'=f(X_1),\,X_2'=f(X_2)$ on $\ell'$, then $(P,Q,X_1,X_2)_\mathcal{S}=(P',Q',X_1',X_2')_\mathcal{S}$.
+:::
+
+The set $\mathcal{S}\setminus\{\mathcal{S}_0,\mathcal{S}_\infty\}$ is denoted $\mathcal{S}^\times$. To show that $(\mathcal{S}^\times,\cdot)$ is an abelian group, we shall verify associativity and commutativity and find the identity and the inverse of any element. Note that $\mathcal{S}_1$ is the identity, and for $s\in \mathcal{S}^\times$, let $(P,Q,X,Y)_\mathcal{S}=s$ and $X,Y\notin \{P,Q\}$, then $(P,Q,Y,X)_\mathcal{S}$ is the multiplicative inverse of $s$. We then verify associativity and commutativity.
+
+::: {#lem-group-assoc}
+The multiplication we defined is associative, so $(\mathcal{S}^\times,\cdot)$ is a group.
+:::
+
+::: {.callout-note collapse="true" icon="false"}
+## Proof
+Given $s_1,s_2,s_3\in \mathcal{S}^\times$, we choose distinct $P,Q,X_0\in\ell$ and points $X_1,X_2,X_3\in \ell\setminus\{P,Q\}$ satisfying
+$$
+(P,Q,X_0,X_1)_\mathcal{S}=s_1,\quad (P,Q,X_1,X_2)_\mathcal{S}=s_2,\quad (P,Q,X_2,X_3)_\mathcal{S}=s_3
+$$
+We have $(s_1\cdot s_2)\cdot s_3=(P,Q,X_0,X_3)_\mathcal{S}=s_1\cdot(s_2\cdot s_3)$, which shows associativity.
+:::
+
+The commutativity is not that trivial, but we can apply Pappus theorem (@thm-Pappus) to prove it.
+
+::: {#thm-abelian}
+The multiplication we defined is commutative, so $(\mathcal{S}^\times,\cdot)$ is an abelian group.
+:::
+
+::: {.callout-note collapse="true" icon="false"}
+## Proof
+Given $s_1,s_2\in \mathcal{S}^\times$, we fix distinct lines $\ell,m$ such that $\ell\cap m=P$, and take distinct points $P,Q,X\in \ell$ and distinct points $P,R,Y\in m$. There uniquely exist $X_1,X_2\in \ell\setminus\{P,Q\}$ and $Y_1,Y_2\in m\setminus\{P,R\}$ such that
+$$
+(P,Q,X_1,X)_\mathcal{S}=(P,R,Y,Y_1)_\mathcal{S}=s_1,\quad (P,Q,X,X_2)_\mathcal{S}=(P,R,Y_2,Y)_\mathcal{S}=s_2
+$$
+By @thm-collinear, $X_1Y\cap XY_1,XY_2\cap X_2Y\in QR$, and from Pappus theorem, $X_1Y_2\cap X_2Y_1\in QR$, so $s_1\cdot s_2=(P,Q,X_1,X_2)_\mathcal{S}=(P,R,Y_2,Y_1)_\mathcal{S}=s_2\cdot s_1$, which shows commutativity.
+:::
+
+::: {.unnumbered-env}
+**Remark.**
+By @thm-abelian, we see that the complex projective plane is a cross-ratio plane such that its multiplicative group $(\mathcal{S}^\times,\cdot)$ and $\mathbb{C}^\times$ are isomorphic.
+:::
+
+We can define multiplication on other positions. For instance, define the group structure $\boxdot$ on $\mathcal{S}\setminus\{\mathcal{S}_\infty,\mathcal{S}_1\}$ such that
+$$
+(P,X_1,Q,X)_\mathcal{S}\boxdot(P,X,Q,X_2)_\mathcal{S}=(P,X_1,Q,X_2)_\mathcal{S}
+$$
+However, these two groups are isomorphic: consider the map 
+$$
+\iota:\mathcal{S}^\times\mathop{\to}\limits^{\sim} \mathcal{S}\setminus\{\mathcal{S}_\infty,\mathcal{S}_1\},\,(P,Q,X,Y)_\mathcal{S}\mapsto (P,X,Q,Y)_\mathcal{S}
+$$
+
+::: {.unnumbered-env}
+**Remark.**
+Since the positions defining multiplications do not really matter, we used the same definition as in the complex projective plane, and $\mathcal{S}_1,\mathcal{S}_0,\mathcal{S}_\infty$ are named in a similar manner. Sometimes we require the additional linear hypothesis $(P_1,P_2;P_3,P_4)+(P_1,P_3;P_2,P_4)=1$, and in this case, the multiplication $\boxdot$ on $\mathbb{C}\setminus\{1\}$ is defined as $x\boxdot y=x+y-x\cdot y$, which is essentially the group structure on $\mathbb{C}^\times$.
+:::
 
 ## The Underlying Field {.unnumbered}
 
