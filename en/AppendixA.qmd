@@ -295,3 +295,81 @@ With the field structure, we consider the case where $\mathrm{char}\,\mathcal{S}
 :::
 
 ## The Characterization of Cross-Ratio Planes {.unnumbered}
+
+::: {.unnumbered-env}
+**Definition.**
+Given a field $F$, let $V=F^3$ be an $F$-vector space. Define $\mathcal{P}_F=(\mathbb{P}^2(F),\mathbb{L}^2(F),\mathcal{I})$, where $\mathbb{P}^2(F)$ is the set of all one-dimensional subspaces of $V$, and $\mathbb{L}^2(F)$ is the set of all two-dimensional subspaces of $V$, and $(P,\ell)\in \mathcal{I}$ if and only if $P\subset \ell$.
+:::
+
+Using the coordinates of $V=F^3$, a one-dimensional subspace $P$ is represented by $\{(at,bt,ct)\mid t\in F\}$, where $a,b,c$ are not all zero. We use the notation $P=(a:b:c)$, then $(a:b:c)=(sa:sb:sc)$ for all $s\in F^\times$. Similarly, a two-dimensional subspace $\ell$ is represented by $\{(x,y,z)\mid \alpha x+\beta y+\gamma z=0\}$, where $\alpha,\beta,\gamma$ are not all zero. We use the notation $\ell=(\alpha:\beta:\gamma)$, and in this way, $((a:b:c),(\alpha:\beta:\gamma))\in \mathcal{I}$ if and only if $\alpha a+\beta b+\gamma c=0$.
+
+::: {.unnumbered-env}
+**Definition.**
+Let $\mathcal{P}_1=(\mathbb{P}_1,\mathbb{L}_1,\mathcal{I}_1)$ and $\mathcal{P}_2=(\mathbb{P}_2,\mathbb{L}_2,\mathcal{I}_2)$ be two projective planes. If there exists a bijective function $\rho:\mathcal{P}_1\to \mathcal{P}_2$ (i.e. bijective functions $\rho:\mathbb{P}_1\to \mathbb{P}_2$ and $\rho:\mathbb{L}_1\to \mathbb{L}_2$) such that for $P\in \mathbb{P}_1,\,\ell\in \mathbb{L}_1$,
+$$
+(P,\ell)\in \mathcal{I}_1\iff (\rho(P),\rho(\ell))\in\mathcal{I}_2
+$$
+then $\rho$ is said to be an isomorphism, and we say that $\mathcal{P}_1$ and $\mathcal{P}_2$ are isomorphic, denoted by $\mathcal{P}_1\simeq \mathcal{P}_2$.
+:::
+
+Note that projective transformations are isomorphisms that preserve cross ratio. In the following, we will show that any cross-ratio plane is isomorphic to some $\mathcal{P}_F$.
+
+::: {.unnumbered-env}
+**Definition.**
+Let $\mathcal{P}$ be a cross-ratio plane, and let $F=\mathcal{S}^+$ be the underlying field of $\mathcal{P}$. Fix four reference points $A,B,C,P\in\mathbb{P}$ (no three are collinear), for any point $X\in \mathbb{P}$, consider 
+$$
+x_A=A(B,C,P,X),\quad x_B=B(C,A,P,X),\quad x_C=C(A,B,P,X)
+$$
+By @cevatriproduct, $x_A\cdot x_B\cdot x_C=1$, so there exists a nonzero $(u,v,w)\in F^3$ such that
+$$
+v/w=x_A,\quad w/u=x_B,\quad u/v=x_C
+$$
+Define the coordinate of $X$ to be $X=(u:v:w)$ (since $(u:v:w)$ and $(su:sv:sw)$ represent the same point for $s\in F^\times$).
+:::
+
+Mimicking the case of complex cross ratio, the lines are represented by linear equations.
+
+::: {#thm-coord-isom}
+Let $\mathcal{P}$ be a cross-ratio plane, and $F=\mathcal{S}^+$ be the underlying field of $\mathcal{P}$. Considering the coordinate system defined by the reference points $A,B,C,P\in \mathbb{P}$, we have the isomorphism
+$$
+\rho:\mathcal{P}\simeq \mathcal{P}_F,\quad X=(u:v:w)\mapsto (u:v:w)\in \mathbb{P}^2(F)
+$$
+:::
+
+::: {.callout-note collapse="true" icon="false"}
+## Proof
+This follows from the argument in @thm-baryline.
+:::
+
+This shows that $\mathcal{P}_F$ is a cross-ratio plane. We define the standard cross ratio: let $X_j=(a_j:0:1)$, then
+$$
+(X_1,X_2;X_3,X_4)_F:=\frac{a_1-a_3}{a_2-a_3}\cdot\frac{a_2-a_4}{a_1-a_4}
+$$
+The cross ratio on other lines can be obtained by projective maps.
+
+::: {.unnumbered-env}
+**Remark.**
+Even when $\rho:\mathcal{P}_F\to \mathcal{P}_F$ is an isomorphism, $\rho$ may not preserve cross ratio. For instance, when $F=\mathbb{C}$, consider the isomorphism $\rho:(a:b:c)\mapsto (\overline{a}:\overline{b}:\overline{c})$, then the value of the cross ratio becomes its complex conjugate under the action of $\rho$. In general, $\rho$ induces the automorphism (a bijective map that preserves the additive and multiplicative structure) $\sigma_\rho:F\to F$ via the action on cross ratio. Note that when $F=\mathbb{R}$, the only automorphism on the field $\mathbb{R}$ is the identity, so an isomorphism $\mathcal{P}_\mathbb{R}\to \mathcal{P}_\mathbb{R}$ is a projective transformation.
+:::
+
+::: {.unnumbered-env}
+**Example.**
+考慮四元數（Hamilton quaternion） $\mathbb{H}:=\{w+x\mathbf{i}+y\mathbf{j}+z\mathbf{k}\mid w,x,y,z\in \mathbb{R}\}$，在 $\mathbb{H}$ 上定義乘法滿足 $\mathbf{i}^2=\mathbf{j}^2=\mathbf{k}^2=\mathbf{ijk}=-1$，這是一個有加法與乘法結構（乘法滿足結合律但不滿足交換律，例如 $\mathbf{ij}=\mathbf{k}$，$\mathbf{ji}=-\mathbf{k}$），且非零元素的乘法反元素皆存在的集合（就是除環，division ring）。用四元數可以構造出非交比平面的射影平面的例子。在集合 $\mathbb{H}^3-\{(0,0,0)\}$ 上定義等價關係
+$$
+(a_1,b_1,c_1)\sim_\mathrm{R} (a_2,b_2,c_2)\iff a_1^{-1}a_2=b_1^{-1}b_2=c_1^{-1}c_2
+$$
+並定義 $\mathbb{P}=(\mathbb{H}^3-\{(0,0,0)\})/\sim_\mathrm{R}$（這對應所有 $\mathbb{H}^3$ 的一維 right $\mathbb{H}$-submodule）。類似地，
+$$
+(\alpha_1,\beta_1,\gamma_1)\sim_\mathrm{L} (\alpha_2,\beta_2,\gamma_2)\iff \alpha_2\alpha_1^{-1}=\beta_2\beta_1^{-1}=\gamma_2\gamma_1^{-1}
+$$
+並定義 $\mathbb{L}=(\mathbb{H}^3-\{(0,0,0)\})/\sim_\mathrm{L}$（這對應所有 $\mathbb{H}^3$ 的一維 left $\mathbb{H}$-submodule，或是對偶地，二維的 right $\mathbb{H}$-submodule）。定義 $((a,b,c),(\alpha,\beta,\gamma))\in \mathcal{I}\iff \alpha a+\beta b+\gamma c=0$（也就是當一維的 right $\mathbb{H}$-submodule 包含於二維的 right $\mathbb{H}$-submodule），則 $\mathcal{P}_\mathbb{H}=(\mathbb{P},\mathbb{L},\mathcal{I})$ 為一射影平面。假設 $\mathcal{P}_\mathbb{H}$ 為交比平面，考慮直線 $\ell=(0,1,0)$ 上，
+$$
+f:\text{使 }((1,0,1),(-1,0,1))\text{ 與 }((1,0,0),(0,0,1))\text{ 為相互對的對合}
+$$
+注意到 $(\pm\mathbf{i},0,1),\,(\pm\mathbf{j},0,1),\,(\pm\mathbf{k},0,1)$ 為 $f$ 的不動點（考慮 $\mathbb{C}\to \mathbb{H},i\mapsto \mathbf{i}$，這說明了存在一個 $\mathcal{P}_\mathbb{H}$ 的子集結構跟 $\mathcal{P}_\mathbb{C}$ 一樣，這產生了不動點 $(\pm \mathbf{i},0,1)$，另外四個不動點同理），矛盾。故 $\mathcal{P}_\mathbb{H}$ 不是一個交比平面。
+:::
+
+::: {.unnumbered-env}
+**註記.**
+一般來說，給定一個不交換的 division ring 都可以類似的構造出非交比平面的射影平面，但如果要求射影平面只有有限多個點，這個方法會失效，因為由 Wedderburn's little theorem，有限大小的 division ring 都是體。不過這不代表有限射影平面都是交比平面，事實上存在每條線上有 $10$ 個點的非交比平面。
+:::
