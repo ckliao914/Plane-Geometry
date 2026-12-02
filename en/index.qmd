@@ -21,6 +21,8 @@ In the complex projective plane, the hypothesis is satisfied, and we call the po
 
 * [Chapter 3: Desargues Involution Theorem and Isoconjugations](ch3.html)
 
+* [Chapter 4: Fixed Points of Projective Transformations and Intersections of Conics](ch4.html)
 
+$\quad\quad$ * [Appendix A: Cross-Ratio Planes and the Field Structure](AppendixA.html)
 ---
 [← Back to Main Site](../index.html)
