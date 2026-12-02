@@ -381,5 +381,5 @@ Note that $(\pm\mathbf{i},0,1),\,(\pm\mathbf{j},0,1),\,(\pm\mathbf{k},0,1)$ are 
 
 ::: {.unnumbered-env}
 **Remark.**
-In general, given a non-commutative division ring, we can similarly define projective planes that are not cross-ratio planes. However, if the projective plane has finitely many points, this method fails since finite division rings are fields by Wedderburn's little theorem. This does not imply that finite projective planes are cross-ratio planes. In fact, there exists a projective plane with $10$ points on each line that is not a cross-ratio plane.
+In general, given a non-commutative division ring, we can similarly define projective planes that are not cross-ratio planes. However, if the projective plane has finitely many points, this method fails since finite division rings are fields by Wedderburn little theorem. This does not imply that finite projective planes are cross-ratio planes. In fact, there exists a projective plane with $10$ points on each line that is not a cross-ratio plane.
 :::
