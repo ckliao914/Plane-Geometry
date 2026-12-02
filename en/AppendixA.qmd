@@ -254,24 +254,24 @@ $$
 :::
 
 ::: {#lem-addgroup}
-以上定義的加法 $\dot+$ 滿足交換律與結合律，$(\mathcal{S}^+,\dot +)$ 為一個交換加法群，且加法零元素為 $\mathcal{S}_0$，$s$ 的加法反元素為 $\mathcal{S}_{-1}\cdot s$。
+The addition $\dot+$ satisfies commutativity and associativity, $(\mathcal{S}^+,\dot +)$ is an abelian group with zero element $\mathcal{S}_0$, and the additive inverse of $s$ is $\mathcal{S}_{-1}\cdot s$.
 :::
 
 ::: {.callout-note collapse="true" icon="false"}
 ## Proof
-注意到 $s_1\dot+ s_2=\mathcal{S}_0$ 若且唯若 $s_2=\mathcal{S}_{-1}\cdot s_1 $（若 $s_2\neq 0$，則 $\iota(\mathcal{S}_{-1}\cdot s_1\cdot s_2^{-1})=\mathcal{S}_0$，也就是 $s_1\cdot s_2^{-1}=\mathcal{S}^{-1}$；若 $s_2=0$，則 $s_1=0$），所以 $s$ 的加法反元素就是 $\mathcal{S}_{-1}\cdot s$。
+Note that $s_1\dot+ s_2=\mathcal{S}_0$ if and only if $s_2=\mathcal{S}_{-1}\cdot s_1 $ (when $s_2\neq 0$, $\iota(\mathcal{S}_{-1}\cdot s_1\cdot s_2^{-1})=\mathcal{S}_0$, i.e. $s_1\cdot s_2^{-1}=\mathcal{S}^{-1}$; when $s_2=0$, then $s_1=0$), so the additive inverse of $s$ is $\mathcal{S}_{-1}\cdot s$.
 
-現在驗證交換律，僅需驗證對於 $s_1,s_2\in \mathcal{S}^\times$，$s_1\dot+s_2=s_2\dot+s_1$，也就是
+We verify commutativity. It suffices to show that for $s_1,s_2\in \mathcal{S}^\times$, $s_1\dot+s_2=s_2\dot+s_1$, i.e.
 $$
 s_2\cdot\iota(\mathcal{S}_{-1}\cdot s_1\cdot s_2^{-1})=s_1\cdot \iota(\mathcal{S}_{-1}\cdot s_2\cdot s_1^{-1})
 $$
-令 $\mathcal{S}_{-1}\cdot s_1\cdot s_2^{-1}=s\in \mathcal{S}^\times$，則證明上式等價證明 $\mathcal{S}_{-1}\cdot \iota(s)= s\cdot \iota(s^{-1})$。當 $s\neq \mathcal{S}_1$，這由 @lem-S3exchange 可以推得；當 $s=\mathcal{S}_1$，則 $\mathcal{S}_{-1}\cdot\iota(s)=\mathcal{S}_0=s\cdot\iota(\mathcal{S}_1)$，故交換律成立。
+Let $\mathcal{S}_{-1}\cdot s_1\cdot s_2^{-1}=s\in \mathcal{S}^\times$, then the above is equivalent to $\mathcal{S}_{-1}\cdot \iota(s)= s\cdot \iota(s^{-1})$. When $s\neq \mathcal{S}_1$, this follows from @lem-S3exchange; when $s=\mathcal{S}_1$, then $\mathcal{S}_{-1}\cdot\iota(s)=\mathcal{S}_0=s\cdot\iota(\mathcal{S}_1)$, so commutativity holds.
 
-現在驗證結合律，給定 $s_1,s_2,s_3\in\mathcal{S}^+$，要證明 $(s_1\dot+s_2)\dot+s_3=s_1\dot+(s_2\dot+s_3)$。當 $s_1,s_2,s_3$ 有一個是 $\mathcal{S}_0$ 時，結合律自然成立；在 $s_1,s_2,s_3$ 皆不是 $\mathcal{S}_0$ 時，利用交換律，等價驗證 $(s_1\dot+s_2)\dot+s_3=(s_3\dot+s_2)\dot+s_1$，也就是
+We verify associativity. It suffices to show that for $s_1,s_2,s_3\in\mathcal{S}^+$, $(s_1\dot+s_2)\dot+s_3=s_1\dot+(s_2\dot+s_3)$. When one of $s_1,s_2,s_3$ is $\mathcal{S}_0$, associativity holds automatically; when $s_1,s_2,s_3\neq \mathcal{S}_0$, by commutativity, this is equivalent to $(s_1\dot+s_2)\dot+s_3=(s_3\dot+s_2)\dot+s_1$, i.e.
 $$
 s_3\cdot\iota(\mathcal{S}_{-1}\cdot (s_2\cdot \iota(\mathcal{S}_{-1}\cdot s_1\cdot s_{2}^{-1}))\cdot s_3^{-1})=s_1\cdot\iota(\mathcal{S}_{-1}\cdot (s_2\cdot \iota(\mathcal{S}_{-1}\cdot s_3\cdot s_{2}^{-1}))\cdot s_1^{-1})
 $$
-令 $\mathcal{S}_{-1}\cdot s_1\cdot s_2^{-1}=s$，$\mathcal{S}_{-1}\cdot s_3\cdot s_2^{-1}=t$，則上式等價 $t\cdot \iota(t^{-1}\cdot\iota(s))=s\cdot\iota(s^{-1}\cdot \iota(t))$，但這就是 @lem-addassociate。故加法的結合律成立。
+Let $\mathcal{S}_{-1}\cdot s_1\cdot s_2^{-1}=s$, $\mathcal{S}_{-1}\cdot s_3\cdot s_2^{-1}=t$, then the above is equivalent to $t\cdot \iota(t^{-1}\cdot\iota(s))=s\cdot\iota(s^{-1}\cdot \iota(t))$, which follows from @lem-addassociate. This shows associativity.
 :::
 
 ::: {#thm-underlyingField}
