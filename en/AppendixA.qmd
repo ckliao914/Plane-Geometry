@@ -238,16 +238,19 @@ However, this fails in the case $\mathcal{S}_0\cdot \mathcal{S}_0$, which is why
 :::
 
 ::: {#lem-addassociate}
-For $s,t\in \mathcal{S}^\times$, $s\cdot\iota(s^{-1}\cdot \iota(t))=t\cdot\iota(t^{-1}\cdot \iota(s))$。
+For $s,t\in \mathcal{S}^\times$, $s\cdot\iota(s^{-1}\cdot \iota(t))=t\cdot\iota(t^{-1}\cdot \iota(s))$.
 :::
 
 ::: {.callout-note collapse="true" icon="false"}
-## 證明
-給定相異 $A,B,C\in \ell$，令 $P,Q\in\ell$ 滿足 $(A,B,C,P)_{\mathcal{S}}=s$，$(A,C,B,Q)_\mathcal{S}=t$，則
+## Proof
+Given distinct $A,B,C\in \ell$, take $P,Q\in\ell$ satisfying $(A,B,C,P)_{\mathcal{S}}=s$ and $(A,C,B,Q)_\mathcal{S}=t$. We have
 $$
 t^{-1}\cdot\iota(s^{-1}\cdot\iota(t))=(C,A,B,Q)_\mathcal{S}\cdot\iota((A,B,P,Q)_\mathcal{S})=(C,P,B,Q)_{\mathcal{S}}
 $$
-類似地便有 $s^{-1}\cdot\iota(t^{-1}\cdot \iota(s))=(B,Q,C,P)_\mathcal{S}=(C,P,B,Q)_{\mathcal{S}}=t^{-1}\cdot\iota(s^{-1}\cdot\iota(t))$。
+and similarly 
+$$
+s^{-1}\cdot\iota(t^{-1}\cdot \iota(s))=(B,Q,C,P)_\mathcal{S}=(C,P,B,Q)_{\mathcal{S}}=t^{-1}\cdot\iota(s^{-1}\cdot\iota(t))
+$$
 :::
 
 ::: {#lem-addgroup}
