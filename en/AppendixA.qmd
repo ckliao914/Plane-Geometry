@@ -163,6 +163,132 @@ Since the positions defining multiplications do not really matter, we used the s
 
 ## The Underlying Field {.unnumbered}
 
+We mimic the linear hypothesis $(P_1,P_2;P_3,P_4)+(P_1,P_3;P_2,P_4)=1$ to define addition.
 
+::: {.unnumbered-env}
+**Definition.**
+Define $\iota:\mathcal{S}\to\mathcal{S},\,(P_1,P_2,P_3,P_4)_\mathcal{S}\mapsto (P_1,P_3,P_2,P_4)_\mathcal{S}$. This definition does not depend on the choice of $P_1,P_2,P_3,P_4$, for if there were another choice $P_i'$, there exists a projective map $f:P_i\mapsto P_i'$.
+:::
+
+Note that $\iota$ satisfies $\iota(\iota(s))=s$, so $\iota$ is bijective, and $\iota(\mathcal{S}_\infty)=\mathcal{S}_\infty$, $\iota(\mathcal{S}_1)=\mathcal{S}_0$. Before addition, we first define harmonicity.
+
+::: {.unnumbered-env}
+**Definition.**
+Let $\ell\neq m$ be lines, and $\ell\cap m=R$. Take distinct points $P,Q,R\in \ell$ and distinct points $U,V,R\in m$, and let $Y=UP\cap VQ$, $Z=UQ\cap VP$, $X=YZ\cap PQ$. Define $\mathcal{S}_{-1}:=(P,Q,R,X)_\mathcal{S}$.
+:::
+
+Note that the definition of $\mathcal{S}_{-1}$ does not depend on the choice of $\ell,m,R,P,Q,U,V$: given another choice $\ell',m',R',P',Q',U',V'$, which defines $Y',Z',X'$, it suffices to prove $(P,Q,R,X)_\mathcal{S}=(P',Q',R',X')_\mathcal{S}$; from @thm-projtransunique, there exists a projective transformation 
+$$
+\rho:P\mapsto P',\,Q'\mapsto Q',\,U\mapsto U',\,V\mapsto V'
+$$
+so $\rho(R)=R'$ and $\rho(X)=X'$; since $\rho:\mathbb{P}_\ell\to \mathbb{P}_{\ell'}$ is projective, $(P,Q,R,X)_\mathcal{S}=(P',Q',R',X')_\mathcal{S}$.
+
+::: {#lem-sminus1}
+We have $\mathcal{S}_{-1}\in \mathcal{S}^\times$, and $\mathcal{S}_{-1}\cdot \mathcal{S}_{-1}=\mathcal{S}_1$.
+:::
+
+::: {.callout-note collapse="true" icon="false"}
+## Proof
+In the definition, 
+$$
+\mathcal{S}_{-1}=(P,Q,R,X)_\mathcal{S}\mathop{=}\limits^{U}(Y,Z,m\cap YZ,X)_\mathcal{S}\mathop{=}\limits^{V}(Q,P,R,X)_\mathcal{S}=(\mathcal{S}_{-1})^{-1}
+$$
+:::
+
+When $(P,Q,R,X)_\mathcal{S}=\mathcal{S}_{-1}$, $X$ is said to be the harmonic conjugate of $R$ with respect to $P|Q$. We defined tripolar before, but we redefined the concept of harmonicity, so we state the definition again.
+
+::: {.unnumbered-env}
+**Definition.**
+Let $A,B,C,P$ be four points (no three are collinear), and let $P_aP_bP_c$ be the cevian triangle of $P$ with respect to $ABC$. Let $Q_a$ be the harmonic conjugate of $P_a$ with respect to $B|C$, and define similarly $Q_b,Q_c$. The points $Q_a,Q_b,Q_c$ are collinear on $\ell$, which is the perspectrix of $ABC$ and $P_aP_bP_c$ (by @thm-Desargues, i.e. Desargues theorem). The line $\ell$ is called the tripolar of $P$ with respect to $ABC$, and $P$ is said to be the tripole of $\ell$.
+:::
+
+::: {#lem-S3exchange}
+Let $\ell$ be a line and let $Q_a,Q_b,Q_c,X\in \ell$. We have
+$$
+(X,Q_a,Q_b,Q_c)_\mathcal{S}\cdot(X,Q_b,Q_c,Q_a)_\mathcal{S}\cdot (X,Q_c,Q_a,Q_b)_\mathcal{S}=\mathcal{S}_{-1}
+$$
+Setting $(X,Q_a,Q_b,Q_c)_\mathcal{S}=s\in \mathcal{S}^\times\setminus\{\mathcal{S}_1\}$, we deduce that $s\cdot \iota(s)^{-1}\cdot \iota(s^{-1})=\mathcal{S}_{-1}$.
+:::
+
+::: {.callout-note collapse="true" icon="false"}
+## Proof
+Let $ABC$ be a triangle, where $A,B,C\notin\ell$, and $Q_a,Q_b,Q_c$ are on $BC,CA,AB$, respectively. Let $P$ be the tripole of $\ell$ with respect to $ABC$, and let $P_aP_bP_c$ and $X_aX_bX_c$ be the cevian triangles of $P$, $X$ with respect to $ABC$. We have
+$$
+(X,Q_a,Q_b,Q_c)_\mathcal{S}\mathop{=}\limits^{A}(X_a,Q_a,C,B)_\mathcal{S}=(X_a,P_a,C,B)_\mathcal{S}\cdot (P_a,Q_a,C,B)_\mathcal{S}
+$$
+By definition of tripolars, $(P_a,Q_a,C,B)_\mathcal{S}=\mathcal{S}_{-1}$. By @lem-cevatriproduct，
+$$
+(X_a,P_a,C,B)_\mathcal{S}\cdot (X_b,P_b,A,C)_\mathcal{S}\cdot (X_c,P_c,B,A)_\mathcal{S}=\mathcal{S}_1
+$$
+Multiplying these up, $(X,Q_a,Q_b,Q_c)_\mathcal{S}\cdot(X,Q_b,Q_c,Q_a)_\mathcal{S}\cdot (X,Q_c,Q_a,Q_b)_\mathcal{S}=\mathcal{S}_{-1}$。
+:::
+
+::: {.unnumbered-env}
+**Definition.**
+Denote the set $\mathcal{S}\setminus\{\mathcal{S}_\infty\}$ by $\mathcal{S}^+$. For any element $s\in\mathcal{S}^+$, define $s\cdot \mathcal{S}_0=\mathcal{S}_0\cdot s=\mathcal{S}_0$. Given $s_1,s_2\in \mathcal{S}^+$, define the addition $s_1\dot+ s_2=s_2\cdot\iota(\mathcal{S}_{-1}\cdot s_1\cdot s_2^{-1})$ when $s_2\in \mathcal{S}^\times$; otherwise when $s_2=\mathcal{S}_0$, define $s_1\dot+\mathcal{S}_0=s_1$ (note that when $s_2\in \mathcal{S}^\times$, $\mathcal{S}_0\dot+s_2=s_2\cdot\iota(\mathcal{S}_0)=s_2$, so $\mathcal{S}_0$ is the zero element).
+:::
+
+::: {.unnumbered-env}
+**Remark.**
+We used the notation $\dot+$ to distinguish between the addition on $\mathbb{C}$. Intuitively, on the complex numbers with $\iota(x)=1-x$, this is the identity $x+y=y(1-(-xy^{-1}))$. Note that the definition of $s\cdot \mathcal{S}_0$ can be derived from the previous definition: 
+$$
+(P_1,P_2,P_3,P_4)_\mathcal{S}\cdot(P_1,P_2,P_4,P_2)_\mathcal{S}=(P_1,P_2,P_3,P_2)_\mathcal{S}=\mathcal{S}_0
+$$
+However, this fails in the case $\mathcal{S}_0\cdot \mathcal{S}_0$, which is why we didn't make the definition altogether.
+:::
+
+::: {#lem-addassociate}
+For $s,t\in \mathcal{S}^\times$, $s\cdot\iota(s^{-1}\cdot \iota(t))=t\cdot\iota(t^{-1}\cdot \iota(s))$。
+:::
+
+::: {.callout-note collapse="true" icon="false"}
+## 證明
+給定相異 $A,B,C\in \ell$，令 $P,Q\in\ell$ 滿足 $(A,B,C,P)_{\mathcal{S}}=s$，$(A,C,B,Q)_\mathcal{S}=t$，則
+$$
+t^{-1}\cdot\iota(s^{-1}\cdot\iota(t))=(C,A,B,Q)_\mathcal{S}\cdot\iota((A,B,P,Q)_\mathcal{S})=(C,P,B,Q)_{\mathcal{S}}
+$$
+類似地便有 $s^{-1}\cdot\iota(t^{-1}\cdot \iota(s))=(B,Q,C,P)_\mathcal{S}=(C,P,B,Q)_{\mathcal{S}}=t^{-1}\cdot\iota(s^{-1}\cdot\iota(t))$。
+:::
+
+::: {#lem-addgroup}
+以上定義的加法 $\dot+$ 滿足交換律與結合律，$(\mathcal{S}^+,\dot +)$ 為一個交換加法群，且加法零元素為 $\mathcal{S}_0$，$s$ 的加法反元素為 $\mathcal{S}_{-1}\cdot s$。
+:::
+
+::: {.callout-note collapse="true" icon="false"}
+## Proof
+注意到 $s_1\dot+ s_2=\mathcal{S}_0$ 若且唯若 $s_2=\mathcal{S}_{-1}\cdot s_1 $（若 $s_2\neq 0$，則 $\iota(\mathcal{S}_{-1}\cdot s_1\cdot s_2^{-1})=\mathcal{S}_0$，也就是 $s_1\cdot s_2^{-1}=\mathcal{S}^{-1}$；若 $s_2=0$，則 $s_1=0$），所以 $s$ 的加法反元素就是 $\mathcal{S}_{-1}\cdot s$。
+
+現在驗證交換律，僅需驗證對於 $s_1,s_2\in \mathcal{S}^\times$，$s_1\dot+s_2=s_2\dot+s_1$，也就是
+$$
+s_2\cdot\iota(\mathcal{S}_{-1}\cdot s_1\cdot s_2^{-1})=s_1\cdot \iota(\mathcal{S}_{-1}\cdot s_2\cdot s_1^{-1})
+$$
+令 $\mathcal{S}_{-1}\cdot s_1\cdot s_2^{-1}=s\in \mathcal{S}^\times$，則證明上式等價證明 $\mathcal{S}_{-1}\cdot \iota(s)= s\cdot \iota(s^{-1})$。當 $s\neq \mathcal{S}_1$，這由 @lem-S3exchange 可以推得；當 $s=\mathcal{S}_1$，則 $\mathcal{S}_{-1}\cdot\iota(s)=\mathcal{S}_0=s\cdot\iota(\mathcal{S}_1)$，故交換律成立。
+
+現在驗證結合律，給定 $s_1,s_2,s_3\in\mathcal{S}^+$，要證明 $(s_1\dot+s_2)\dot+s_3=s_1\dot+(s_2\dot+s_3)$。當 $s_1,s_2,s_3$ 有一個是 $\mathcal{S}_0$ 時，結合律自然成立；在 $s_1,s_2,s_3$ 皆不是 $\mathcal{S}_0$ 時，利用交換律，等價驗證 $(s_1\dot+s_2)\dot+s_3=(s_3\dot+s_2)\dot+s_1$，也就是
+$$
+s_3\cdot\iota(\mathcal{S}_{-1}\cdot (s_2\cdot \iota(\mathcal{S}_{-1}\cdot s_1\cdot s_{2}^{-1}))\cdot s_3^{-1})=s_1\cdot\iota(\mathcal{S}_{-1}\cdot (s_2\cdot \iota(\mathcal{S}_{-1}\cdot s_3\cdot s_{2}^{-1}))\cdot s_1^{-1})
+$$
+令 $\mathcal{S}_{-1}\cdot s_1\cdot s_2^{-1}=s$，$\mathcal{S}_{-1}\cdot s_3\cdot s_2^{-1}=t$，則上式等價 $t\cdot \iota(t^{-1}\cdot\iota(s))=s\cdot\iota(s^{-1}\cdot \iota(t))$，但這就是 @lem-addassociate。故加法的結合律成立。
+:::
+
+::: {#thm-underlyingField}
+前面定義的加法與乘法滿足分配律，故 $(\mathcal{S}^+,\dot+,\cdot)$ 是一個體（field）。
+:::
+
+::: {.callout-note collapse="true" icon="false"}
+## Proof
+給定 $s,s_1,s_2\in \mathcal{S}^+$，要驗證 $s\cdot(s_1\dot+ s_2)=s\cdot s_1\dot+s\cdot s_2$。若 $s,s_1,s_2$ 有一個是 $\mathcal{S}_0$ 時，分配律自然成立；若 $s,s_1,s_2\in \mathcal{S}^\times$，則
+$$
+s\cdot(s_1\dot+s_2)=s\cdot (s_2\cdot\iota(\mathcal{S}_{-1}\cdot s_1\cdot s_2^{-1}))=(s\cdot s_2)\cdot \iota(\mathcal{S}_{-1}\cdot (s\cdot s_1)\cdot (s\cdot s_2)^{-1})=s\cdot s_1\dot+s\cdot s_2
+$$
+故分配律成立，$(\mathcal{S}^+,\dot+,\cdot)$ 是一個體。
+:::
+
+由加法定義可知 $s\dot+ \mathcal{S}_{-1}=\mathcal{S}_{-1}\cdot \iota(s)$，故由分配律，$\iota(s)=\mathcal{S}_1+\mathcal{S}_{-1}\cdot s$。這與一開始預期的一樣。@thm-underlyingField 說明了給定一個交比平面，就能構造出一個體的結構，也就是前面的乘法群 $\mathcal{S}^\times$ 必須與某個體的乘法群同構。
+
+::: {.unnumbered-env}
+**Remark.**
+有了體的結構，可以注意到 $\mathrm{char}\,\mathcal{S}^+=2$ 的情形（一個體 $F$ 的 characteristic 就是最小的正整數 $p$ 使得 $p=\underbrace{1+\cdots+1}_{p\text{次}}=0$，記做 $\mathrm{char}\,F=p$，若該 $p$ 不存在則記做 $\mathrm{char}\,F=0$），此時 $\mathcal{S}_{-1}=\mathcal{S}_1$，也就是說就只有在這時候會發生西瓦三角形的三個頂點共線的情況。前面舉的 $7$ 個點的交比平面就會發生這個問題，因為其定義的體就是有限體 $\mathbb{F}_2$（一個只有兩個元素的體）。
+:::
 
 ## The Characterization of Cross-Ratio Planes {.unnumbered}
