@@ -26,3 +26,104 @@ A projective transformation $\rho$ is said to be **angle-preserving** if $\infty
 **Definition.**
 The perspective transformation with perspector $P$ and perspectrix $\ell_\infty$ is called the **reflection** transformation across $P$; the perspective transformation with perspectrix $\ell$ and perspector $\infty_{\ell}^\perp$ (which is angle-reversing) is called the reflection transformation across $\ell$.
 :::
+
+## Crosspoints
+
+::: {.unnumbered-env}
+**Definition.**
+Let $ABCPQ$ be five points (no three are collinear). The **crosspoint** of $P$ and $Q$ (with respect to $ABC$) is the pole of $PQ$ with respect to the conic $(ABCPQ)$, denoted $\mathrm{Cross}(P,Q)$ (if the reference triangle is clear).
+:::
+
+::: {.unnumbered-env}
+**Example.**
+$\mathrm{Cross}(\infty_+,\infty_-)$ is the circumcenter $\X_3$.
+:::
+
+::: {#thm-crosspoint}
+Let $ABC$ be a triangle, and let $P_aP_bP_c$ and $Q_aQ_bQ_c$ be the cevian triangles of $P,Q$, respectively. Let $AQ\cap P_bP_c=Q'_a$, $AP\cap Q_bQ_c=P'_a$, and define $Q'_b,Q'_c,P'_b,P'_c$ similarly. The six lines
+$$
+P_aQ'_a,\, P_bQ'_b,\, P_cQ'_c,\, Q_aP'_a,\, Q_bP'_b,\, Q_cP'_c
+$$
+are concurrent at the crosspoint of $P$ and $Q$.
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+Let $(ABCPQ)=\mathcal{C}$. By Brocard theorem, $P_aP_bP_c$ is self-conjugate, so $P_a$ and $Q'_a$ are conjugate with respect to $\mathcal{C}$, and $P_a,Q'_a$ lie on $AP,AQ$, respectively. We see that the pole of $P_aQ'_a$ is on $PQ$ (by Brocard theorem or @cor-brocardconj), and $P_a,Q'_a,\mathfrak{p}_\mathcal{C}(PQ)$ are collinear. Similarly, the six lines concur at $\mathfrak{p}_\mathcal{C}(PQ)=\mathrm{Cross}(P,Q)$.
+:::
+
+::: {.unnumbered-env}
+**Definition.**
+By @thm-crosspoint, if $A,P,Q$ are collinear, we define $\mathrm{Cross}(P,Q)$ to be the harmonic conjugate of $P_a$ with respect to $P|Q$. That is, the crosspoint is defined whenever $P,Q$ are not on the three sides of $ABC$.
+:::
+
+::: {.unnumbered-env}
+**Definition.**
+Let $G$ be the centroid of $ABC$. The **isotomic conjugation** on $ABC$ is the isoconjugation $\varphi=G\times G$.
+:::
+
+::: {#lem-centroidcrosspoint}
+If $\varphi$ is the isotomic conjugation on triangle $ABC$ and $G$ is the centroid, then the crosspoint of $G$ and $Q$ is the complement of $\varphi(Q)$, i.e. $\mathrm{Cross}(G,Q)=\comp(G\times G\div Q)$.
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+Let the cevian triangle of $G$ be $DEF$, and $AQ\cap EF=U$. By @thm-crosspoint, $UD$ passes through the crosspoint $S$ of $G$ and $Q$. Let $A\varphi(Q)\cap EF=V$, then by the isotomic conjugation,
+$$
+(\infty_{EF},\infty_{EF}),\, (E,F),\, (U,V)
+$$
+is an involution. Since the perspectrix of $AFE$ and $DEF$ is $\ell_\infty$, the perspective transformation $\rho$ from $AFE$ to $DEF$ is a homothety. By the involution and homothety,
+$$
+(E,F;U,\infty_{EF})=(F,E;V,\infty_{EF})=(\rho(F),\rho(E);\rho(V),\rho(\infty_{EF}))=(E,F;\rho(V),\infty_{EF})
+$$
+We see that $\rho(V)=U$, so
+$$
+D\,\comp(\varphi(Q))\parallel A\varphi(Q)=AV\parallel \rho(A)\rho(V)=DU=DS
+$$
+We conclude that $D,\comp(\varphi(Q)),S$ are collinear. Similarly, the complement of $\varphi(Q)$ is $S$.
+:::
+
+::: {#thm-crosspointcharacterization}
+Let $\varphi=P\times P$ be an isoconjugation on triangle $ABC$. The crosspoint of $P$ and $Q$ is the $P$-complement of $\varphi(Q)$, i.e.
+$$
+\mathrm{Cross}(P,Q)=\comp_P(P\times P\div Q)
+$$
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+In @lem-centroidcrosspoint, the centroid is the tripole of $\infty_+\infty_-$ with respect to $ABC$. Since the circular points at infinity are two arbitrary points, we may assign them to be points on the tripolar of $P$, i.e. we may assume that $P$ is the centroid. 
+
+Another method is to apply the projective transformation $\rho=P\div G$ to the statement of @lem-centroidcrosspoint.
+:::
+
+::: {.unnumbered-env}
+**Remark.**
+Theoretically @thm-crosspointcharacterization can be proved directly. However, when we assume that $P$ is the centroid, we may use the properties of homotheties, which might be psychologically easier to prove.
+:::
+
+::: {#thm-crosspointinconic}
+If $\mathcal{C}$ is the inconic of $P$ with respect to $ABC$, and $S$ is the pole (with respect to $\mathcal{C}$) of the tripolar of $Q$, then $S$ is the crosspoint of $P$ and $Q$.
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+Let the cevian triangle of $P$ be $P_aP_bP_c$, and the tripolar of $Q$ be $\ell$. Consider the polar of $AQ\cap P_bP_c$ with respect to $\mathcal{C}$, which passes through $A$ and the harmonic conjugate $R$ of $AQ\cap P_bP_c$ with respect to $P_b|P_c$. We have
+$$
+-1=A(AQ\cap P_bP_c,R;P_b,P_c)=(AQ\cap BC,AR\cap BC;C,B)
+$$
+i.e. $AR,\, BC,\,\ell$ are concurrent. Taking the polar transformation with respect to $\mathcal{C}$, the points $AQ\cap P_bP_c,\,P_a,\,S$ are collinear. Similarly, $S=\mathrm{Cross}(P,Q)$ by @thm-crosspoint.
+:::
+
+::: {#lem-crossptconstruction}
+Let $P,Q$ be points, and let $S$ be the crosspoint of $P$ and $Q$. If the cevian triangle of $P$ is $P_aP_bP_c$, and $P_bP_c$ intersects the tripolar $\ell$ of $Q$ at $R$, then $A(B,C;S,R)=-1$.
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+Let the inconic of $P$ be $\mathcal{C}$. By @thm-crosspointinconic, $\mathfrak{p}_{\mathcal{C}}(R)=AS$, so
+$$
+A(B,C;S,R)=(P_c, P_b;AS\cap P_bP_c,R)=-1
+$$
+as desired. This gives another construction for the crosspoint.
+:::
