@@ -1,1 +1,28 @@
 # Crosspoints and Cevapoints
+
+## Common Affine Transformations
+
+::: {.unnumbered-env}
+**Definition.**
+If $\ell_\infty$ is a fixed line of the projective transformation $\rho$, then $\rho$ is said to be an **affine transformation**.
+:::
+
+::: {.unnumbered-env}
+**Definition.**
+A perspective transformation $\rho$ is said to be a **homothety** if it has perspectrix $\ell_\infty$. Moreover, if the perspector is also on $\ell_\infty$, then $\rho$ is said to be a **translation**.
+:::
+
+::: {.unnumbered-env}
+**Definition.**
+Let the centroid of $ABC$ be $G$. The term complement (resp. anticomplement) refers to the $G$-complement (resp. $G$-anticomplement) for short. The complement and anticomplement of $X$ are denoted $\comp(X),\,\anticomp(X)$, respectively. Complements and anticomplements are homotheties.
+:::
+
+::: {.unnumbered-env}
+**Definition.**
+A projective transformation $\rho$ is said to be **angle-preserving** if $\infty_+,\infty_-$ are two fixed points of $\rho$, and $\sangle XYZ=\sangle \rho(X)\rho(Y)\rho(Z)$ in this case. A projective transformation $\rho'$ is said to be **angle-reversing** if $\rho'(\infty_+)=\infty_-,\,\rho'(\infty_-)=\infty_+$, and $\sangle XYZ=\sangle \rho'(Z)\rho'(Y)\rho'(X)$ in this case.
+:::
+
+::: {.unnumbered-env}
+**Definition.**
+The perspective transformation with perspector $P$ and perspectrix $\ell_\infty$ is called the **reflection** transformation across $P$; the perspective transformation with perspectrix $\ell$ and perspector $\infty_{\ell}^\perp$ (which is angle-reversing) is called the reflection transformation across $\ell$.
+:::
