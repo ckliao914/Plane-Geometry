@@ -127,3 +127,159 @@ A(B,C;S,R)=(P_c, P_b;AS\cap P_bP_c,R)=-1
 $$
 as desired. This gives another construction for the crosspoint.
 :::
+
+## Cevapoints
+
+::: {.unnumbered-env}
+**Definition.**
+Let $A,B,C,P,Q$ be points (no three are collinear) such that the eight-point conic of $P,Q$ is nondegenerate. The **cevapoint** of $P$ and $Q$ (with respect to $ABC$) is the pole of $PQ$ with respect to the eight-point conic of $P,Q$, denoted $\mathrm{Ceva}(P,Q)$ (if the reference triangle is clear).
+:::
+
+This defines the cevapoint when $A(B,C;P,Q)$, $B(C,A;P,Q)$, $C(A,B;P,Q)$ are not equal to $\pm1$.
+
+::: {.unnumbered-env}
+**Definition.**
+Since $\mathrm{Ceva}(P,Q)$ is the crosspoint of $P$ and $Q$ with respect to the anticevian triangle of $P$, we may use the results of crosspoints to define cevapoints in special cases: if $A,P,Q$ are collinear, define $\mathrm{Ceva}(P,Q)$ to be the harmonic conjugate of $A$ with respect to $P|Q$; and by @thm-crosspointcharacterization, if $A(B,C;P,Q)=-1$, then $\mathrm{Ceva}(P,Q)=A$ (when $Q$ is one of the vertices of $P$, their cevapoint is undefined).
+:::
+
+::: {#lem-cevapointconstruction}
+If $L$ is the cevapoint of $P$ and $Q$ with respect to $ABC$, then
+$$(AL\cap PQ,BC\cap PQ;P,Q)=-1$$
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+Let the anticevian triangle of $P$ be $P_AP_BP_C$, and let $\mathcal{C}=(PP_AP_BP_CQ)$ be the eight-point conic. We have
+$$
+\mathfrak{p}_\mathcal{C}(A)=BC,\,\mathfrak{p}_\mathcal{C}(BC\cap PQ)=AL
+$$
+i.e. $AL\cap PQ$ and $BC\cap PQ$ are conjugate with respect to $\mathcal{C}$. By La Hire theorem $(AL\cap PQ,BC\cap PQ;P,Q)=-1$. This gives another construction for the cevapoint.
+:::
+
+::: {.unnumbered-env}
+**Example.**
+By @lem-cevapointconstruction, $\mathrm{Ceva}(\infty_+,\infty_-)$ is the orthocenter $\X_4$.
+:::
+
+::: {#thm-conjugatewrtcircumconic}
+Let $P,Q$ be points not on the sides of $ABC$, and let $L$ be the cevapoint of $P$ and $Q$ (assume that $L$ is not a vertex of $ABC$). If $\mathcal{C}$ is a circumconic of $ABC$, then $L\in\mathcal{C}$ if and only if $P,Q$ are conjugate with respect to $\mathcal{C}$.
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+Assigning $P=\infty_+,Q=\infty_-$, this becomes a property of rectangular hyperbolas (@lem-recthyperbola).
+:::
+
+When $L$ is a vertex of $ABC$, we consider the tangent at the vertex, and this becomes the following special case.
+
+::: {#lem-cevapointtangent}
+Let $P,Q$ be points not on the sides of $ABC$ such that $A(B,C;P,Q)=-1$, and let $S$ be a point on $PQ$ such that $(P,Q;PQ\cap BC,S)=-1$. If $\mathcal{C}$ is a circumconic of $ABC$, then $\mathcal{C}$ and $AS$ are tangent if and only if $P,Q$ are conjugate with respect to $\mathcal{C}$.
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+Suppose that $\mathcal{C}$ and $AS$ are tangent. Let $PQ$ intersect $\mathcal{C}$ at $X,Y$. Applying DIT to the points $A,A,B,C$ on $\mathcal{C}$ and the line $PQ$,
+$$
+(X,Y),\,(AB\cap PQ,AC\cap PQ),\, (S,BC\cap PQ)
+$$
+is an involution, which is the harmonic conjugate with respect to $P|Q$. We conclude that $(P,Q;X,Y)=-1$, and $P,Q$ are conjugate.
+
+Conversely, suppose that $P,Q$ are conjugate with respect to $\mathcal{C}$. Consider the intersections $X,Y$ of $\mathcal{C}$ and $PQ$, and let $\mathcal{C}'$ be a conic through $A,B,C,X$ that is tangent to $AS$. By the first part of the proof (tangency implies conjugacy), $P,Q$ are conjugate with respect to $\mathcal{C}'$, so $\mathcal{C}=\mathcal{C}'$, i.e. $\mathcal{C}$ and $AS$ are tangent.
+:::
+
+::: {#lem-cevapoint}
+Let the anticevian triangle of $P$ with respect to $ABC$ be $P_AP_BP_C$. Set $P_AQ\cap BC=R_A$, and define $R_B,R_C$ similarly, then the perspector of $ABC$ and $R_AR_BR_C$ is $\mathrm{Ceva}(P,Q)$.
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+Since $\mathrm{Ceva}(P,Q)$ is the crosspoint of $P$ and $Q$ with respect to $P_AP_BP_C$, this follows from @thm-crosspoint.
+:::
+
+The following is the cevapoint version of @thm-crosspointinconic.
+
+::: {#thm-cevapointcircumconic}
+Let the circumconic of $P$ with respect to $ABC$ be $\mathcal{C}$. If the tripole of the polar (with respect to $\mathcal{C}$) of $Q$ is $L$, then $L$ is the cevapoint of $P$ and $Q$.
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+Let $P_AP_BP_C$ be the anticevian triangle of $P$, and let $\ell$ be the polar of $Q$. Since $\ell\cap BC$ is the pole of $QP_A$ with respect to $\mathcal{C}$, $QP_A\cap BC$ and $\ell\cap BC$ are conjugate, i.e. $(QP_A\cap BC,\ell\cap BC;B,C)=-1$. We see that $A$, the tripole $L$ of $\ell$, and $QP_A\cap BC$ are collinear. Similarly, by @lem-cevapoint we see that $L$ is the cevapoint of $P$ and $Q$.
+:::
+
+::: {#lem-cevacrossisoconjugate}
+Let $P,Q$ be points and $\varphi$ be an isoconjugation on $ABC$. We have the following.
+
+(1) $\mathrm{Cross}(P,Q)\times \mathrm{Ceva}(P,Q)=P\times Q$.
+
+(2) $\mathrm{Ceva}(\varphi(P),\varphi(Q))=\varphi(\mathrm{Cross}(P,Q))$.
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+Assigning $P=\infty_+,Q=\infty_-$, then (1) becomes the fact that the circumcenter and orthocenter are isogonal conjugates.
+
+Since the composition of two isoconjugations is a projective transformation that fixes $A,B,C$, we may assume that $\varphi=P\times Q$ in (2). It suffices to show that the cevapoint of $Q$ and $P$ is $P\times Q\div \mathrm{Cross}(P,Q)$, which is (1).
+:::
+
+::: {#thm-cevapointcharacterization}
+Let $\varphi=P\times P$ be an isoconjugation on $ABC$, and let $Q'$ be the $P$-complement of $Q$. The cevapoint of $P$ and $Q$ is given by $\varphi(Q')$, i.e.
+$$
+\mathrm{Ceva}(P,Q)=P\times P\div \comp_P( Q)
+$$
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+By @thm-crosspointcharacterization, the crosspoint of $P$ and $\varphi(Q)$ is the $P$-complement of $Q=\varphi(\varphi(Q))$, which is $Q'$. By @lem-cevacrossisoconjugate, the cevapoint of $P$ and $Q$ is $\varphi(Q')$.
+:::
+
+::: {.unnumbered-env}
+**Example.**
+Let $\omega,\varphi_G,\varphi_I$ be the circumcircle, the isotomic conjugate, and the isogonal conjugate of $ABC$. The tripole $L$ of the polar (with respect to $\omega$) of $X$ is given by 
+$$
+\varphi_{I}\circ\comp\circ\varphi_{G}\circ\varphi_{I}(X)
+$$
+(Let $G$ be the centroid and $K$ be the symmedian point. By @thm-cevapointcircumconic, $L=\mathrm{Ceva}(K,X)$. By @lem-cevacrossisoconjugate and @thm-crosspointcharacterization,
+$$
+\varphi_I( L)=\mathrm{Cross}(\varphi_I(X),G)=\comp(\varphi_G(\varphi_I(X)))
+$$
+i.e. $L=\varphi_{I}(\comp(\varphi_{G}(\varphi_{I}(X))))$.)
+:::
+
+::: {#lem-trilinearpolarcomplement}
+Let $\ell$ be the tripolar of $X$ with respect to $ABC$, and let the tripole of $\comp(\ell)$ be $Y$, then
+$$
+Y=\varphi_G\circ \anticomp\circ \varphi_G(X)
+$$
+where $\varphi_G$ is the isotomic conjugate.
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+Let $\mathcal{C}_1$, $\mathcal{C}_2$ be the circumconic and inconic of the centroid $G$, respectively. By @thm-cevapointcircumconic and @thm-crosspointinconic,
+$$
+\mathrm{Ceva}(\mathfrak{p}_{\mathcal{C}_1}(\ell),G)=X, \quad \mathrm{Cross}(Y,G)=\mathfrak{p}_{\mathcal{C}_2}(\comp(\ell))
+$$
+Note that $\comp(\mathcal{C}_1)=\mathcal{C}_2$, so $\comp(\mathfrak{p}_{\mathcal{C}_1}(\ell))=\mathfrak{p}_{\mathcal{C}_2}(\comp(\ell))$. By @thm-crosspointcharacterization and @thm-cevapointcharacterization,
+$$
+X=\varphi_G(\comp(\mathfrak{p}_{\mathcal{C}_1}(\ell)))=\varphi_G(\mathfrak{p}_{\mathcal{C}_2}(\comp(\ell)))=\varphi_G(\comp(\varphi_G(Y)))
+$$
+i.e. $Y=\varphi_G(\anticomp(\varphi_G(X)))$.
+:::
+
+::: {.unnumbered-env}
+**Remark.**
+Let $G$ be the centroid. Here we expressed the transformations $X\mapsto \mathrm{Cross}(X,G)$, $X\mapsto \mathrm{Ceva}(X,G)$, or the one in @lem-trilinearpolarcomplement as the compositions of finitely many projective transformations and isoconjugations. There are two more general cases.
+
+(1) Fix triangle $ABC$ and any conic $\mathcal{C}$. Define $f(X)$ to be the transformation sending $X$ to the tripole of $\mathfrak{p}_\mathcal{C}(X)$. Fixing some point $P$ and its circumconic $\mathcal{C}'$, we set $\mathfrak{p}_{\mathcal{C}'}\circ\mathfrak{p}_{\mathcal{C}}=\rho$. Note that $f(X)$ is the tripole of $\mathfrak{p}_{\mathcal{C}'}(\rho(X))$, so by @thm-cevapointcharacterization, 
+$$
+f(X)=\mathrm{Ceva}(\rho(X),P)=P\times P\div \comp_P(\rho(X))
+$$
+
+(2) Fix triangle $ABC$ and a projective transformation $\rho$. For any point $X$, let $\ell$ be its tripolar, and define $g(X)$ to be the tripole of $\rho(\ell)$. Fixing any conic $\mathcal{C}_1$ and setting $\rho(\mathcal{C}_1)=\mathcal{C}_2$, we have $\rho(\mathfrak{p}_{\mathcal{C}_1}(\ell))=\mathfrak{p}_{\mathcal{C}_2}(\rho(\ell))$, so the transformation $g$ is given by
+$$
+X\mapsto \mathfrak{p}_{\mathcal{C}_1}(\ell)\mapsto \rho(\mathfrak{p}_{\mathcal{C}_1}(\ell))=\mathfrak{p}_{\mathcal{C}_2}(\rho(\ell))\mapsto g(X)
+$$
+By (1), this can be expressed as a composition of projective transformations and isoconjugations.
+:::
