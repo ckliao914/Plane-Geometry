@@ -283,3 +283,121 @@ X\mapsto \mathfrak{p}_{\mathcal{C}_1}(\ell)\mapsto \rho(\mathfrak{p}_{\mathcal{C
 $$
 By (1), this can be expressed as a composition of projective transformations and isoconjugations.
 :::
+
+## The Configuration on the Centroid, the Circumcenter, the Orthocenter, and the Symmedian Point
+
+::: {#lem-GOHKrelation}
+Let $G,O,H,K$ be the centroid, the circumcenter, the orthocenter, and the symmedian point of $ABC$.
+
+(1) $G=\mathrm{Ceva}(O,K)$ and $K=\mathrm{Cross}(H,G)$.
+
+(2) $O=\comp(H)$, so $G,O,H$ are collinear, called the **Euler line**.
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+Let the anticevian triangle of $K$ be $K_AK_BK_C$, then $K_AO\cap BC$ is the midpoint of $BC$. By @lem-cevapoint, $G=\mathrm{Ceva}(O,K)$. By @lem-cevacrossisoconjugate, $\varphi(G)=\mathrm{Cross}(\varphi(O),\varphi(K))$ for any isoconjugation $\varphi$. In particular, when $\varphi$ is the isogonal conjugation, $K=\mathrm{Cross}(H,G)$. This proves (1).
+
+Let the medial triangle of $ABC$ be $DEF$, then $OD\perp BC\parallel EF$. Similarly, $O$ is the orthocenter of $DEF$, so $O=\comp(H)$. This proves (2).
+:::
+
+Since the centroid, the circumcenter, the orthocenter, and the symmedian point are defined by the circular points at infinity, we may replace $\infty_{\pm}$ with two arbitrary points $X,Y$. In the following example, $T,S,L,Q$ correspond to the points $G,O,H,K$ in @lem-GOHKrelation.
+
+::: {.unnumbered-env}
+**Example.**
+Let $T$ be the tripole of $XY$, and let $\mathrm{Cross}(X,Y)=S,\,\mathrm{Ceva}(X,Y)=L$, then $\comp_T(L)=S$.
+:::
+
+::: {#lem-generalizedGKequalOH}
+Let $ABC$ be a triangle and $T,L$ be points. Set $S=\comp_{T}(L)$ and $Q=\comp_{T}(T\times T\div L)=\mathrm{Cross}(T,L)$, then $S\times L=T\times Q$.
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+Let $\ell$ be the tripolar of $T$, and let $\mathcal{C}$ be the Carnot conic of $T$ and $L$. Let $\ell$ and $\mathcal{C}$ meet at $X,Y$. We assign $X,Y$ to be the circular points at infinity. In this case, $T$ is the centroid, $\mathcal{C}$ is the nine-point circle, and $L$ is the orthocenter. By @lem-GOHKrelation, $S$ is the circumcenter, and $Q$ is the symmedian point, so $S\times L=T\times Q$.
+:::
+
+::: {#lem-twoconicextensionisoconjugate}
+Let $\mathcal{C}_1$, $\mathcal{C}_2$ be two circumconics of $ABC$, whose fourth intersection is $P$. If $X_1,Y_1\in \mathcal{C}_1$ and $X_2,Y_2\in\mathcal{C}_2$ such that $X_1X_2\cap Y_1Y_2=P$, then $X_1\times Y_2=Y_1\times X_2$.
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+Consider the projective map $f:\mathcal{C}_1\to \mathcal{C}_2$ such that $f(X)$ is the second intersection of $PX$ and $\mathcal{C}_2$, and let the projective transformation $\rho$ be the extension of $f$. Note that $A,B,C$ are fixed points of $\rho$, and $\rho(X_1)=X_2$, $\rho(Y_1)=Y_2$, so $X_1\div X_2=Y_1\div Y_2$.
+:::
+
+Summing up, we obtain the following.
+
+::: {#thm-bigconfiguration}
+Let $ABC$ be a triangle, and let points $P,U,V$ satisfy $P\times P=U\times V$. Set
+$$
+\comp_P(U)=U_1,\, \comp_P(V)=V_1,\,P\times P\div U_1=U_2,\,P\times P\div V_1=V_2
+$$
+We have the following.
+
+(1) $\mathrm{Cross}(P,U)=V_1,\,\mathrm{Cross}(P,V)=U_1,\,\mathrm{Ceva}(P,U)=U_2,\,\mathrm{Ceva}(P,V)=V_2$.
+
+(2) $P\times V_1=U\times U_1,\,P\times U_1=V\times V_1$.
+
+(3) $A,B,C,U,V,U_1,V_1$ are conconic, and $U,V,U_2,V_2$ are collinear.
+
+(4) $A,B,C,P,V,U_2$ and $A,B,C,P,U,V_2$ are conconic, respectively.
+
+(5) $P\times V=V_2\times U_1$, $P\times U=V_1\times U_2$.
+
+(6) $\mathrm{Ceva}(U_1,V_1)=\mathrm{Cross}(U_2,V_2)=P$.
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+@thm-crosspointcharacterization and @thm-cevapointcharacterization yield (1). @lem-generalizedGKequalOH yields (2).
+
+Since $P,U,U_1$ are collinear, taking the isoconjugation $U\times U_1$, we see that $(ABCU_1V_1)$ passes through $U$. Similarly, $A,B,C,U,V,U_1,V_1$ are conconic. Taking the isoconjugation $P\times P$, we see that $U,V,U_2,V_2$ are collinear, which proves (3).
+
+Since $P,U,U_1$ are collinear, taking the isoconjugation $P\times P$, we see that $A,B,C,P,V,U_2$ are conconic, and similarly we obtain (4).
+
+Combining (3), (4) and @lem-twoconicextensionisoconjugate (or directly from $P\div U_1=U\div V_1=V_2\div V$) shows (5). 
+
+Let the tripolar of $P$ be $\ell$, and let $\mathcal{C}$ be the Carnot conic of $P$ and $U$. We assign the intersections of $\ell$ and $\mathcal{C}$ to be the circular points at infinity. In this case, $P$ is the centroid, $\mathcal{C}$ is the nine-point circle, and $U$ is the orthocenter. By @lem-GOHKrelation, $U_1$ is the circumcenter, $V_1$ is the symmedian point (by (1), $\mathrm{Cross}(P,U)=V_1$), so $\mathrm{Ceva}(U_1,V_1)$ is the centroid $P$. By @lem-cevacrossisoconjugate, taking the isoconjugation $P\times P$, we see that $\mathrm{Cross}(U_2,V_2)=P$, which proves (6).
+:::
+
+Similar to the proof of (6) in @thm-bigconfiguration, we may assume that $P$ is the centroid, $U$ is the orthocenter. In this case, $U_1$ is the circumcenter, and $V_1$ is the symmedian point. We may discover properties of the other points by @thm-bigconfiguration.
+
+::: {.unnumbered-env}
+**Definition.**
+The isotomic conjugate of the orthocenter $\X_4$ is $\X_{69}$. By @thm-bigconfiguration, the complement of $\X_{69}$ is the symmedian point $\X_6$.
+:::
+
+::: {.unnumbered-env}
+**Definition.**
+The isotomic conjugate of the symmedian point $\X_6$ and the circumcenter $\X_3$ are $\X_{76}$ and $\X_{264}$, respectively.
+:::
+
+In @thm-bigconfiguration, let $P=\X_2$ (centroid), $U=\X_4$ (orthocenter), then $V=\X_{69}$, $U_1=\X_3$ (circumcenter), $V_1=\X_6$ (symmedian point), $U_2=\X_{264}$, $V_2=\X_{76}$.
+
+::: {.unnumbered-env}
+**Example.**
+The orthocenter $\X_4$, $\X_{69}$, $\X_{76}$, and $\X_{264}$ are collinear.
+:::
+
+::: {.unnumbered-env}
+**Definition.**
+The locus of the isogonal conjugate of the Euler line is the **Jerabek hyperbola**, which is a rectangular hyperbola passing through the orthocenter, the circumcenter, and the symmedian point. By @thm-bigconfiguration, $\X_{69}$ is also on the Jerabek hyperbola.
+:::
+
+From @thm-crosspointinconic, if $S$ is the center of the inconic $\mathcal{C}$ of the symmedian point $K$, then the crosspoint of $K$ and the centroid $G$ is $S$, which is the complement of $\X_{76}$ (by @thm-crosspointcharacterization).
+
+::: {.unnumbered-env}
+**Definition.**
+The complement of $\X_{76}$ is $\X_{39}$, which is the center of the inconic of the symmedian point.
+:::
+
+::: {.unnumbered-env}
+**Definition.**
+The line $\X_3\X_6$, i.e. the line connecting the circumcenter and the symmedian point, is called the **Brocard axis**. Since $\X_4,\X_{69},\X_{76}$ are collinear, taking the complement, we see that $\X_{39}$ is also on the Brocard axis.
+:::
+
+::: {.unnumbered-env}
+**Remark.**
+By @thm-brocardpointinconic and the succeeding discussions, $\X_{39}$ is the midpoint of the Brocard points $Br,Br'$. Since $\X_3,\X_6$ are antipodal points on $\omega$ and $(\X_3,\X_6;Br,Br')_\omega=-1$, we also see that $\X_{39}\in \X_3\X_6$.
+:::
