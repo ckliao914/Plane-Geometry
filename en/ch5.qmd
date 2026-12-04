@@ -399,5 +399,5 @@ The line $\X_3\X_6$, i.e. the line connecting the circumcenter and the symmedian
 
 ::: {.unnumbered-env}
 **Remark.**
-By @thm-brocardpointinconic and the succeeding discussions, $\X_{39}$ is the midpoint of the Brocard points $Br,Br'$. Since $\X_3,\X_6$ are antipodal points on $\omega$ and $(\X_3,\X_6;Br,Br')_\omega=-1$, we also see that $\X_{39}\in \X_3\X_6$.
+By @cor-brocardpointinconic and the succeeding discussions, $\X_{39}$ is the midpoint of the Brocard points $Br,Br'$. Since $\X_3,\X_6$ are antipodal points on $\omega$ and $(\X_3,\X_6;Br,Br')_\omega=-1$, we also see that $\X_{39}\in \X_3\X_6$.
 :::
