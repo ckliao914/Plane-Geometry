@@ -439,41 +439,41 @@ is an involution. By @thm-crosspointinconic, the tripolar of $R$ is the polar of
 
 ::: {.unnumbered-env}
 **Definition.**
-The incircle of $ABC$ is the inconic of the **Gergonne point** $Ge$, labeled $\X_7$. The isotomic point of $Ge$ is the **Nagel point** $Na$, labeled $\X_8$. From @thm-crosspointinconic, the crosspoint of $Ge$ and the centroid $G$ is the incenter $I$, so $I$ is the complement of $Na$.
+The incircle of $ABC$ is the inconic of the **Gergonne point** $Ge$, labeled $\X_7$. The isotomic conjugate of $Ge$ is the **Nagel point** $Na$, labeled $\X_8$. From @thm-crosspointinconic, the crosspoint of $Ge$ and the centroid $G$ is the incenter $I$, so $I$ is the complement of $Na$.
 :::
 
 ::: {.unnumbered-env}
 **Example.**
-In @lem-crossconjisoconj, if $P$ is the Gergonne point $Ge$, and $Q$ is the incenter, then $R$ is the centroid, $X$ is the Nagel point $Na$. Let the incircle and the $A$-incircle of $ABC$ be tangent to $BC$ at $D,\,D'$, respectively. If $DI$ meet the incircle again at $D_1$, then $A,\,D_1,\,Na$ are collinear. By @thm-perspectiveviacommontangent, there exists a homothety $\rho$ with perspector $A$ sending the incircle to the $A$-excircle, and $\rho(D_1)=D'$ (since the tangent of $D_1$ to the incircle and the tangent of $D'$ to the $A$-excircle are parallel, and clearly $\rho(D)\neq D'$), so $A,D',D_1,Na$ are collinear.
+In @lem-crossconjisoconj, if $P$ is the Gergonne point $Ge$, and $Q$ is the incenter, then $R$ is the centroid, $X$ is the Nagel point $Na$. Let the incircle and the $A$-excircle of $ABC$ be tangent to $BC$ at $D,\,D'$, respectively. If $DI$ meet the incircle again at $D_1$, then $A,\,D_1,\,Na$ are collinear. By @thm-perspectiveviacommontangent, there exists a homothety $\rho$ with perspector $A$ sending the incircle to the $A$-excircle, and $\rho(D_1)=D'$ (since the tangent of $D_1$ to the incircle and the tangent of $D'$ to the $A$-excircle are parallel, and clearly $\rho(D)\neq D'$), so $A,D',D_1,Na$ are collinear.
 :::
 
 ::: {.unnumbered-env}
 **Remark.**
-In @lem-crossconjisoconj, fix $P$ and $\mathcal{C}$. Given $X$, let $AX,\,BX,\,CX$ intersect $\mathcal{C}$ at $D_i,\,E_i,\,F_i$ ($i=1,2$), respectively. We see that $DD_i,\,EE_i,\,FF_i$ form the six lines of a complete quadrangle. If $R_j$ are the fixed points of the isoconjugation $P\times X$ ($j=1,2,3,4$), then $Q_j=\mathrm{Cross}(P,R_j)$ is the vertices of the complete quadrangle.
+In @lem-crossconjisoconj, fix $P$ and $\mathcal{C}$. Given $X$, let $AX,\,BX,\,CX$ intersect $\mathcal{C}$ at $D_i,\,E_i,\,F_i$ ($i=1,2$), respectively. We see that $DD_i,\,EE_i,\,FF_i$ form the six lines of a complete quadrangle. If $R_j$ are the fixed points of the isoconjugation $P\times X$ ($j=1,2,3,4$), then $Q_j=\mathrm{Cross}(P,R_j)$ are the vertices of the complete quadrangle.
 :::
 
-In regard of @lem-crossconjisoconj and @thm-commontangentintersectionperspective, if $D_1,E_1,F_1$ lie on $\mathcal{C}$, and there exists another inconic passing through $D_1,E_1,F_1$, then $ABC$ and $D_1E_1F_1$ are perspective (not necessarily in this order, but we may assume so). There are two possibilities: $DEF$ and $D_1E_1F_1$ are perspective, or $DD_1,EE_1,FF_1$ is the three sides of the anticevian triangle of some point with respect to $DEF$.
+In regard of @lem-crossconjisoconj and @thm-commontangentintersectionperspective, if $D_1,E_1,F_1$ lie on $\mathcal{C}$, and there exists another inconic passing through $D_1,E_1,F_1$, then $ABC$ and $D_1E_1F_1$ are perspective (not necessarily in this order, but we may assume so). There are two possibilities: $DEF$ and $D_1E_1F_1$ are perspective, or $DD_1,EE_1,FF_1$ are the three sides of the anticevian triangle of some point with respect to $DEF$.
 
 ::: {#lem-inconicanticevian}
-令$\mathcal{C}$為三角形$ABC$的內切錐線，切三邊於$DEF$。若$D_1,E_1,F_1\in \mathcal{C}$使得$DD_1,EE_1,FF_1$為某個點關於$DEF$的反西瓦三角形的三邊，則存在另一$ABC$的內切錐線$\mathcal{C}'$通過$D_1,E_1,F_1$。
+Let $\mathcal{C}$ be an inconic of $ABC$ that is tangent to the three sides at $D,E,F$. If $D_1,E_1,F_1\in \mathcal{C}$ are points such that $DD_1,EE_1,FF_1$ are the three sides of the anticevian triangle of some point with respect to $DEF$, then there exists another inconic $\mathcal{C}'$ of $ABC$ passing through $D_1,E_1,F_1$.
 :::
 
 :::{.callout-note collapse="true" icon="false"}
 ## Proof
-假設$E_1=\infty_+,\,F_1=\infty_-$，則(不失一般性) $\mathcal{C}$為內切圓。令$D_1'$在$\mathcal{C}$上使得$DD_1',EF_1,FE_1$構成的三角形與$DEF$透視，則僅需證明$D_1D_1'$為$A$-旁切圓與$\mathcal{C}$的根軸(由@thm-perspectiveviacommontangent，根軸為過$BC$中點平行$EF$的直線)。
+We may assign $E_1=\infty_+,\,F_1=\infty_-$. Without loss of generality, $\mathcal{C}$ is the incircle. Let $D_1'$ be a point on $\mathcal{C}$ such that the triangle formed by $DD_1',EF_1,FE_1$ and $DEF$ are perspective (in this order). It suffices to prove that $D_1D_1'$ is the radical axis of the $A$-excircle and $\mathcal{C}$. By @lem-perspectiveviacommontangent, their radical axis is parallel to $EF$ and passes through the midpoint of $BC$.
 
-令$E\infty_+\cap F\infty_-=U,\, E\infty_-F\infty_+=V$，$g$為$UV$上對$U\vert{}V$的調和共軛，則$EFXg(X)$共圓，故$g(A)$為內心$I$。令$f:\mathbb{P}_{UV}\to \mathcal{C}$，$f(X)$為$Y$在$\mathcal{C}$上對$E\vert{}F$的調和共軛，其中$Y$為$DX$與$\mathcal{C}$的第二個交點，則$f(U)=D_1,\,f(V)=D_1',\,f(A)=D$，且
+Let $E\infty_+\cap F\infty_-=U,\, E\infty_-\cap F\infty_+=V$, and let $g$ be the harmonic conjugation with respect to $U|V$ on $UV$. The points $E,F,X,g(X)$ are concyclic, so $g(A)$ is the incenter $I$. Let $f:\mathbb{P}_{UV}\to \mathcal{C}$ such that $f(X)$ is the harmonic conjugate of $Y$ with respect to $E|F$ on $\mathcal{C}$, where $Y$ is the second intersection of $DX$ and $\mathcal{C}$, then $f(U)=D_1,\,f(V)=D_1',\,f(A)=D$, and 
+$$
+(D_1,D_1';D,f(I))=(U,V;A,I)=-1
+$$
+Let $DI$ intersect $\mathcal{C}$ again at $D'$, and let the $A$-excircle be tangent to $BC$ at $T$. We see that $AD'$ intersect $\mathcal{C}$ at $f(I)$, and $A,T,D',f(I)$ are collinear, so $\sangle Df(I)T=\sangle Df(I)D'=-1$. This shows that the center of $\odot(Df(I)T)$ is the midpoint of $DT$, i.e. the midpoint $M$ of $BC$. We have $\sangle If(I)M=\sangle MDI=-1$, so $Mf(I)$ is tangent to $\mathcal{C}$, i.e. $\mathfrak{p}_{\mathcal{C}}(M)=Df(I)$. By the preceding harmonicity, $D_1,D_1',M$ are collinear.
 
-$$(D_1,D_1';D,f(I))=(U,V;A,I)=-1$$
-
-令$DI$再交$\mathcal{C}$於$D'$，則$AD'$再交$\mathcal{C}$於$f(I)$。令$A$-旁切圓切$BC$於$T$，則$ATD'f(I)$共線，故$\sangle Df(I)T=\sangle Df(I)D'=-1$，$\odot(Df(I)T)$中心為$DT$中點，也就是$BC$中點$M$，故$\sangle If(I)M=\sangle MDI=-1$，$Mf(I)$切$\mathcal{C}$，即$\mathfrak{p}_{\mathcal{C}}(M)=Df(I)$，由前面的調和可知$D_1,D_1',M$共線。
-
-對點$D$及完全四線形$(E,F),\,(\infty_+,\infty_-),(U,V)$使用DDIT，可知$DU,DV$關於$DEF$等角共軛，故$D_1D_1'\parallel EF$。綜合以上，$D_1D_1'$為內切圓與$A$-旁切圓的根軸。
+Applying DDIT to the complete quadrilateral $(E,F)(\infty_+,\infty_-)(U,V)$ and the point $D$, we see that $DU,DV$ are isogonal with respect to $DEF$, i.e. $D_1D_1'\parallel EF$. We conclude that $D_1D_1'$ is the radical axis of the incircle and the $A$-excircle.
 :::
 
 ::: {.unnumbered-env}
 **Definition.**
-Let $P_aP_bP_c$ be the cevian triangle of $P$ with respect to $ABC$, and let the circumcircle of $P_aP_bP_c$ intersect $BC,CA,AB$ again at $Q_a,Q_b,Q_C$. By Carnot conic, the perspector $Q$ of $ABC$ and $Q_aQ_bQ_C$ is called the **cyclocevian conjugate** of $P$ (i.e. the vertices of the cevian triangles of $P$ and $Q$ are concyclic).
+Let $P_aP_bP_c$ be the cevian triangle of $P$ with respect to $ABC$, and let the circumcircle of $P_aP_bP_c$ intersect $BC,CA,AB$ again at $Q_a,Q_b,Q_c$. By Carnot conic, the perspector $Q$ of $ABC$ and $Q_aQ_bQ_c$ is called the **cyclocevian conjugate** of $P$ (i.e. the vertices of the cevian triangles of $P$ and $Q$ are concyclic).
 :::
 
 ::: {.unnumbered-env}
@@ -482,12 +482,12 @@ The orthocenter and the centroid, and the Gergonne point and itself are two pair
 :::
 
 ::: {#lem-cyclocevianLem}
-Let $ABC$ be a triangle. Assume that points $P_1$ and $P_2$ satisfies $\sangle BAP_1=\sangle P_2AC$. Let $Q_i$ be the isotomic conjugate of the anticomplement of $P_i$, and let the cevian triangle of $Q_i$ be $U_iV_iW_i$ (where $i=1,2$), then $V_1,W_1,V_2,W_2$ are concyclic.
+Let $ABC$ be a triangle. Assume that points $P_1$ and $P_2$ satisfy $\sangle BAP_1=\sangle P_2AC$. Let $Q_i$ be the isotomic conjugate of the anticomplement of $P_i$, and let the cevian triangle of $Q_i$ be $U_iV_iW_i$ (where $i=1,2$), then $V_1,W_1,V_2,W_2$ are concyclic.
 :::
 
 :::{.callout-note collapse="true" icon="false"}
 ## Proof
-By @thm-crosspointcharacterization, the crosspoint of $Q_i$ and $G$ is $P_i$ (for $i=1,2$), $G$ is the centroid. Note that by @lem-crossptconstruction, $A(B,C;P_1,\infty_{V_1W_1})=-1=A(C,B;P_2,\infty_{V_2W_2})$, i.e.
+By @thm-crosspointcharacterization, the crosspoint of $Q_i$ and $G$ is $P_i$ (for $i=1,2$), where $G$ is the centroid. Note that by @lem-crossptconstruction, $A(B,C;P_1,\infty_{V_1W_1})=-1=A(C,B;P_2,\infty_{V_2W_2})$, i.e.
 $$
 (AB,AC),(AP_1,AP_2),(A\infty_{V_1W_1},A\infty_{V_2W_2})
 $$
@@ -495,12 +495,12 @@ is an involution. By the angle relation, $(A\infty_+,A\infty_-)$ is also in the 
 :::
 
 ::: {#thm-cyclocevianconjcharacterize}
-Let $G$ be the centroid of $ABC$. For a pair of isoconjugate $P_1$ and $P_2$, if $\mathrm{Cross}_{P_i}(G)=Q_i$, then $Q_1$ and $Q_2$ is a pair of cyclocevian conjugate.
+Let $G$ be the centroid of $ABC$. For a pair of isogonal conjugates $P_1$ and $P_2$, if $\mathrm{Cross}_{P_i}(G)=Q_i$, then $Q_1$ and $Q_2$ is a pair of cyclocevian conjugates.
 :::
 
 :::{.callout-note collapse="true" icon="false"}
 ## Proof
-Let the cevian triangle of $Q_i$ be $U_iV_iW_i$. By @lem-cyclocevianLem, $V_1W_1V_2W_2,\, W_1U_1W_2U_2,\, U_1V_1U_2V_2$ are concyclic. Suppose that the three circles are distinct, then the radical axis of them are $BC,\,CA,\,AB$, respectively. However, they are not concurrent, which is a contradiction, i.e. $U_1,V_1,W_1,U_2,V_2,W_2$ are concyclic.
+Let the cevian triangle of $Q_i$ be $U_iV_iW_i$. By @lem-cyclocevianLem, $V_1W_1V_2W_2,\, W_1U_1W_2U_2,\, U_1V_1U_2V_2$ are concyclic. Suppose that the three circles are distinct, then the radical axes of them are $BC,\,CA,\,AB$, respectively. However, they are not concurrent, which is a contradiction, i.e. $U_1,V_1,W_1,U_2,V_2,W_2$ are concyclic.
 :::
 
 Let $\varphi_G,\varphi_I$ be the isotomic conjugation and isogonal conjugation on $ABC$, respectively. By @thm-cyclocevianconjcharacterize, the cyclocevian conjugate of $P$ is given by
@@ -510,5 +510,5 @@ $$
 Since the circular points at infinity are two arbitrary points, we can generalize the characterization of cyclocevian conjugation as follows.
 
 ::: {#cor-cyclocevian}
-Let $ABC$ be a triangle, and let $X,Y,P_1,P_2$ be points satisfying $P_1\times P_2=X\times Y$. If the tripole of $XY$ is $Z$, and $\mathrm{Cross}_{P_i}(Z)=Q_i$ ($i=1,2$), then the Carnot conic of $Q_1$ and $Q_2$ pass through $X$ and $Y$.
+Let $ABC$ be a triangle, and let $X,Y,P_1,P_2$ be points satisfying $P_1\times P_2=X\times Y$. If the tripole of $XY$ is $Z$, and $\mathrm{Cross}_{P_i}(Z)=Q_i$ ($i=1,2$), then the Carnot conic of $Q_1$ and $Q_2$ passes through $X$ and $Y$.
 :::
