@@ -444,7 +444,7 @@ The incircle of $ABC$ is the inconic of the **Gergonne point** $Ge$, labeled $\X
 
 ::: {.unnumbered-env}
 **Example.**
-In @lem-crossconjisoconj, if $P$ is the Gergonne point $Ge$, and $Q$ is the incenter, then $R$ is the centroid, $X$ is the Nagel point $Na$. Let the incircle and the $A$-excircle of $ABC$ be tangent to $BC$ at $D,\,D'$, respectively. If $DI$ meet the incircle again at $D_1$, then $A,\,D_1,\,Na$ are collinear. By @thm-perspectiveviacommontangent, there exists a homothety $\rho$ with perspector $A$ sending the incircle to the $A$-excircle, and $\rho(D_1)=D'$ (since the tangent of $D_1$ to the incircle and the tangent of $D'$ to the $A$-excircle are parallel, and clearly $\rho(D)\neq D'$), so $A,D',D_1,Na$ are collinear.
+In @lem-crossconjisoconj, if $P$ is the Gergonne point $Ge$, and $Q$ is the incenter, then $R$ is the centroid, $X$ is the Nagel point $Na$. Let the incircle and the $A$-excircle of $ABC$ be tangent to $BC$ at $D,\,D'$, respectively. If $DI$ meet the incircle again at $D_1$, then $A,\,D_1,\,Na$ are collinear. By @lem-perspectiveviacommontangent, there exists a homothety $\rho$ with perspector $A$ sending the incircle to the $A$-excircle, and $\rho(D_1)=D'$ (since the tangent of $D_1$ to the incircle and the tangent of $D'$ to the $A$-excircle are parallel, and clearly $\rho(D)\neq D'$), so $A,D',D_1,Na$ are collinear.
 :::
 
 ::: {.unnumbered-env}
@@ -452,7 +452,7 @@ In @lem-crossconjisoconj, if $P$ is the Gergonne point $Ge$, and $Q$ is the ince
 In @lem-crossconjisoconj, fix $P$ and $\mathcal{C}$. Given $X$, let $AX,\,BX,\,CX$ intersect $\mathcal{C}$ at $D_i,\,E_i,\,F_i$ ($i=1,2$), respectively. We see that $DD_i,\,EE_i,\,FF_i$ form the six lines of a complete quadrangle. If $R_j$ are the fixed points of the isoconjugation $P\times X$ ($j=1,2,3,4$), then $Q_j=\mathrm{Cross}(P,R_j)$ are the vertices of the complete quadrangle.
 :::
 
-In regard of @lem-crossconjisoconj and @thm-commontangentintersectionperspective, if $D_1,E_1,F_1$ lie on $\mathcal{C}$, and there exists another inconic passing through $D_1,E_1,F_1$, then $ABC$ and $D_1E_1F_1$ are perspective (not necessarily in this order, but we may assume so). There are two possibilities: $DEF$ and $D_1E_1F_1$ are perspective, or $DD_1,EE_1,FF_1$ are the three sides of the anticevian triangle of some point with respect to $DEF$.
+In regard of @lem-crossconjisoconj and @lem-commontangentintersectionperspective, if $D_1,E_1,F_1$ lie on $\mathcal{C}$, and there exists another inconic passing through $D_1,E_1,F_1$, then $ABC$ and $D_1E_1F_1$ are perspective (not necessarily in this order, but we may assume so). There are two possibilities: $DEF$ and $D_1E_1F_1$ are perspective, or $DD_1,EE_1,FF_1$ are the three sides of the anticevian triangle of some point with respect to $DEF$.
 
 ::: {#lem-inconicanticevian}
 Let $\mathcal{C}$ be an inconic of $ABC$ that is tangent to the three sides at $D,E,F$. If $D_1,E_1,F_1\in \mathcal{C}$ are points such that $DD_1,EE_1,FF_1$ are the three sides of the anticevian triangle of some point with respect to $DEF$, then there exists another inconic $\mathcal{C}'$ of $ABC$ passing through $D_1,E_1,F_1$.
@@ -495,7 +495,7 @@ is an involution. By the angle relation, $(A\infty_+,A\infty_-)$ is also in the 
 :::
 
 ::: {#thm-cyclocevianconjcharacterize}
-Let $G$ be the centroid of $ABC$. For a pair of isogonal conjugates $P_1$ and $P_2$, if $\mathrm{Cross}_{P_i}(G)=Q_i$, then $Q_1$ and $Q_2$ is a pair of cyclocevian conjugates.
+Let $G$ be the centroid of $ABC$. For a pair of isogonal conjugates $P_1$ and $P_2$, if $\mathrm{Cross}_{P_i}(G)=Q_i$, then $Q_1$ and $Q_2$ are a pair of cyclocevian conjugates.
 :::
 
 :::{.callout-note collapse="true" icon="false"}
@@ -512,3 +512,160 @@ Since the circular points at infinity are two arbitrary points, we can generaliz
 ::: {#cor-cyclocevian}
 Let $ABC$ be a triangle, and let $X,Y,P_1,P_2$ be points satisfying $P_1\times P_2=X\times Y$. If the tripole of $XY$ is $Z$, and $\mathrm{Cross}_{P_i}(Z)=Q_i$ ($i=1,2$), then the Carnot conic of $Q_1$ and $Q_2$ passes through $X$ and $Y$.
 :::
+
+## The Configuration on Points Related to the Circumcenter and the Incenter
+
+::: {#thm-bigconfiguration2}
+We continue the labels in @thm-bigconfiguration ($P\times P=U\times V$, $\comp_P(U)=U_1,\,\comp_P(V)=V_1$). Let $Q=\mathrm{Cross}(U_1,V_1)$, and define
+$$
+U_1\times U_1\div V_1=V_3,\,V_1\times V_1\div U_1=U_3,\,\mathrm{Cross}(U,U_3)=U_4,\,\mathrm{Cross}(V,V_3)=V_4
+$$
+
+(7) $P\times Q=U_1\times V_1$, $Q\times U=V_1\times V_1$, $Q\times V=U_1\times U_1$.
+
+(8) $\comp_{U_1}(V_3)=\comp_{V_1}(U_3)=Q$, and $\mathrm{Ceva}(U_1,V_3)=V$, $\mathrm{Ceva}(V_1,U_3)=U$.
+
+(9) If $P\times P\div U_1=U_2$, $P\times P\div V_1=V_2$, then $U\times U\div U_3=U_2$, $V\times V\div V_3=V_2$.
+
+(10) $U_3=PU\cap QV_1$, $V_3=PV\cap QU_1$, and $U_4=UV\cap QV_1$, $V_4=UV\cap QU_1$.
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+By @lem-cevacrossisoconjugate, $P\times Q=U_1\times V_1$, and $V_1\times (V_1\div U)=V_1\times (U_1\div P)=Q$ (by @thm-bigconfiguration). Similarly, $U_1\times U_1\div V=Q$. This proves (7).
+
+By @thm-crosspointcharacterization, $\mathrm{Cross}(U_1,V_1)=Q$ implies $\comp_{U_1}(V_3)=\comp_{V_1}(U_3)=Q$. By @lem-cevacrossisoconjugate, applying the isoconjugation $U_1\times U_1$ to $\mathrm{Cross}(U_1,V_1)=Q$, we see that $\mathrm{Ceva}(U_1,V_3)=V$. This proves (8).
+
+By @thm-bigconfiguration, 
+$$
+U\times U\div U_3=U\times U\div (V_1\times V_1\div U_1)=P\times P\div (U_1\times U_1\div U_1)=U_2
+$$
+Similarly, $V\times V\div V_3=V_2$. This proves (9).
+
+Now we prove (10). By (8), $Q,V_1,U_3$ are collinear. Since $V_1\times V_1=U_1\times U_3$ and $\mathrm{Ceva}(V_1,U_3)=U$, by @thm-bigconfiguration (3) we see that $U\in U_1U_3$, so 
+$$
+U_3= UU_1\cap QV_1=PU\cap QV_1
+$$
+By (9) and @thm-crosspointcharacterization, 
+$$
+U_4=\comp_U(U_2)=\comp_{U_3}(U_3\times U_3\div U)
+$$
+By @thm-bigconfiguration, $U_2\in UV$, so $U_4\in UV$; and by (7), 
+$$
+V_1\times V_1\div(U_3\times U_3\div U)=U_1\times U_1\div Q=V
+$$
+Since $ABCUVU_1V_1$ are conconic, taking the isoconjugation $V_1\times V_1$ yields the collinearity of 
+$$
+Q,\,V_1\times V_1\div V=U_3\times U_3\div U,\,U_3,\,V_1
+$$
+and $U_4$ is also on this line (since $U_4=\comp_{U_3}(U_3\times U_3\div U)$). We conclude that $U_4=UV\cap QV_1$, proving (10).
+:::
+
+::: {.unnumbered-env}
+**Definition.**
+In @thm-bigconfiguration2, take $P=G$ to be the centroid, and take $U=Ge=\X_7$, $V=Na=\X_8$. In this case, $V_1=I$ is the incenter. We define $U_1=Mt=\X_9$, $Q=\X_{55}$, $U_3=\X_{57}$, $U_4=\X_{65}$ ($V_3=\X_{200}$,  $V_4=\X_{3059}$). Moreover, $\X_{56}$ is defined to be the isogonal conjugate of $\X_8$, and $\X_{21}=Sc$ is defined to be the isogonal conjugate of $\X_{65}$.
+:::
+
+::: {.unnumbered-env}
+**Example.**
+$Mt=\X_9$ is called the **Mittenpunkt**. Since $\mathrm{Ceva}(I,Mt)=G$, by @lem-cevapoint, $Mt$ is on $I_AM_a$, where $I_A$ is the $A$-excenter, and $M_a$ is the midpoint of $BC$. We see that $Mt$ is the symmedian point of the excentral triangle (i.e. the anticevian triangle of the incenter).
+:::
+
+::: {.unnumbered-env}
+**Example.**
+Let $DEF$ be the contact triangle (the cevian triangle of the Gergonne point $Ge$), and let $D'$ be a point on the incircle such that $DD'\perp EF$. We see that $AD'$ and $ANa$ are isogonal, so $\X_{56}\in AD'$. Defining $E',F'$ similarly, we see that $D'E'F'$ and $ABC$ are homothetic, so there exists a homothety with perspector $\X_{56}$ sending the circumcircle to the incircle. By @thm-bigconfiguration2, 
+$$
+\X_{55}=I\times I\div Ge=Mt\times Mt\div Na
+$$
+If $D''$ is the point on the incircle such that $DD''\parallel EF$, then $AD$ and $AD''$ are isogonal, so we similarly see that there exists a homothety with perspector $\X_{55}$ sending the circumcircle to the incircle. Usually, $\X_{55}$ (resp. $\X_{56}$) is called the insimilicenter (resp. exsimilicenter) of the circumcircle and the incircle (for historical reasons). We have 
+$$
+(I,O;\X_{55},\X_{56})=-1
+$$ 
+(where $O$ is the circumcenter).
+:::
+
+::: {.unnumbered-env}
+**Example.**
+Since $\mathrm{Ceva}(I,\X_{57})=Ge$, by @lem-cevapoint we see that $\X_{57}$ is the perspector of the homothety sending the excentral triangle $I_AI_BI_C$ to the contact triangle $DEF$ (so $Ge,Mt,\X_{57}$ are collinear, which is (10) of @thm-bigconfiguration2, and $G$ is also on this line). The orthic triangle (the cevian triangle of the orthocenter) of the excentral triangle and the contact triangle are $ABC$ and $D_1E_1F_1$ (where $D_1$ is the point on $EF$ such that $DD_1\perp EF$), respectively. Since $\X_{57}$ is also the perspector of the homothety taking $ABC$ to $D_1E_1F_1$, $\X_{57}\in AD_1$.
+:::
+
+::: {.unnumbered-env}
+**Example.**
+Since $\X_{65}=\mathrm{Cross}(Ge,\X_{57})$, by @thm-crosspoint and the properties of $\X_{57}$, we see that $\X_{65}$ is the orthocenter of the contact triangle $DEF$.
+:::
+
+::: {.unnumbered-env}
+**Definition.**
+Let the circumcenter and orthocenter be $O,H$, respectively. By @thm-bigconfiguration2, $I,O,\X_{55},\X_{56},\X_{57},\X_{65}$ are collinear. Taking the isogonal conjugation, $A,B,C,I,H,Ge,Na,Mt,Sc$ lie on the same rectangular hyperbola, called the **Feuerbach hyperbola**, denoted $\mathcal{H}_{Fe}$. Since $\X_{55}=\mathrm{Cross}(I,Mt)$, $\X_{55}I$ and $\X_{55}Mt$ are tangent to $\mathcal{H}_{Fe}$.
+:::
+
+::: {.unnumbered-env}
+**Example.**
+Note that $(I,H;Ge,Na)_{\mathcal{H}_{Fe}}=(I,O;\X_{55},\X_{56})=-1$ (by taking the isogonal conjugation). Since $OI$ is tangent to $\mathcal{H}_{Fe}$, and $\X_{65}= GeNa\cap OI$ (@thm-bigconfiguration2), we see that 
+$$
+\X_{65}=\mathrm{Cross}(I,H)
+$$
+In @lem-crossconjisoconj, take $P=Ge,\,Q=\X_{65}$, we see that $R=\X_{57}$, $X=\X_{56}$, so 
+$$
+\X_{57}\times \X_{57}=Ge\times \X_{56}
+$$
+:::
+
+::: {.unnumbered-env}
+**Example.**
+Since $\mathrm{Ceva}(I,\X_{57})=Ge$ and $\mathrm{Cross}(Ge,\X_{57})=\X_{65}$, we see that
+$$
+\comp_{\X_{57}}(\comp_{\X_{57}}(I))=\X_{65}
+$$
+(by @thm-crosspointcharacterization and @thm-cevapointcharacterization) and 
+$$
+\comp_{\X_{57}}(\X_{56})=\comp_{\X_{57}}(\X_{57}\times \X_{57}\div Ge)=\X_{65}
+$$
+By the cross ratio of $\X_{57}$-complements,
+$$
+(\X_{57},I;\X_{65},\X_{56})=-1
+$$ 
+(An alternative way is that the cross ratio is equal to $A(D_1,\infty_{D\X_{65}};\X_{65},D')$, where $DEF$ is the contact triangle, and $D\X_{65}$ intersect $EF$ and the incircle at $D_1,D'$, respectively.)
+:::
+
+::: {.unnumbered-env}
+**Example.**
+$Sc=\X_{21}$ is called the **Schiffler point**. Since $\X_{65}=\mathrm{Cross}(I,H)$, we see that
+$$
+Sc=\mathrm{Ceva}(I,O)
+$$ 
+(by taking the isogonal conjugation in @lem-cevacrossisoconjugate). By @lem-cevapoint, $ASc,OI_A,BC$ are concurrent, where $I_A$ is the $A$-excenter. Let the $A$-excircle be tangent to the three sides at $T,S_b,S_c$, and let $T_2$ be the reflection of $T$ across $S_bS_c$. The lines $AT_2$ and $A\X_{65}$ are isogonal, so $T_2$ is on $ASc$, i.e. $AT_2,OI_A,BC$ are concurrent. Replacing the $A$-excircle with the incircle, we see that $AD_2,OI,BC$ are concurrent, where $D_2$ is the reflection of $D$ across $EF$.
+:::
+
+::: {.unnumbered-env}
+**Example.**
+By @thm-isoquadrilateral, since $\X_{65}=GeNa\cap \X_{55}\X_{56}$, we see that 
+$$
+Sc=Ge\X_{56}\cap Na\X_{55}
+$$
+Since $-1=(I,H;Ge,Na)_{\mathcal{H}_{Fe}}=Sc(I,ScH\cap OI;\X_{56},\X_{55})$, we get $ScH\cap OI=O$, i.e. $Sc$ is on the Euler line. Taking the isogonal conjugation, $\X_{65}$ is on the Jerabek hyperbola $(ABCOHK)$, where $K$ is the symmedian point.
+:::
+
+::: {.unnumbered-env}
+**Example.**
+Let the circumcenter and orthocenter of $BIC$ be $O_a$ and $H_a$, respectively. Applying Pascal theorem to $AHScH_aII$ on $\mathcal{H}_{Fe}$, we see that $\infty_{AH},\,O,\,ScH_a\cap AI$ are collinear, i.e. $O_a=ScH_a\cap AI$. We conclude that $Sc$ is the intersection of the Euler lines of the four triangles $ABC,BIC,CIA,AIB$.
+:::
+
+::: {.unnumbered-env}
+**Example.**
+Since $A,B,C,H,Ge,Na$ are conconic, taking the isotomic conjugation, we see that $\X_{69},Na,Ge$ are collinear (and $\X_{65}$ is also on the line), and taking the complement shows that $K,I,Mt$ are collinear.
+:::
+
+::: {.unnumbered-env}
+**Remark.**
+In @thm-bigconfiguration, $P\times V_1=U\times U_1$, and
+$$
+V\times U_3=V_1\times (V\times V_1\div U_1)=V_1\times P
+$$
+We see that $P\times V_1=U\times U_1=V\times U_3$ and $P\times U_1=V\times V_1=U\times V_3$.
+:::
+
+In the case of $P=G,\,U=Ge,\,V=Na$, we get 
+$$
+G\times I=Ge\times Mt=Na\times \X_{57}
+$$
