@@ -401,3 +401,114 @@ The line $\X_3\X_6$, i.e. the line connecting the circumcenter and the symmedian
 **Remark.**
 By @cor-brocardpointinconic and the succeeding discussions, $\X_{39}$ is the midpoint of the Brocard points $Br,Br'$. Since $\X_3,\X_6$ are antipodal points on $\omega$ and $(\X_3,\X_6;Br,Br')_\omega=-1$, we also see that $\X_{39}\in \X_3\X_6$.
 :::
+
+## Ceva/Cross Conjugates and Cyclocevian Conjugates
+
+::: {.unnumbered-env}
+**Definition.**
+Let $ABC$ be a triangle and $P,X$ be points. If $Y$ satisfies $\mathrm{Ceva}(X,Y)=P$, then $Y$ is said to be the $P$-**ceva conjugate** of $X$, and we write $\mathrm{Ceva}_P(X)=Y$. Similarly, if $Z$ satisfies $\mathrm{Cross}(X,Z)=P$, then $Z$ is said to be the $P$-**cross conjugate** of $X$, and we write $\mathrm{Cross}_P(X)=Z$.
+:::
+
+As in @thm-crosspointcharacterization and @thm-cevapointcharacterization, ceva conjugations and cross conjugations can be expressed as compositions of isoconjugations and projective transformations.
+
+::: {#thm-CevaCrossConj}
+Let $P$ be a point. The $P$-ceva conjugation and $P$-cross conjugation are given by
+$$\mathrm{Ceva}_P=\comp_P\circ\varphi_P\circ\anticomp_P,\,\mathrm{Cross}_P=\varphi_P\circ\comp_P\circ\varphi_P\circ\anticomp_P\circ \varphi_P$$
+respectively, where $\varphi_P=P\times P$ is an isoconjugation.
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+Let $U_1$ be a point, and let $\anticomp_P(U_1)=U$, $\varphi_P(U)=V$, $\comp_P(V)=V_1$. By @thm-bigconfiguration, $\mathrm{Ceva}(U_1,V_1)=P$, so $\mathrm{Ceva}_P(U_1)=\comp_P(\varphi_P(\anticomp_P(U_1)))$.
+
+Let $U_2=\varphi_P(U_1)$, $V_2=\varphi_P(V_1)$. By @thm-bigconfiguration, $\mathrm{Cross}(U_2,V_2)=P$, so $\mathrm{Cross}_P(U_2)=\varphi_P(\comp_P(\varphi_P(\anticomp_P(\varphi_P(U_2)))))$.
+:::
+
+::: {#lem-crossconjisoconj}
+Let $\mathcal{C}$ be the inconic of $P$ with respect to $ABC$, and let the cevian triangle of $P$ be $DEF$. Let $Q$ be an arbitrary point, and let $R$ be the $Q$-cross conjugate of $P$. If $DQ,EQ,FQ$ intersect $\mathcal{C}$ again at $D_1,E_1,F_1$, then $AD_1,BE_1,CF_1$ are concurrent. Moreover, if $X$ is the concurrency point, then $R\times R=P\times X$.
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+Let $\mathfrak{p}_\mathcal{C}(DD_1)=D_2$. Applying DDIT to the four tangents of $D,D,D_1,D_1$ to $\mathcal{C}$ and the point $A$, we see that 
+$$
+(AB,AC), \,(AP, AD_1),\, (AD_2,AD_2)
+$$ 
+is an involution. By @thm-crosspointinconic, the tripolar of $R$ is the polar of $Q$ with respect to $\mathcal{C}$, which passes through $D_2$. This gives $A(B,C;R,D_2)=-1$, so $(AR,AR)$ is also in the involution, i.e. $X=R\times R\div P$.
+:::
+
+::: {.unnumbered-env}
+**Definition.**
+The incircle of $ABC$ be the inconic of the **Gergonne point** $Ge$, labeled $\X_7$. The isotomic point of $Ge$ is the **Nagel point** $Na$, labeled $\X_8$. From @thm-crosspointinconic, the crosspoint of $Ge$ and the centroid $G$ is the incenter $I$, so $I$ is the complement of $Na$.
+:::
+
+::: {.unnumbered-env}
+**Example.**
+@lem-crossconjisoconj中，若$P$為熱爾岡點$Ge$，$Q$為內心，則$R$為重心，$X$會是奈格爾點$Na$。考慮$ABC$的內切圓與$A$-旁切圓，分別切$BC$於$D,\,D'$，若$DI$與內切圓的第二個交點$D_1$，則有$A,\,D_1,\,Na$共線。由@thm-perspectiveviacommontangent，存在以$A$為中心的位似$\rho$將內切圓送到$A$-旁切圓，則$\rho(D_1)=D'$(因為$D_1$對內切圓的切線與$D'$對$A$-旁切圓的切線平行，且明顯$\rho(D)\neq D'$)，故$A,D',D_1,Na$共線。
+:::
+
+::: {.unnumbered-env}
+**註.**
+在@lem-crossconjisoconj中，固定$P$與$\mathcal{C}$。若先給定$X$，令$AX,\,BX,\,CX$分別交$\mathcal{C}$於$D_i,\,E_i,\,F_i$，$i=1,2$，則$DD_i,\,EE_i,\,FF_i$構成完全四點形的六條線。令$R_j$為等共軛$P\times X$的不動點($j=1,2,3,4$)，則$Q_j=\mathrm{Cross}(P,R_j)$就是完全四點形的四個頂點。
+:::
+
+由@lem-crossconjisoconj與@thm-commontangentintersectionperspective，如果$D_1,E_1,F_1$在$\mathcal{C}$上且有另一內切錐線也通過，則$ABC$與$D_1E_1F_1$透視(以某種順序，但就假設是這個)，則有兩種可能：$DEF$與$D_1E_1F_1$透視，或是$DD_1,EE_1,FF_1$為某個點關於$DEF$反西瓦三角形的三邊。
+
+::: {#lem-inconicanticevian}
+令$\mathcal{C}$為三角形$ABC$的內切錐線，切三邊於$DEF$。若$D_1,E_1,F_1\in \mathcal{C}$使得$DD_1,EE_1,FF_1$為某個點關於$DEF$的反西瓦三角形的三邊，則存在另一$ABC$的內切錐線$\mathcal{C}'$通過$D_1,E_1,F_1$。
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+假設$E_1=\infty_+,\,F_1=\infty_-$，則(不失一般性) $\mathcal{C}$為內切圓。令$D_1'$在$\mathcal{C}$上使得$DD_1',EF_1,FE_1$構成的三角形與$DEF$透視，則僅需證明$D_1D_1'$為$A$-旁切圓與$\mathcal{C}$的根軸(由@thm-perspectiveviacommontangent，根軸為過$BC$中點平行$EF$的直線)。
+
+令$E\infty_+\cap F\infty_-=U,\, E\infty_-F\infty_+=V$，$g$為$UV$上對$U\vert{}V$的調和共軛，則$EFXg(X)$共圓，故$g(A)$為內心$I$。令$f:\mathbb{P}_{UV}\to \mathcal{C}$，$f(X)$為$Y$在$\mathcal{C}$上對$E\vert{}F$的調和共軛，其中$Y$為$DX$與$\mathcal{C}$的第二個交點，則$f(U)=D_1,\,f(V)=D_1',\,f(A)=D$，且
+
+$$(D_1,D_1';D,f(I))=(U,V;A,I)=-1$$
+
+令$DI$再交$\mathcal{C}$於$D'$，則$AD'$再交$\mathcal{C}$於$f(I)$。令$A$-旁切圓切$BC$於$T$，則$ATD'f(I)$共線，故$\sangle Df(I)T=\sangle Df(I)D'=-1$，$\odot(Df(I)T)$中心為$DT$中點，也就是$BC$中點$M$，故$\sangle If(I)M=\sangle MDI=-1$，$Mf(I)$切$\mathcal{C}$，即$\mathfrak{p}_{\mathcal{C}}(M)=Df(I)$，由前面的調和可知$D_1,D_1',M$共線。
+
+對點$D$及完全四線形$(E,F),\,(\infty_+,\infty_-),(U,V)$使用DDIT，可知$DU,DV$關於$DEF$等角共軛，故$D_1D_1'\parallel EF$。綜合以上，$D_1D_1'$為內切圓與$A$-旁切圓的根軸。
+:::
+
+::: {.unnumbered-env}
+**定義.**
+若$P$對$ABC$的西瓦三角形為$P_aP_bP_c$，三角形$P_aP_bP_c$的外接圓分別再交$BC,CA,AB$於$Q_a,Q_b,Q_C$，則由卡諾錐線，稱$ABC$與$Q_aQ_bQ_C$的透視點$Q$為$P$的cyclocevian conjugate (也就是$P$與$Q$的西瓦三角形之六個頂點共圓)。
+:::
+
+::: {.unnumbered-env}
+**例子.**
+垂心與重心，熱爾岡點與熱爾岡點為兩組cyclocevian conjugate。
+:::
+
+::: {#lem-cyclocevianLem}
+給定$ABC$，假設點$P_1$與$P_2$滿足$\sangle BAP_1=\sangle P_2AC$。令$P_i$的反補點的等截共軛點為$Q_i$，$Q_i$的西瓦三角形為$U_iV_iW_i$(其中$i=1,2$)，則$V_1W_1V_2W_2$共圓。
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+由@thm-crosspointcharacterization，$Q_i$與$G$的crosspoint為$P_i$ ($i=1,2$)，其中$G$為重心。注意到由@lem-crossptconstruction可知$A(B,C;P_1,\infty_{V_1W_1})=-1=A(C,B;P_2,\infty_{V_2W_2})$，也就是
+
+$$(AB,AC),(AP_1,AP_2),(A\infty_{V_1W_1},A\infty_{V_2W_2})$$
+
+為對合。由角度關係$(A\infty_+,A\infty_-)$也在上面的對合中，故$\sangle V_1W_1W_2=\sangle V_1V_2W_2$。
+:::
+
+::: {#thm-cyclocevianconjcharacterize}
+給定$ABC$，$G$為其重心。給定一對等角共軛點$P_1$與$P_2$，定義$\mathrm{Cross}_{P_i}(G)=Q_i$，則$Q_1$與$Q_2$為一組cyclocevian conjugate。
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+令$Q_i$的西瓦三角形為$U_iV_iW_i$，則由@lem-cyclocevianLem，$V_1W_1V_2W_2,\, W_1U_1W_2U_2,\, U_1V_1U_2V_2$皆共圓。若這三個圓相異，則考慮兩兩圓的根軸分別為$BC,\,CA,\,AB$，不共點，矛盾，故$U_1V_1W_1U_2V_2W_2$共圓。
+:::
+
+令$\varphi_G,\varphi_I$為等截共軛與等角共軛。由@thm-cyclocevianconjcharacterize，$P$的cyclocevian conjugate為
+
+$$\varphi_G(\anticomp(\varphi_I(\comp(\varphi_G(P)))))$$
+
+因為無窮虛圓點是任意兩個點，故可以推廣成以下推論。
+
+::: {#cor-cyclocevian}
+給定$ABC$與點$X,Y,P_1,P_2$，滿足$P_1\times P_2=X\times Y$。令$XY$的三線性極點為$Z$，$Q_i$滿足$\mathrm{Cross}(Z,Q_i)=P_i$ ($i=1,2$)，則$Q_1$與$Q_2$的卡諾錐線通過$X$與$Y$。
+:::
