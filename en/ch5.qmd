@@ -639,7 +639,7 @@ $$
 
 ::: {.unnumbered-env}
 **Example.**
-By @thm-isoquadrilateral, since $\X_{65}=GeNa\cap \X_{55}\X_{56}$, we see that 
+By @lem-isoquadrilateral, since $\X_{65}=GeNa\cap \X_{55}\X_{56}$, we see that 
 $$
 Sc=Ge\X_{56}\cap Na\X_{55}
 $$
