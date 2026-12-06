@@ -767,10 +767,10 @@ $$
 
 ::: {.unnumbered-env}
 **Example.**
-Let the circumconic of $P$ intersect the tripole of $P$ at $Q,R$. We see that $\mathscr{G}_{P,P}$ is the pencil of conics passing through $Q,R$ that is tangent to $PQ,PR$, and $PQ\cup PR=\mathscr{G}_{P,P}^{(-2)}$. By @thm-thirdrootofunitypoints, the pencils of conics $\mathscr{G}_{P,P}$ and $\mathscr{G}_{Q,R}$ are the same, and $\mathscr{G}_{P,P}^{(-2c)}=\mathscr{G}_{Q,R}^{(c)}$, so $\mathscr{G}_{Q,R}^{(1/2)}$ is the inconic of $P$.
+Let the circumconic of $P$ intersect the tripole of $P$ at $Q,R$. We see that $\mathscr{G}_{P,P}$ is the pencil of conics passing through $Q,R$ that is tangent to $PQ,PR$, and $PQ\cup PR=\mathscr{G}_{P,P}^{(-2)}$. By @lem-thirdrootofunitypoints, the pencils of conics $\mathscr{G}_{P,P}$ and $\mathscr{G}_{Q,R}$ are the same, and $\mathscr{G}_{P,P}^{(-2c)}=\mathscr{G}_{Q,R}^{(c)}$, so $\mathscr{G}_{Q,R}^{(1/2)}$ is the inconic of $P$.
 :::
 
-@thm-3-inv can be generalized to the case between $\mathscr{G}_{P,P}^{(c)}$ and $\mathscr{G}_{P,P}^{(c')}$, or between any two conics that are tangent at two points.
+@lem-3-inv can be generalized to the case between $\mathscr{G}_{P,P}^{(c)}$ and $\mathscr{G}_{P,P}^{(c')}$, or between any two conics that are tangent at two points.
 
 ::: {#lem-tangentconiccrossratio}
 Let $\mathcal{C}_1$ and $\mathcal{C}_2$ be two conics. There exists a projective map $f:\mathcal{C}_1\to\mathcal{C}_1$ such that the locus of $Xf(X)$ (as $X$ varies on $\mathcal{C}_1$) is the envelope of $\mathcal{C}_2$ if and only if $\mathcal{C}_1$ and $\mathcal{C}_2$ are tangent at two points (or they have a single intersection with multiplicity $4$).
