@@ -669,3 +669,140 @@ In the case of $P=G,\,U=Ge,\,V=Na$, we get
 $$
 G\times I=Ge\times Mt=Na\times \X_{57}
 $$
+
+## The Pencil of Conics Containing the Nine-point Circle and the Circumcircle
+
+In this section, let $ABC$ be the reference triangle, and let $H$ be the orthocenter, $G$ be the centroid.
+
+::: {.unnumbered-env}
+**Definition.**
+By @lem-trilineardual, there exists a conic $\mathcal{G}$ such that $H\times G\div X$ is the tripole of $\mathfrak{p}_{\mathcal{G}}(X)$. This conic $\mathcal{G}$ is called the **polar circle** ($ABC$ is self-conjugate with respect to $\mathcal{G}$), and the isoconjugation $H\times G$ is called the **orthogonal conjugation**.
+:::
+
+::: {.unnumbered-env}
+**Example.**
+Let the polar circle be $\mathcal{G}$, then $\mathfrak{p}_\mathcal{G}(H)=\ell_\infty$, so $\mathfrak{p}_\mathcal{G}(\infty_{AH})=H\infty_{BC}$. Similarly, the involution on $\ell_\infty$ induced by $\mathcal{G}$ is the perpendicular involution, so the polar circle is a circle with center $H$.
+:::
+
+::: {#lem-ninepointcircumcirclefamily}
+Let $P,Q$ be points. Let $\mathcal{G}$ be a conic such that $P\times Q\div X$ is the tripole of $\mathfrak{p}_\mathcal{G}(X)$; let $\mathcal{D}$ be the circumconic of $\mathrm{Cross}(P,Q)$; $\mathcal{C}_{P,Q}$ be the Carnot conic of $P,Q$; $\ell_P\cup \ell_Q$ be the union of the tripolars of $P$ and $Q$. The conics $\mathcal{G},\,\mathcal{D},\,\mathcal{C}_{P,Q},\,\ell_P\cup\ell_Q$ are in the same pencil of conics $\mathscr{G}$, and 
+$$
+(\mathcal{G},\mathcal{D};\mathcal{C}_{P,Q},\ell_P\cup\ell_Q)_{\mathscr{G}}=-1
+$$
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+We can construct the circular points at infinity from the points $H,G$, so we may assign $P=H,\,Q=G$. In this case, $\mathcal{G}$ is the polar circle, $\mathcal{D}$ is the circumcircle, $\mathcal{C}_{H,G}$ is the nine-point circle. This shows that $\ell_\infty=\ell_Q$ is a common axis of $\mathcal{G},\,\mathcal{D},\,\mathcal{C}_{H,G}$. By symmetry, $\ell_H=\ell_P$ is also a common axis of $\mathcal{G},\,\mathcal{D},\,\mathcal{C}_{H,G}$, so $\mathcal{G},\,\mathcal{D},\,\mathcal{C}_{H,G},\,\ell_P\cup\ell_Q$ are in the same pencil of conics $\mathscr{G}$, and
+$$
+(\mathcal{G},\mathcal{D};\mathcal{C},\ell_P\cup\ell_Q)_{\mathscr{G}}=(\mathfrak{p}_{\mathcal{G}}(\ell_\infty),\mathfrak{p}_{\mathcal{D}}(\ell_\infty);\mathfrak{p}_{\mathcal{C}}(\ell_\infty),\infty_{GH})=(H,\X_3;\X_5,\infty_{GH})=-1
+$$
+where $\X_3,\X_5$ are the circumcenter and nine-point center. The fact that $\X_5$ is the midpoint of $H\X_3$ follows from a homothety (the midpoints of $AH,\,BH,\,CH$ are on the nine-point circle).
+:::
+
+::: {.unnumbered-env}
+**Definition.**
+Let $P,Q$ be points. Denote by $\mathscr{G}_{P,Q}$ the pencil of conics in @lem-ninepointcircumcirclefamily. Moreover, for $c\in \mathbb{C}\cup\{\infty\}$, define $\mathscr{G}_{P,Q}^{(c)}\in \mathscr{G}_{P,Q}$ to be the conic satisfying 
+$$
+(\mathcal{G},\mathcal{D};\ell_P\cup\ell_Q,\mathscr{G}_{P,Q}^{(c)})=c
+$$
+:::
+
+::: {.unnumbered-env}
+**Example.**
+In @lem-ninepointcircumcirclefamily, 
+$$
+\mathcal{G}=\mathscr{G}_{P,Q}^{(\infty)},\,\mathcal{D}=\mathscr{G}_{P,Q}^{(0)},\,\mathcal{C}_{P,Q}=\mathscr{G}_{P,Q}^{(-1)},\,\ell_P\cup\ell_Q=\mathscr{G}_{P,Q}^{(1)}
+$$
+:::
+
+::: {#cor-axispolepair}
+The pair of lines $(\ell_P,\ell_Q)$ is a pair of opposite axes of $\mathscr{G}_{P,Q}^{(0)}$ and $\mathscr{G}_{P,Q}^{(-1)}$, and this corresponds to the pair of opposite pivots $(P,Q)$.
+:::
+
+::: {.unnumbered-env}
+**Remark.**
+Given a coordinate system with reference triangle $ABC$, a circumconic $\mathcal{D}$ is of the form (by taking an isoconjugate of a line)
+$$
+\{(u:v:w)\mid a_1vw+b_1wu+c_1uv=0\}
+$$
+If $\mathcal{G}$ is a conic such that $ABC$ is self-conjugate (we will call $\mathcal{G}$ an eight-point conic in the following), then $\mathcal{G}$ is of the form
+$$
+\{(u:v:w)\mid a_2u^2+b_2v^2+c_2w^2=0\}
+$$
+For a conic $\mathcal{C}$, we can find a circumconic $\mathcal{D}$ and an eight-point conic $\mathcal{G}$ such that $\mathcal{C},\,\mathcal{D},\,\mathcal{G}$ are in the same pencil of conics, and if $\mathcal{C}$ is not a circumconic or an eight-point conic, then $\mathcal{D}$ and $\mathcal{G}$ are unique (using coordinates, this is essentially decomposing $a_1vw+b_1wu+c_1uv+a_2u^2+b_2v^2+c_2w^2=0$ into $a_1vw+b_1wu+c_1uv=0$ and $a_2u^2+b_2v^2+c_2w^2=0$). For a general conic $\mathcal{C}$, finding such conics $\mathcal{D}$ and $\mathcal{G}$ gives a pencil of conics. In general, there are three degenerate conics in this pencil of conics, so there exists $c$ and points $P,Q$ such that $\mathcal{C}=\mathscr{G}^{(c)}_{P,Q}$, and there are three such $(c,P,Q)$ ($(c,P,Q)$ and $(c,Q,P)$ are the same).
+:::
+
+::: {.unnumbered-env}
+**Example.**
+Let $P=(u_P:v_P:w_P)$, $Q=(u_Q:v_Q:w_Q)$, then the equation of $\ell_P\cup\ell_Q=\mathscr{G}_{P,Q}^{(1)}$ is given by
+$$
+\{(u:v:w)\mid (u_P^{-1}u+v_P^{-1}v+w_P^{-1}w)(u_Q^{-1}u+v_Q^{-1}v+w_Q^{-1}w)=0\}
+$$
+which is a linear combination of $\mathscr{G}_{P,Q}^{(0)}$ and $\mathscr{G}_{P,Q}^{(\infty)}$. Expanding, the equation of $\mathscr{G}_{P,Q}^{(0)}$ is 
+$$
+(v_P^{-1}w_Q^{-1}+w_P^{-1}v_Q^{-1})vw+(w_P^{-1}u_Q^{-1}+u_P^{-1}w_Q^{-1})wu+(u_P^{-1}v_Q^{-1}+v_P^{-1}u_Q^{-1})uv=0
+$$
+and the equation of $\mathscr{G}_{P,Q}^{(\infty)}$ is
+$$
+u_P^{-1}u_Q^{-1}u^2+v_P^{-1}v_Q^{-1}v^2+w_P^{-1}w_Q^{-1}w^2=0
+$$
+so we may directly compute the equation of $\mathscr{G}_{P,Q}^{(c)}$ by
+$$
+\mathscr{G}_{P,Q}^{(c)}=\mathscr{G}_{P,Q}^{(0)}+c\mathscr{G}_{P,Q}^{(\infty)}
+$$
+:::
+
+::: {.unnumbered-env}
+**Remark.**
+From the equation of $\mathscr{G}_{P,Q}^{(0)}$,
+$$
+\mathrm{Cross}(P,Q)=(v_P^{-1}w_Q^{-1}+w_P^{-1}v_Q^{-1}:w_P^{-1}u_Q^{-1}+u_P^{-1}w_Q^{-1}:u_P^{-1}v_Q^{-1}+v_P^{-1}u_Q^{-1})
+$$
+By @lem-cevacrossisoconjugate, taking an isoconjugation gives
+$$
+\mathrm{Ceva}(P,Q)=((v_Pw_Q+w_Pv_Q)^{-1}:(w_Pu_Q+u_Pw_Q)^{-1}:(u_Pv_Q+v_Pu_Q)^{-1})
+$$
+:::
+
+::: {.unnumbered-env}
+**Example.**
+Let the circumconic of $P$ intersect the tripole of $P$ at $Q,R$. We see that $\mathscr{G}_{P,P}$ is the pencil of conics passing through $Q,R$ that is tangent to $PQ,PR$, and $PQ\cup PR=\mathscr{G}_{P,P}^{(-2)}$. By @thm-thirdrootofunitypoints, the pencils of conics $\mathscr{G}_{P,P}$ and $\mathscr{G}_{Q,R}$ are the same, and $\mathscr{G}_{P,P}^{(-2c)}=\mathscr{G}_{Q,R}^{(c)}$, so $\mathscr{G}_{Q,R}^{(1/2)}$ is the inconic of $P$.
+:::
+
+@thm-3-inv can be generalized to the case between $\mathscr{G}_{P,P}^{(c)}$ and $\mathscr{G}_{P,P}^{(c')}$, or between any two conics that are tangent at two points.
+
+::: {#lem-tangentconiccrossratio}
+Let $\mathcal{C}_1$ and $\mathcal{C}_2$ be two conics. There exists a projective map $f:\mathcal{C}_1\to\mathcal{C}_1$ such that the locus of $Xf(X)$ (as $X$ varies on $\mathcal{C}_1$) is the envelope of $\mathcal{C}_2$ if and only if $\mathcal{C}_1$ and $\mathcal{C}_2$ are tangent at two points (or they have a single intersection with multiplicity $4$).
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+Suppose that there exists such an $f$ ($f$ is not an involution). Consider the intersections $X,Y$ of the projective axis $\ell$ of $f$ and $\mathcal{C}_1$, which are the fixed points of $f$. We see that $Xf(X)$ and $Yf(Y)$ are the tangents of $X,Y$ to $\mathcal{C}_1$, respectively, i.e. $\mathcal{C}_1$ and $\mathcal{C}_2$ are tangent at $X,Y$. If $X=Y$, then similarly, $\mathcal{T}_{\mathcal{C}_1}$ and $\mathcal{T}_{\mathcal{C}_2}$ have a single intersection (common tangent), so $\mathcal{C}_1$ and $\mathcal{C}_2$ have a single intersection $X$ with multiplicity $4$.
+
+Conversely, suppose that $\mathcal{C}_1$ and $\mathcal{C}_2$ are tangent at two points $X,Y$. We take two points $Z,Z'$ on $\mathcal{C}_1$ such that $ZZ'$ and $\mathcal{C}_2$ are tangent. Let
+$$
+f:\mathcal{C}_1\to\mathcal{C}_1,\,f(X)=X,\, f(Y)=Y,\, f(Z)=Z'
+$$
+be a projective map. The locus of $Xf(X)$ is the envelope of some conic $\mathcal{C}_2'$ such that $\mathcal{C}_2',\mathcal{C}_1$ are tangent at $X,Y$, $ZZ'$ is tangent to $\mathcal{C}_2'$, so $\mathcal{C}_2'=\mathcal{C}_2$ (for the case $X=Y$, note that the projective axis along with the value at some point determine a unique projective map, so the same argument applies).
+:::
+
+::: {.unnumbered-env}
+**Example.**
+For $c'=\frac{-3c+2}{c-2}$, there exists a triangle $DEF$ such that $\mathscr{G}_{P,P}^{(c)}$ is a circumconic of $DEF$, and that $\mathscr{G}_{P,P}^{(c')}$ is an inconic of $DEF$ ($c\mapsto c':0\mapsto -1,\,1\mapsto 1,\,-2\mapsto -2$), so the two conics satisfy Poncelet closure.
+:::
+
+When $P=Q$, $\mathscr{G}^{(-2)}_{P,P}$ is a degenerate conic. The following is the general case for $c=-2$.
+
+::: {#lem-HGcircle}
+The conic $\mathscr{G}^{(-2)}_{P,Q}$ passes through $P$ and $Q$.
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+We assign $P=H$, $Q=G$. Note that 
+$$
+-1=(\mathscr{G}^{(-1)}_{H,G},\mathscr{G}^{(\infty)}_{H,G};\mathscr{G}^{(0)}_{H,G},\mathscr{G}^{(-2)}_{H,G})
+$$
+Consider the polar of $H$ with respect to these four conics (circles). Since there is a homothety with perspector $H$ sending the nine-point circle to the circumcircle, and the polar of $H$ with respect to the polar circle is $\ell_\infty$, we see that the polar of $H$ with respect to $\mathscr{G}_{H,G}^{(-2)}$ passes through $H$. Similarly, $\mathscr{G}_{H,G}^{(-2)}$ is a circle passing through $H,G$, and its center is on $HG$.
+:::
