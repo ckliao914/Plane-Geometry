@@ -857,7 +857,7 @@ Let $\mathcal{C}$ be a circumconic and $P$ be a point, then $\mathscr{G}^{(c)}_{
 
 :::{.callout-note collapse="true" icon="false"}
 ## Proof
-Let $Q\in \mathcal{C}$. When $c=0$, the locus of $\mathrm{Cross}(P,Q)=\comp_P(P\times P\div Q)$ is a line $\ell$, so by @thm-trilineardual, the tripole of $\ell$ is on $\mathscr{G}^{(0)}_{P,Q}$; when $c=\infty$, the tripolar of $Q$ pass through a fixed point $U$, so $\mathscr{G}^{(\infty)}_{P,\mathcal{C}}$ is the pencil of conics defining $P\times U$; when $c=1$, the elements in $\mathscr{G}^{(1)}_{P,\mathcal{C}}$ is union of the tripolar of $P$ and a line through $U$.
+Let $Q\in \mathcal{C}$. When $c=0$, the locus of $\mathrm{Cross}(P,Q)=\comp_P(P\times P\div Q)$ is a line $\ell$, so by @lem-trilineardual, the tripole of $\ell$ is on $\mathscr{G}^{(0)}_{P,Q}$; when $c=\infty$, the tripolar of $Q$ pass through a fixed point $U$, so $\mathscr{G}^{(\infty)}_{P,\mathcal{C}}$ is the pencil of conics defining $P\times U$; when $c=1$, the elements in $\mathscr{G}^{(1)}_{P,\mathcal{C}}$ is union of the tripolar of $P$ and a line through $U$.
 
 We proved that for $c=0,1,\infty$, $\mathscr{G}^{(c)}_{P,\mathcal{C}}$ is a pencil of conics. Consider $\mathscr{F}^{(c,Q)}=\mathscr{G}^{(c)}_{P,Q}$. Since $\mathscr{F}^{(-,Q)}$ is a pencil of conics, from the uniqueness in @thm-threedimConic, $\mathscr{F}^{(c,-)}=\mathscr{G}^{(c)}_{P,\mathcal{C}}$ is a pencil of conics for any $c$.
 :::
@@ -865,7 +865,7 @@ We proved that for $c=0,1,\infty$, $\mathscr{G}^{(c)}_{P,\mathcal{C}}$ is a penc
 ::: {#thm-bigconjugate}
 ## Great Conjugacy
 Let $\varphi$ be an isoconjugation and $P,Q,R,S$ be points. For any $c\in \mathbb{C}\cup\{\infty\}$,
-$P,Q$ are conjugate with respect to $\mathscr{G}^{(c)}_{\varphi(R),\varphi(S)}$ if and only $R,S$ are conjugate with respect to $\mathscr{G}^{(c)}_{\varphi(P),\varphi(Q)}$.
+$P,Q$ are conjugate with respect to $\mathscr{G}^{(c)}_{\varphi(R),\varphi(S)}$ if and only if $R,S$ are conjugate with respect to $\mathscr{G}^{(c)}_{\varphi(P),\varphi(Q)}$.
 :::
 
 :::{.callout-note collapse="true" icon="false"}
@@ -882,9 +882,9 @@ Since $\mathscr{C}^{(c)}=\mathscr{G}^{(c)}_{\varphi(R),\varphi(S)}$ holds for $c
 **Example.**
 Consider the cases $c=0,\infty,1$ in @thm-bigconjugate.
 
-(1) When $c=0$, $P,Q$ are conjugate with respect to $\mathscr{G}^{(0)}_{\varphi(R),\varphi(S)}$ if and only if $\mathrm{Ceva}(P,Q)$ is on the circumconic of $\mathrm{Cross}(\varphi(R),\varphi(S))$ (by @thm-conjugatewrtcircumconic). By @lem-trilineardual and @lem-cevacrossisoconjugate, this is equivalent to $\mathrm{Ceva}(R,S)$ being on the circumconic of $\mathrm{Cross}(\varphi(P),\varphi(Q))$, i.e. $R,S$ is conjugate with respect to $\mathscr{G}^{(0)}_{\varphi(P),\varphi(Q)}$.
+(1) When $c=0$, $P,Q$ are conjugate with respect to $\mathscr{G}^{(0)}_{\varphi(R),\varphi(S)}$ if and only if $\mathrm{Ceva}(P,Q)$ is on the circumconic of $\mathrm{Cross}(\varphi(R),\varphi(S))$ (by @thm-conjugatewrtcircumconic). By @lem-trilineardual and @lem-cevacrossisoconjugate, this is equivalent to $\mathrm{Ceva}(R,S)$ being on the circumconic of $\mathrm{Cross}(\varphi(P),\varphi(Q))$, i.e. $R,S$ are conjugate with respect to $\mathscr{G}^{(0)}_{\varphi(P),\varphi(Q)}$.
 
-(2) When $c=\infty$, $P,Q$ are conjugate with respect to $\mathscr{G}^{(\infty)}_{\varphi(R),\varphi(S)}$ if and only if the tripolar of $\varphi(R)\times \varphi(S)\div P$ passes through $Q$. By @thm-trilineardual (take the isoconjugation $\varphi(P)\times \varphi(R)$), this is equivalent to the tripolar of $\varphi(P)\times \varphi(Q)\div R$ passing through $S$, i.e. $R,S$ are conjugate with respect to $\mathscr{G}^{(\infty)}_{\varphi(P),\varphi(Q)}$.
+(2) When $c=\infty$, $P,Q$ are conjugate with respect to $\mathscr{G}^{(\infty)}_{\varphi(R),\varphi(S)}$ if and only if the tripolar of $\varphi(R)\times \varphi(S)\div P$ passes through $Q$. By @lem-trilineardual (take the isoconjugation $\varphi(P)\times \varphi(R)$), this is equivalent to the tripolar of $\varphi(P)\times \varphi(Q)\div R$ passing through $S$, i.e. $R,S$ are conjugate with respect to $\mathscr{G}^{(\infty)}_{\varphi(P),\varphi(Q)}$.
 
 (3) When $c=1$, let $\mathcal{G}$ be the conic defining the isoconjugation $\varphi$. Note that $P,Q$ are conjugate with respect to $\mathscr{G}^{(1)}_{\varphi(R),\varphi(S)}$ if and only if $P,Q$ are conjugate with respect to $\mathfrak{p}_\mathcal{G}(R)\cup \mathfrak{p}_{\mathcal{G}}(S)$, i.e. 
 $$
@@ -906,15 +906,15 @@ We may show @thm-bigconjugate by the partial-substitution formula (equation of p
 
 ::: {.unnumbered-env}
 **Example.**
-When $c=-1$, @thm-bigconjugate shows that $P$ and $Q$ are conjugate with respect to the Carnot conic of $\varphi(R),\varphi(S)$ if and only if $R$ and $S$ are conjugate with Carnot conic of $\varphi(P),\varphi(Q)$.
+When $c=-1$, @thm-bigconjugate shows that $P$ and $Q$ are conjugate with respect to the Carnot conic of $\varphi(R),\varphi(S)$ if and only if $R$ and $S$ are conjugate with respect to the Carnot conic of $\varphi(P),\varphi(Q)$.
 
-(1) When $P=Q$ and $R=S$, $P$ is on the inconic of $\varphi(R)$ if $R$ is on the inconic of $\varphi(P)$. This is the inconic version of @lem-trilineardual.
+(1) When $P=Q$ and $R=S$, $P$ is on the inconic of $\varphi(R)$ if and only if $R$ is on the inconic of $\varphi(P)$. This is the inconic version of @lem-trilineardual.
 
 (2) When $P=\infty_+$ and $Q=\infty_-$, let $\varphi_G$ be the isotomic conjugation. Note that $\varphi_G(R),\varphi_G(S)$ are cyclocevian conjugates if and only if $R,S$ are conjugate with respect to the inconic $\mathcal{C}_{\pm}$ of $\varphi_G(\infty_{\pm})$. By (1), $X$ is an intersection of $\mathcal{C}_+$ and $\mathcal{C}_-$ if and only if the inconic of $\varphi_G(X)$ is a circle, and by @thm-crosspointinconic, the crosspoint of $\varphi_G(X)$ and the centroid $G$ is the incenter (or excenters). By @thm-crosspointcharacterization, $X$ is the anticomplement of the incenter (or excenters), i.e. the isogonal conjugate of $R$ with respect to $\anticomp(A)\anticomp(B)\anticomp(C)$ is $S$. This coincides with the result in @thm-cyclocevianconjcharacterize.
 :::
 
 ::: {.unnumbered-env}
-**Exammple.**
+**Example.**
 Let $H,G$ be the orthocenter and centroid, respectively. @lem-HGcircle shows that $\mathscr{G}_{H,G}^{(-2)}$ is a circle passing through $H,G$ with center the midpoint of $HG$, so the pole of $HG$ with respect to $\mathscr{G}_{H,G}^{(-2)}$ is $\infty_{HG}^\perp$. Since this point is on the tripolar of $G$, by symmetry it is also on the tripolar of $H$. We conclude that the tripolar of $H$ is perpendicular to the Euler line.
 :::
 
@@ -929,5 +929,5 @@ From the example when $P$ is the orthocenter and $Q$ is the centroid, we obtain 
 
 ::: {.unnumbered-env}
 **Example.**
-Consider the conic $\mathscr{G}_{\infty_+,\infty_-}^{(-2)}$, which is a circle with center the symmedian point $K$ (the intersection of the tripolars of $\infty_+$ and $\infty_-$). If the two points $X,Y$ on the circumcircle passes through the circumcenter $O$, then $X,Y$ are conjugate with respect to $\mathscr{G}_{\infty_+,\infty_-}^{(-2)}$. If $X',Y'$ are points on the circumcircle such that $X'Y'$ passes through $K$, then the fixed points of the involution $(K,\infty_{X'Y'}),\,(X',Y')$ are on $\mathscr{G}_{\infty_+,\infty_-}^{(-2)}$.
+Consider the conic $\mathscr{G}_{\infty_+,\infty_-}^{(-2)}$, which is a circle with center the symmedian point $K$ (the intersection of the tripolars of $\infty_+$ and $\infty_-$). If $X,Y$ are two points on the circumcircle such that $XY$ passes through the circumcenter $O$, then $X,Y$ are conjugate with respect to $\mathscr{G}_{\infty_+,\infty_-}^{(-2)}$. If $X',Y'$ are points on the circumcircle such that $X'Y'$ passes through $K$, then the fixed points of the involution $(K,\infty_{X'Y'}),\,(X',Y')$ are on $\mathscr{G}_{\infty_+,\infty_-}^{(-2)}$.
 :::
