@@ -901,7 +901,15 @@ When $P=Q$ and $R=S$, the cases $c=0,1$ are the statements of @lem-trilineardual
 
 ::: {.unnumbered-env}
 **Remark.**
-We may show @thm-bigconjugate by the partial-substitution formula (equation of polars) and the equation of $\mathscr{G}^{(c)}_{P,Q}$.
+We may show @thm-bigconjugate by the partial-substitution formula (equation of polars) and the equation of $\mathscr{G}^{(c)}_{P,Q}$. Let
+$$
+P=(u_P:v_P:w_P),\,Q=(u_Q:v_Q:w_Q),\,R=(u_R:v_R:w_R),\,S=(u_S:v_S:w_S)
+$$
+and let $\varphi:(u,v,w)\mapsto (\varphi_u/u,\varphi_v/v,\varphi_w/w)$. We see that $P,Q$ are conjugate with respect to $\mathscr{G}^{(c)}_{\varphi(R),\varphi(S)}$ if and only if
+$$
+\sum_{\mathrm{cyc}}\frac{v_Rw_S+w_Rv_S}{\varphi_v\varphi_w}\cdot \frac{v_Pw_Q+v_Qw_P}2+c\cdot \sum_{\mathrm{cyc}}\frac{u_Ru_S}{\varphi_u^2}\cdot u_Pu_Q=0
+$$
+where $\mathrm{cyc}$ is the sum over cyclic permutations of $u,v,w$.
 :::
 
 ::: {.unnumbered-env}
@@ -911,6 +919,13 @@ When $c=-1$, @thm-bigconjugate shows that $P$ and $Q$ are conjugate with respect
 (1) When $P=Q$ and $R=S$, $P$ is on the inconic of $\varphi(R)$ if and only if $R$ is on the inconic of $\varphi(P)$. This is the inconic version of @lem-trilineardual.
 
 (2) When $P=\infty_+$ and $Q=\infty_-$, let $\varphi_G$ be the isotomic conjugation. Note that $\varphi_G(R),\varphi_G(S)$ are cyclocevian conjugates if and only if $R,S$ are conjugate with respect to the inconic $\mathcal{C}_{\pm}$ of $\varphi_G(\infty_{\pm})$. By (1), $X$ is an intersection of $\mathcal{C}_+$ and $\mathcal{C}_-$ if and only if the inconic of $\varphi_G(X)$ is a circle, and by @thm-crosspointinconic, the crosspoint of $\varphi_G(X)$ and the centroid $G$ is the incenter (or excenters). By @thm-crosspointcharacterization, $X$ is the anticomplement of the incenter (or excenters), i.e. the isogonal conjugate of $R$ with respect to $\anticomp(A)\anticomp(B)\anticomp(C)$ is $S$. This coincides with the result in @thm-cyclocevianconjcharacterize.
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Remark on the discovery of the Great Conjugacy
+I discovered the case $c=-1$, i.e. the case of Carnot conics, on Valentine's Day in 2023. The statement was suspiciously similar to that of @lem-trilineardual, so I guessed that there should be a generalization. Afterwards, I found this interpolation worked.
+
+Here is my proof of the case $c=-1$ before the interpolation.
 :::
 
 ::: {.unnumbered-env}
