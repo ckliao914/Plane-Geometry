@@ -806,3 +806,112 @@ $$
 $$
 Consider the polar of $H$ with respect to these four conics (circles). Since there is a homothety with perspector $H$ sending the nine-point circle to the circumcircle, and the polar of $H$ with respect to the polar circle is $\ell_\infty$, we see that the polar of $H$ with respect to $\mathscr{G}_{H,G}^{(-2)}$ passes through $H$. Similarly, $\mathscr{G}_{H,G}^{(-2)}$ is a circle passing through $H,G$, and its center is on $HG$.
 :::
+
+## The Great Conjugacy
+
+::: {#thm-threedimConic}
+For $(c_1,c_2)\in \{0,\infty,1\}\times \{0,\infty,1\}$, let $\mathscr{F}^{(c_1,c_2)}$ be $9$ distinct conics such that $\mathscr{F}^{(c_1,0)},\mathscr{F}^{(c_1,\infty)},\mathscr{F}^{(c_1,1)}$ are in the same pencil $\mathscr{F}^{(c_1,-)}$ of conics, and $\mathscr{F}^{(0,c_2)},\mathscr{F}^{(\infty,c_2)},\mathscr{F}^{(1,c_2)}$ are in the same pencil $\mathscr{F}^{(-,c_2)}$ of conics for every $c_1,c_2\in \{0,\infty,1\}$. If $\mathscr{F}^{(0,-)}\cap \mathscr{F}^{(\infty,-)}=\varnothing$, then there uniquely exist conics $\mathscr{F}^{(s_1,s_2)}$ for every $s_1,s_2\in \mathbb{C}\cup\{\infty\}$ such that 
+$$
+\mathscr{F}^{(s_1,-)}=\{\mathscr{F}^{(s_1,t)}\mid t\in \mathbb{C}\cup\{\infty\}\},\,\mathscr{F}^{(-,s_2)}=\{\mathscr{F}^{(t,s_2)}\mid t\in \mathbb{C}\cup\{\infty\}\}
+$$ 
+are pencils of conics, and the cross ratio on the pencils are given by the parameter $t$.
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+The uniqueness is clear. Fix a coordinate system. We adjust the equations so that for $c_1\in \{0,\infty,1\}$,
+$$
+\mathscr{F}^{(c_1,0)}+\mathscr{F}^{(c_1,\infty)}=\mathscr{F}^{(c_1,1)}
+$$
+and $\mathscr{F}^{(0,1)}+\mathscr{F}^{(\infty,1)}=\mathscr{F}^{(1,1)}$.
+
+Assume that
+$$
+x_0\mathscr{F}^{(0,0)}+y_0\mathscr{F}^{(\infty,0)}=\mathscr{F}^{(1,0)},\quad x_\infty\mathscr{F}^{(0,\infty)}+y_\infty\mathscr{F}^{(\infty,\infty)}=\mathscr{F}^{(1,\infty)}
+$$
+Adding up, 
+$$
+x_0\mathscr{F}^{(0,0)}+y_0\mathscr{F}^{(\infty,0)}+x_\infty\mathscr{F}^{(0,\infty)}+y_\infty\mathscr{F}^{(\infty,\infty)}=\mathscr{F}^{(1,1)}
+$$
+Since $\mathscr{F}^{(0,-)}\cap \mathscr{F}^{(\infty,-)}=\varnothing$, $\mathscr{F}^{(0,0)},\,\mathscr{F}^{(0,\infty)},\,\mathscr{F}^{(\infty,0)},\,\mathscr{F}^{(\infty,\infty)}$ are linearly independent. Comparing with 
+$$
+\mathscr{F}^{(0,0)}+\mathscr{F}^{(0,\infty)}+\mathscr{F}^{(\infty,0)}+\mathscr{F}^{(\infty,\infty)}=\mathscr{F}^{(1,1)}
+$$
+we see that $x_0=y_0=x_\infty=y_\infty=1$. We define 
+$$
+\mathscr{F}^{(s_1,s_2)}=\mathscr{F}^{(0,0)}+s_1\mathscr{F}^{(\infty,0)}+s_2\mathscr{F}^{(0,\infty)}+s_1s_2\mathscr{F}^{(\infty,\infty)}
+$$ 
+This shows the existence.
+:::
+
+::: {.unnumbered-env}
+**Remark.**
+Suppose that $\mathscr{F}^{(s_1,s_2)}$ are conics for all $s_1,s_2\in \mathbb{C}\cup\{\infty\}$ such that $\mathscr{F}^{(s_1,-)}$ and $\mathscr{F}^{(-,s_2)}$ are pencils of conics. Fixing a point $R$, by Steiner conic, there exists a (possibly degenerate) conic $\mathcal{C}$ such that $\psi_{\mathscr{F}^{(s_1,-)}}(R)$ and $\psi_{\mathscr{F}^{(-,s_2)}}(R)$ (recall that $\psi$ is the isoconjugation on pencil of conics) lie on $\mathcal{C}$, so $\psi_{\mathscr{F}^{(s_1,-)}}(R)\psi_{\mathscr{F}^{(-,s_2)}}(R)$ is the polar of $R$ with respect to $\mathscr{F}^{(s_1,s_2)}$. Fix another $S\notin \mathcal{C}$, and collect all pairs $(s_1,s_2)$ such that $R,S$ are conjugate with respect to $\psi_{\mathscr{F}}^{(s_1,s_2)}$. In this case, the map $s_1\mapsto s_2$ is projective.
+:::
+
+Let $ABC$ be the reference triangle in the remaining section. We recall the conics $\mathscr{G}^{(c)}_{P,Q}$ defined in the previous section.
+
+::: {#lem-bigconjugatefamily}
+Let $\mathcal{C}$ be a circumconic and $P$ be a point, then $\mathscr{G}^{(c)}_{P,\mathcal{C}}=\{\mathscr{G}^{(c)}_{P,Q}\mid Q\in \mathcal{C}\}$ is a pencil of conics.
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+Let $Q\in \mathcal{C}$. When $c=0$, the locus of $\mathrm{Cross}(P,Q)=\comp_P(P\times P\div Q)$ is a line $\ell$, so by @thm-trilineardual, the tripole of $\ell$ is on $\mathscr{G}^{(0)}_{P,Q}$; when $c=\infty$, the tripolar of $Q$ pass through a fixed point $U$, so $\mathscr{G}^{(\infty)}_{P,\mathcal{C}}$就是定義$P\times U$的錐線族；當$c=1$，$\mathscr{G}^{(1)}_{P,\mathcal{C}}$的元素就是$P$的三線性極線聯集一條過$U$的線。
+
+以上證明了對於$c=0,1,\infty$，$\mathscr{G}^{(c)}_{P,\mathcal{C}}$為錐線族。考慮$\mathscr{F}^{(c,Q)}=\mathscr{G}^{(c)}_{P,Q}$，因為$\mathscr{F}^{(-,Q)}$為錐線族，由@thm-threedimConic的唯一性可以知道對任意$c$，$\mathscr{F}^{(c,-)}=\mathscr{G}^{(c)}_{P,\mathcal{C}}$為錐線族。
+:::
+
+::: {#thm-bigconjugate}
+**[大共軛]**
+給定等共軛變換$\varphi$與點$P,Q,R,S$，則對任意$c\in \mathbb{C}\cup\{\infty\}$，
+$$P,Q\,\text{關於}\,\,\mathscr{G}^{(c)}_{\varphi(R),\varphi(S)}\,\,\text{共軛}\iff R,S\,\text{關於 }\,\,\mathscr{G}^{(c)}_{\varphi(P),\varphi(Q)}\,\,\text{共軛}$$
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+固定點$R,S$。給定$P$與$c$，由@lem-bigconjugatefamily，使得$R,S$關於$\mathscr{G}^{(c)}_{\varphi(P),\varphi(Q)}$共軛的所有$\varphi(Q)$形成一外接錐線，也就是$Q$的軌跡為一直線，記為$\mathfrak{p}_{(c)}(P)$。因為$Q\in \mathfrak{p}_{(c)}(P)$若且唯若$P\in \mathfrak{p}_{(c)}(Q)$，$\mathfrak{p}_{(c)}$為對偶變換滿足$\mathfrak{p}_{(c)}^2(X)=X$，由@thm-polarequiv，$\mathfrak{p}_{(c)}$為對一錐線$\mathscr{C}^{(c)}$配極。剩下的部分等價證明$\mathscr{C}^{(c)}=\mathscr{G}^{(c)}_{\varphi(R),\varphi(S)}$。
+
+先證明$\mathscr{C}^{(c)}$為錐線族，交比由$c$給定。這裡先固定$P$。對於$c=0,\infty$，存在$Q$使得$R,S$關於$\mathscr{G}_{\varphi(P),\varphi(Q)}^{(c)}$共軛，且這對於$c\in \mathbb{C}\cup\{\infty\}$都對，故$Q\in \mathfrak{p}_{\mathscr{C}^{(c)}}(P)$，$\mathscr{C}^{(c)}$為錐線族。令$\ell$為一直線，$Q $在$\ell$上變動，則$R,S$關於$\mathscr{G}_{\varphi(P),\varphi(Q)}^{(c)}$共軛的$(Q,c)$有$Q\mapsto c$保交比，這得到$c\mapsto \mathfrak{p}_{\mathscr{C}^{(c)}}(P)$保交比。由於$\mathscr{C}^{(c)}=\mathscr{G}^{(c)}_{\varphi(R),\varphi(S)}$對於$c=0,\infty,1$成立(接下來的例子會證明這個)，故對於所有$c$成立。
+:::
+
+::: {.unnumbered-env}
+**例子.**
+考慮大共軛中$c=0,\infty,1$的情況。
+1. 當$c=0$，$P,Q$關於$\mathscr{G}^{(0)}_{\varphi(R),\varphi(S)}$共軛等價$\mathrm{Ceva}(P,Q)$在$\mathrm{Cross}(\varphi(R),\varphi(S))$的外接錐線上(由@thm-conjugatewrtcircumconic)。由@thm-trilineardual與@lem-cevacrossisoconjugate，這也等價$\mathrm{Ceva}(R,S)$在$\mathrm{Cross}(\varphi(P),\varphi(Q))$的外接錐線上，也就是$R,S$關於$\mathscr{G}^{(0)}_{\varphi(P),\varphi(Q)}$共軛。
+2. 當$c=\infty$，$P,Q$關於$\mathscr{G}^{(\infty)}_{\varphi(R),\varphi(S)}$共軛等價$\varphi(R)\times \varphi(S)\div P$的三線性極線過$ Q$。由@thm-trilineardual (等共軛取$\varphi(P)\times \varphi(R)$)，這也等價$\varphi(P)\times \varphi(Q)\div R$的三線性極線通過$S$，也就是$R,S$關於$\mathscr{G}^{(\infty)}_{\varphi(P),\varphi(Q)}$共軛。
+3. 當$c=1$，令$\mathcal{G}$為定義等共軛$\varphi$的錐線，則$P,Q$關於$\mathscr{G}^{(1)}_{\varphi(R),\varphi(S)}$共軛等價$P,Q$關於$\mathfrak{p}_\mathcal{G}(R)\cup \mathfrak{p}_{\mathcal{G}}(S)$共軛，也就是$(\mathfrak{p}_{\mathcal{G}}(R),\mathfrak{p}_{\mathcal{G}}(S);\mathfrak{p}_{\mathcal{G}}(RS)P,\mathfrak{p}_{\mathcal{G}}(RS)Q)=-1$。對$\mathcal{G}$配極，等價$(R,S;RS\cap \mathfrak{p}_{\mathcal{G}}(P),RS\cap\mathfrak{p}_{\mathcal{G}}(Q))=-1$，也就是$R,S$關於$\mathscr{G}^{(1)}_{\varphi(P),\varphi(Q)}$共軛。
+
+當$P=Q$與$R=S$時，$c=0,1$的情況其實就是@thm-trilineardual。
+:::
+
+::: {.unnumbered-env}
+**註.**
+@thm-bigconjugate用換一半公式以及$\mathscr{G}^{(c)}_{P,Q}$的方程式很容易證出。
+:::
+
+::: {.unnumbered-env}
+**例子.**
+當$c=-1$，有$P$與$Q$關於$\varphi(R),\varphi(S)$的卡諾錐線共軛若且唯若$R$與$S$關於$\varphi(P),\varphi(Q)$的卡諾錐線共軛。
+1. 當$P=Q$，$R=S$時，就是$P$在$\varphi(R)$的內切錐線上若且唯若$R$在$\varphi(P)$的內切錐線上，這是@thm-trilineardual的內切錐線版本。
+2. 當$P=\infty_+$，$Q=\infty_-$，$\varphi_G$為等截共軛，則$\varphi_G(R),\varphi_G(S)$為cyclocevian conjugate若且唯若$R,S$關於$\varphi_G(\infty_{\pm})$的內切錐線$\mathcal{C}_{\pm}$共軛。由(1)可知若$X$為$\mathcal{C}_+$與$\mathcal{C}_-$的交點若且唯若$\varphi_G(X)$的內切錐線為圓，由@thm-crosspointinconic，內心/旁心為$\varphi_G(X)$與重心$G$的crosspoint，由@thm-crosspointcharacterization，$X$就是內心/旁心的反補點，也就是$R$關於$\anticomp(A)\anticomp(B)\anticomp(C)$的等角共軛為$S$。這與@thm-cyclocevianconjcharacterize的結果相符。
+:::
+
+::: {.unnumbered-env}
+**例子.**
+@lem-HGcircle有$\mathscr{G}_{H,G}^{(-2)}$為通過$H,G$且中心為$HG$中點的圓。故$HG$對$\mathscr{G}_{H,G}^{(-2)}$的極點為垂直$HG$方向的無窮遠點。因為此點在$G$的三線性極線上，由對稱性知道也在$H$的三線性極線上。這代表$H$的三線性極線垂直歐拉線。
+:::
+
+::: {#lem-HGcirclepole}
+直線$PQ$對$\mathscr{G}_{P,Q}^{(-2)}$的極點在$P$與$Q$的三線性極線上。令$\mathcal{C}=(ABCPQ)$，若$X,Y\in \mathcal{C}$使得$(P,Q;X,Y)_{\mathcal{C}}=-1$，即$\mathrm{Cross}(P,Q)\in XY$，則$X,Y$關於$\mathscr{G}_{P,Q}^{(-2)}$共軛。
+:::
+
+:::{.callout-note collapse="true" icon="false"}
+## Proof
+由前面$P$為垂心，$Q$為重心的例子可算出$PQ$對$\mathscr{G}_{P,Q}^{(-2)}$的極點。令$\varphi$為任意$ABC$上的等共軛。因為$\varphi(P),\varphi(Q),\varphi(X),\varphi(Y)$共線且調和，且$\mathscr{G}_{\varphi(X),\varphi(Y)}^{(-2)}$通過$\varphi(X),\varphi(Y)$，這推得$\varphi(P),\varphi(Q)$關於$\mathscr{G}_{\varphi(X),\varphi(Y)}^{(-2)}$共軛，由大共軛這等價$X,Y$關於$\mathscr{G}_{P,Q}^{(-2)}$共軛。
+:::
+
+::: {.unnumbered-env}
+**例子.**
+考慮$\mathscr{G}_{\infty_+,\infty_-}^{(-2)}$，這是一個圓，且中心為$\infty_+$與$\infty_-$的三線性極點的交點，也就是類似重心$K$。若外接圓上的點$X,Y$連線過外心$O$，則$X,Y$關於$\mathscr{G}_{\infty_+,\infty_-}^{(-2)}$共軛。令$X',Y'$在外接圓上且連線過$K$，則對合$(K,\infty_{X'Y'}),\,(X,Y)$的不動點在$\mathscr{G}_{\infty_+,\infty_-}^{(-2)}$上。
+:::
