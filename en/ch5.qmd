@@ -925,7 +925,7 @@ When $c=-1$, @thm-bigconjugate shows that $P$ and $Q$ are conjugate with respect
 ## Remark on the discovery of the Great Conjugacy
 I discovered the case $c=-1$, i.e. the case of Carnot conics, on Valentine's Day in 2023. The statement was suspiciously similar to that of @lem-trilineardual, so I guessed that there should be a generalization. Afterwards, I found this interpolation worked.
 
-[Here](Duality on Carnot Conics.pdf) is my proof of the case $c=-1$ without the interpolation.
+[Here](Duality_on_Carnot_Conics.pdf) is my proof of the case $c=-1$ without the interpolation (for a cross-ratio set $\mathscr{A}$, $\mathrm{Aut}(\mathscr{A})$ is the set of automorphisms on $\mathscr{A}$, i.e. projective maps from $\mathscr{A}$ to itself).
 :::
 
 ::: {.unnumbered-env}
