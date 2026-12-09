@@ -759,3 +759,17 @@ We see that
 $$(A,P_a;P,AP\cap \ell)=(-1)\cdot (A,P_a;P_A,AP\cap \ell)=-\iota(-1)
 $$
 :::
+
+## Exercises {.unnumbered}
+
+::: {.unnumbered-env}
+**Exercise.**
+Let $A_1B_1C_1$ and $A_2B_2C_2$ be two perspective triangles with perspector $P$. Let 
+$$
+B_1C_2\cap B_2C_1=X,\,C_1A_2\cap C_2A_1=Y,\,A_1B_2\cap A_2B_1=Z
+$$
+
+(1) Show that $A_1B_1C_1$ and $XYZ$ are perspective, and that $A_2B_2C_2$ and $XYZ$ are perspective.
+
+(2) Let the perspectors in (1) be $Q$ and $R$, respectively. Show that $P,Q,R$ are collinear.
+:::
