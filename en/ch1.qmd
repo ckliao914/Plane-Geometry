@@ -764,6 +764,21 @@ $$
 
 ::: {.unnumbered-env}
 **Exercise.**
+Let $ABC$ be the reference triangle, and let $X,Y,Z$ be points on $BC,CA,AB$, respectively. For a point $P$, let $P_aP_bP_c$ be its cevian triangle. Show that the value
+$$
+(B,C;P_a,X)\cdot (C,A;P_b,Y)\cdot (A,B;P_c,Z)
+$$
+does not depend on the choice of $P$.
+:::
+
+::: {.callout-note collapse="true" icon="false"}
+## Hint
+Use Ceva theorem.
+:::
+
+
+::: {.unnumbered-env}
+**Exercise.**
 Let $A_1B_1C_1$ and $A_2B_2C_2$ be two perspective triangles with perspector $P$. Let 
 $$
 B_1C_2\cap B_2C_1=X,\,C_1A_2\cap C_2A_1=Y,\,A_1B_2\cap A_2B_1=Z
@@ -773,6 +788,7 @@ $$
 
 (2) Let the perspectors in (1) be $Q$ and $R$, respectively. Show that $P,Q,R$ are collinear.
 :::
+
 ::: {.callout-note collapse="true" icon="false"}
 ## Hint
 The perspectrix of any two of $A_1B_1C_1$, $A_2B_2C_2$, and $XYZ$ is the same line.
