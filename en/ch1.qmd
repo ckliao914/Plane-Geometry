@@ -764,6 +764,20 @@ $$
 
 ::: {.unnumbered-env}
 **Exercise.**
+Let $\ell$ be a line and $P_1,P_2,Q_1,Q_2$ be points on $\ell$ such that $(P_1,P_2;Q_1,Q_2)=-1$. For any point $X$ on $\ell$, let $X_P$ (resp. $X_Q$) be the harmonic conjugate of $X$ with respect to $P_1|P_2$ (resp. $Q_1|Q_2$). Show that
+$$
+(P_1,P_2),(Q_1,Q_2),(X_P,X_Q)
+$$
+is an involution.
+:::
+
+::: {.callout-note collapse="true" icon="false"}
+## Hint
+Use the projective map method.
+:::
+
+::: {.unnumbered-env}
+**Exercise.**
 Let $ABC$ be the reference triangle, and let $X,Y,Z$ be points on $BC,CA,AB$, respectively. For a point $P$, let $P_aP_bP_c$ be its cevian triangle. Show that the value
 $$
 (B,C;P_a,X)\cdot (C,A;P_b,Y)\cdot (A,B;P_c,Z)
