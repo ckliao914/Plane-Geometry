@@ -773,3 +773,7 @@ $$
 
 (2) Let the perspectors in (1) be $Q$ and $R$, respectively. Show that $P,Q,R$ are collinear.
 :::
+::: {.callout-note collapse="true" icon="false"}
+## Hint
+The perspectrix of any two of $A_1B_1C_1$, $A_2B_2C_2$, and $XYZ$ is the same line.
+:::
