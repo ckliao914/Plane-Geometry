@@ -909,3 +909,39 @@ This shows that (2)$\implies$(1).
 **Remark.**
 From the proof of @thm-innextension, we see that some projective transformations are not the extension of inner automorphisms.
 :::
+
+## Exercises {.unnumbered}
+
+::: {.unnumbered-env}
+**Exercise.**
+Let $ABC$ be a triangle and $P,Q$ be two points. Let $P_aP_bP_c$ and $Q_aQ_bQ_c$ be the cevian triangles of $P,Q$, respectively. Let $U_a=P_bP_c\cap Q_bQ_c$ and $V_a=P_bQ_c\cap P_cQ_b$, and define $U_b,V_b,U_c,V_c$ similarly.
+
+(1) Show that $V_a,V_b,V_c$ are collinear, and thus $P_a,P_b,P_c,Q_a,Q_b,Q_c$ are conconic (called the Carnot conic of $P,Q$).
+
+(2) Show that $A,V_a,U_b,U_c$ are collinear.
+
+(3) Let the tripolars of $P$ and $Q$ meet at $R$. Show that the anticevian triangle of $R$ is $U_aU_bU_c$.
+
+(4) Show that $R$ is the pole of $PQ$ with respect to the Carnot conic of $P,Q$.
+:::
+
+::: {.callout-note collapse="true" icon="false"}
+## Hint
+For (1), it suffices to show that $P,Q,V_a$ are collinear.
+
+For (2), the collinearity of $V_a,U_b,U_c$ is by Pascal theorem. Let the harmonic conjugates of $P_b,Q_b$ with respect to $A|C$ be $P_b',Q_b'$, respectively, and let the harmonic conjugates of $P_c,Q_c$ with respect to $A|B$ be $P_c',Q_c'$, respectively. By (1), $P_a,Q_a,P_b',Q_b',P_c',Q_c'$ are conconic. The collinearity of $A,U_b,U_c$ is by Pascal theorem.
+
+For (3), consider the involutive transformation with perspector $A$ and perspectrix $BC$.
+
+For (4), use Brocard theorem and consider the polar of $V_a$.
+:::
+
+::: {.unnumbered-env}
+**Exercise.**
+Let $\ell,\ell_1,\ell_2,\ell_3$ be lines, and $f_i:\mathbb{P}_\ell\to \mathbb{P}_{\ell_i}$ be projective maps ($i=1,2,3$). Suppose that there exist four points $X$ on $\ell$ such that $f_1(X),f_2(X),f_3(X)$ are collinear. Show that $f_1(X),f_2(X),f_3(X)$ are collinear for all $X\in \ell$.
+:::
+
+::: {.callout-note collapse="true" icon="false"}
+## Hint
+Use (dual of) Steiner conic.
+:::
