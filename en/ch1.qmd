@@ -778,6 +778,36 @@ Use the projective map method.
 
 ::: {.unnumbered-env}
 **Exercise.**
+Consider the set $\mathbb{C}^*=\mathbb{C}^\times\cup\{0,\infty\}$. We define the cross ratio on $\mathbb{C}^*$. Let $\ell$ be a line and $P_\infty,P_0,P_1$ be pairwise distinct points on $\ell$. For $s\in \mathbb{C}^\times$, let $P_s$ be the point on $\ell$ such that
+$$
+s=(P_\infty,P_0;P_1,P_s)
+$$
+For $s_1,s_2,s_3,s_4\in \mathbb{C}^*$, define
+$$
+(s_1,s_2;s_3,s_4)=(P_{s_1},P_{s_2};P_{s_3},P_{s_4})
+$$
+
+(1) Show that this definition does not depend on the choice of $\ell$ and $P_{\infty},P_{0},P_1$. This makes $\mathbb{C}^*$ a cross-ratio set.
+
+(2) Show that the map $\mathbb{C}^*\to \mathbb{C}^*,\,s\mapsto s^{-1}$ (where $0\mapsto \infty,\,\infty\mapsto 0$) is a projective map, thus an involution. 
+
+(3) Recall that $\iota$ is defined by 
+$$
+(Q_1,Q_3;Q_2,Q_4)=\iota((Q_1,Q_2;Q_3,Q_4))
+$$
+Furthermore, define $\iota(1)=0$, $\iota(0)=1$, $\iota(\infty)=\infty$. Show that $\iota:\mathbb{C}^*\to \mathbb{C}^*$ is a projective map, thus an involution.
+
+(4) Let $c\in \mathbb{C}^\times$. Show that the map $\mathbb{C}^*\to \mathbb{C}^*,\,s\mapsto cs$ (where $0\mapsto 0,\,\infty\mapsto \infty$) is a projective map.
+:::
+
+::: {.callout-note collapse="true" icon="false"}
+## Hint
+For (2), (3), (4), show that $P_s\mapsto P_{s^{-1}}$, $P_s\mapsto P_{\iota(s)}$, and $P_s\mapsto P_{cs}$ are projective.
+:::
+
+
+::: {.unnumbered-env}
+**Exercise.**
 Let $ABC$ be the reference triangle, and let $X,Y,Z$ be points on $BC,CA,AB$, respectively. For a point $P$, let $P_aP_bP_c$ be its cevian triangle. Show that the value
 $$
 (B,C;P_a,X)\cdot (C,A;P_b,Y)\cdot (A,B;P_c,Z)
