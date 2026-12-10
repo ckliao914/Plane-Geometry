@@ -820,6 +820,22 @@ does not depend on the choice of $P$.
 Use Ceva theorem.
 :::
 
+::: {.unnumbered-env}
+**Exercise.**
+Let $\ell$ be a line and $P\neq Q$ be two points on $\ell$. Let $\mathscr{A}$ be the set of unordered pairs $(X,Y)$ of harmonic conjugates with respect to $P|Q$ (i.e. $(X,Y)$ and $(Y,X)$ are viewed as the same pair). We define the cross ratio on $\mathscr{A}$. Let $U\neq P,Q$. For each $(X,Y)\in \mathscr{A}$, let $U_{(X|Y)}$ be the harmonic conjugate of $U$ with respect to $X|Y$. For $(X_i,Y_i)\in \mathscr{A}$, define
+$$
+((X_1,Y_1),(X_2,Y_2);(X_3,Y_3),(X_4,Y_4))=(U_{(X_1|Y_1)},U_{(X_2|Y_2)};U_{(X_3|Y_3)},U_{(X_4|Y_4)})
+$$
+Show that this definition does not depend on the choice of $U$. This makes $\mathscr{A}$ a cross-ratio set. In particular, let $f$ be an involution on $\ell$, then the set of unordered pairs $\{(X,f(X))\mid X\in \ell\}$ is a cross-ratio set.
+:::
+
+::: {.callout-note collapse="true" icon="false"}
+## Hint
+Fix $R\neq P,Q\in \ell$. We can locate each point $U$ on $\ell$ by the value $(P,Q;R,U)$. Compute the location of $U_{(X|Y)}$.
+:::
+
+
+
 
 ::: {.unnumbered-env}
 **Exercise.**
@@ -837,3 +853,5 @@ $$
 ## Hint
 The perspectrix of any two of $A_1B_1C_1$, $A_2B_2C_2$, and $XYZ$ is the same line.
 :::
+
+
