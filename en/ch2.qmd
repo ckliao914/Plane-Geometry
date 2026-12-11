@@ -956,11 +956,3 @@ Let $\ell,\ell_1,\ell_2,\ell_3$ be lines, and $f_i:\mathbb{P}_\ell\to \mathbb{P}
 Use (dual of) Steiner conic.
 :::
 
-::: {.unnumbered-env}
-**Exercise.**
-Let $\mathcal{C}_1$ and $\mathcal{C}_2$ be two conics, both passing through two points $P,Q$. Suppose that the projective map $f:\mathcal{C}_1\to \mathcal{C}_2$ satisfies $f(P)=P,f(Q)=Q$.
-
-(1) Suppose that $P\neq Q$. Show that as $X$ varies on $\mathcal{C}_1$, either $Xf(X)$ passes through a fixed point or the locus of $Xf(X)$ is a dual conic.
-
-(2) When $P=Q$, i.e. $\mathcal{C}_1$ and $\mathcal{C}_2$ are tangent, what extra condition could we impose on $f$ so that either $Xf(X)$ passes through a fixed point or the locus of $Xf(X)$ is a dual conic (as $X$ varies on $\mathcal{C}_1$)?
-:::
