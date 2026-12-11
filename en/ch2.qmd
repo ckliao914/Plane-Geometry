@@ -914,7 +914,12 @@ From the proof of @thm-innextension, we see that some projective transformations
 
 ::: {.unnumbered-env}
 **Exercise.**
-Let $\ell_1,\ell_2,\ell_3$ be three distinct lines passing through a point $P$. Let $X_1,Y_1\in \ell_1$, $X_2,Y_2\in \ell_2$, $X_3,Y_3\in \ell_3$ be points. Show that $X_1,Y_1,X_2,Y_2,X_3,Y_3$ are conconic if and only if the harmonic conjugates of $P$ with respect to $X_1|Y_1$, $X_2|Y_2$ and $X_3|Y_3$ are collinear.
+Let $\ell_1,\ell_2,\ell_3$ be three distinct lines passing through a point $P$. Let $X_1,Y_1\in \ell_1$, $X_2,Y_2\in \ell_2$, $X_3,Y_3\in \ell_3$ be distinct points (not equal to $P$). Show that $X_1,Y_1,X_2,Y_2,X_3,Y_3$ are conconic if and only if the harmonic conjugates of $P$ with respect to $X_1|Y_1$, $X_2|Y_2$ and $X_3|Y_3$ are collinear.
+:::
+
+::: {.callout-note collapse="true" icon="false"}
+## Hint
+Consider the polar of $P$.
 :::
 
 ::: {.unnumbered-env}
