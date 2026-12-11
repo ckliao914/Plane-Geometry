@@ -914,6 +914,11 @@ From the proof of @thm-innextension, we see that some projective transformations
 
 ::: {.unnumbered-env}
 **Exercise.**
+Let $\ell_1,\ell_2,\ell_3$ be three distinct lines passing through a point $P$. Let $X_1,Y_1\in \ell_1$, $X_2,Y_2\in \ell_2$, $X_3,Y_3\in \ell_3$ be points. Show that $X_1,Y_1,X_2,Y_2,X_3,Y_3$ are conconic if and only if the harmonic conjugates of $P$ with respect to $X_1|Y_1$, $X_2|Y_2$ and $X_3|Y_3$ are collinear.
+:::
+
+::: {.unnumbered-env}
+**Exercise.**
 Let $ABC$ be a triangle and $P,Q$ be two points. Let $P_aP_bP_c$ and $Q_aQ_bQ_c$ be the cevian triangles of $P,Q$, respectively. Let $U_a=P_bP_c\cap Q_bQ_c$ and $V_a=P_bQ_c\cap P_cQ_b$, and define $U_b,V_b,U_c,V_c$ similarly.
 
 (1) Show that $V_a,V_b,V_c$ are collinear, and thus $P_a,P_b,P_c,Q_a,Q_b,Q_c$ are conconic (called the Carnot conic of $P,Q$).
