@@ -863,6 +863,24 @@ so $\rho^3(A)=A$. Similarly, for $X=A,P_b,P_c,P_a$, $\rho^3(X)=X$, so $\rho^3$ i
 
 ::: {.unnumbered-env}
 **Exercise.**
+Let $\ell$ be a line and $f_1\neq f_2:\mathbb{P}_\ell\to \mathbb{P}_\ell$ be two non-identity projective maps such that $f_1\circ f_2=f_2\circ f_1$.
+
+(1) Show that $f_1$ and $f_2$ have the same set of fixed points.
+
+(2) Let $\ell_1,\ell_2$ be two lines that do not intersect on $\ell$ and $P$ be a fixed point not on any of the three lines. Suppose that $X_1,X_2$ are varying points on $\ell_1,\ell_2$, respectively, such that $X_1X_2$ passes through $P$. Show that the locus of $X_1 f_1(X_1X_2\cap \ell)\cap X_2 f_2(X_1X_2\cap\ell)$ is a conic as $X_1$ varies on $\ell_1$.
+:::
+
+::: {.callout-note collapse="true" icon="false"}
+## Hint
+For (2), let $\ell_i\cap \ell=U_i$. Show that $X_1U_2\cap X_2U_1\mapsto X_1 f_1(X_1X_2\cap \ell)\cap X_2 f_2(X_1X_2\cap\ell)$ is a projective transformation (when we omit the condition that $X_1X_2$ passes through a fixed point $P$).
+
+It suffices to show that if $g:\mathbb{P}_{\ell_1}\to \mathbb{P}_{\ell_2}$ is a projective map satisfying $g(U_1)=U_2$, then the locus of $X_3=X_1 f_1(X_1X_2\cap \ell)\cap X_2 f_2(X_1X_2\cap\ell)$ is a line as $X_1$ varies on $\ell_1$, where $X_2=g(X_1)$.
+
+In the general case where the fixed points of $f_1,f_2$ are distinct, we may assume that the fixed points are the circular points at infinity. There is a projective transformation fixing the circular points at infinity taking $X_1$ to $X_2=g(X_1)$ for all $X_1\in \ell_1$. Consider the third fixed point $M$, then $MX_1X_2$ are all similar (i.e. $\sangle MX_1X_2,\sangle MX_2X_1$ are fixed) as $X_1$ varies. Show that $MX_1X_2X_3$ are all similar. When there is a unique fixed point of $f_1,f_2$, try to imitate this idea.
+:::
+
+::: {.unnumbered-env}
+**Exercise.**
 Let $\mathcal{C}_1$ and $\mathcal{C}_2$ be two conics, both passing through two points $P,Q$. Suppose that the projective map $f:\mathcal{C}_1\to \mathcal{C}_2$ satisfies $f(P)=P,f(Q)=Q$.
 
 (1) Suppose that $P\neq Q$. Show that as $X$ varies on $\mathcal{C}_1$, either $Xf(X)$ passes through a fixed point or the locus of $Xf(X)$ is a dual conic.
