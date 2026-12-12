@@ -958,11 +958,32 @@ Use (dual of) Steiner conic.
 
 ::: {.unnumbered-env}
 **Exercise.**
-Let $\ell$ be a line and $f_1,f_2:\mathbb{P}_\ell\to \mathbb{P}_\ell$ be two non-identity projective maps with the same set of fixed points. Let $\ell_1,\ell_2$ be two lines that do not intersect on $\ell$ and $P$ be a fixed point not on any of the three lines. Suppose that $X_1,X_2$ are varying points on $\ell_1,\ell_2$, respectively, such that $X_1X_2$ passes through $P$. Show that the locus of $X_1 f_1(X_1X_2\cap \ell)\cap X_2 f_2(X_1X_2\cap\ell)$ is a conic as $X_1$ varies on $\ell_1$.
+Let $\mathcal{C}$ be a conic.
+
+(1) Let $ABC$ and $A'B'C'$ be two triangles with vertices on $\mathcal{C}$. Show that
+$$
+AA'\cap BC,\,BB'\cap CA,\,CC'\cap AB
+$$
+are collinear if and only if
+$$
+A'A\cap B'C',\,B'B\cap C'A',\,C'C\cap A'B'
+$$
+are collinear. In this case, these two triangles are said to be "coanticevian".
+
+(2) Let $ABC$ and $A'B'C'$ be coanticevian. Let $X\in BC,Y\in CA,Z\in AB$ be collinear points, and let $A'X,B'Y,C'Z$ intersect $\mathcal{C}$ again at $A'',B'',C''$. Show that $ABC$ and $A''B''C''$ are coanticevian.
+
+(3) Let $ABC$ and $A'B'C'$ be coanticevian. Set $U=BC\cap B'C'$, $V=CA\cap C'A'$, $W=AB\cap A'B'$. Show that $AU,BV,CW$ concur on $\mathcal{C}$.
 :::
 
 ::: {.callout-note collapse="true" icon="false"}
 ## Hint
-Let $\ell_i\cap \ell=U_i$. Show that $X_1U_2\cap X_2U_1\mapsto X_1 f_1(X_1X_2\cap \ell)\cap X_2 f_2(X_1X_2\cap\ell)$ is a projective transformation (when we omit the condition that $X_1X_2$ passes through a fixed point $P$).
+For (1), use the Carnot conic configuration.
+
+For (2), one may use the projective map method. Or note that $(AB,AC),(\ell_A,AX),(AA',AA'')$ is an involution ($\ell_A$ is the tangent of $\mathcal{C}$ at $A$), so there is an isoconjugation behind this.
+
+For (3), use the Carnot conic configuration again.
 :::
+
+
+
 
