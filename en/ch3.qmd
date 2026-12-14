@@ -430,7 +430,7 @@ On the complex projective plane, we cannot define the incenter to be the fixed p
 :::
 
 :::{#lem-orthocenter}
-Let the orthocenter of $ABC$ be $H$, then $AH\perp BC$ (this is where the orthocenter got its name).
+If the orthocenter of $ABC$ is $H$, then $AH\perp BC$ (this is where the orthocenter got its name).
 :::
 
 :::{.callout-note collapse="true" icon="false"}
@@ -441,6 +441,10 @@ $$
 $$
 Since $\sangle ABA'=(A,A';\infty_+,\infty_-)_{\odot(ABC)}=-1$ (from @lem-harmonicquad), $AH\perp BC$.
 :::
+
+
+Let $H$ be the orthocenter of $ABC$. By @lem-orthocenter, $A$ is the orthocenter of $BCH$, so the quadrangle $ABCH$ is said to be an **orthocentric system**. 
+
 
 :::{.unnumbered-env}
 **Example.**
