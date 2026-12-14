@@ -946,3 +946,17 @@ For (2), one may use the projective map method. Or note that $(AB,AC),(\ell_A,AX
 
 For (3), use the Carnot conic configuration again.
 :::
+
+::: {.unnumbered-env}
+**Exercise.**
+Let $ABC$ be a triangle, $DEF$ be points such that $A\in EF,B\in FD,C\in DE$. Let $P$ be a point, $DP$ intersect $AB,AC$ at $B_c,C_b$, respectively; $EP$ intersect $BC,BA$ at $C_a,A_c$, respectively; $FP$ intersect $CA,CB$ at $A_b,B_a$, respectively.
+
+(1) Show that the lines $B_cB_a,C_aC_b, EF$ concur at a point $U$; the lines $C_aC_b,A_bA_c,FD$ concur at a point $V$; the lines $A_bA_c,B_cB_a,DE$ concur at a point $W$.
+
+(2) Show that the rectangular hyperbola through $A,B_c,C_b,U$, the rectangular hyperbola through $B,C_a,A_c,V$, the rectangular hyperbola through $C,A_b,B_a,W$, and the rectangular hyperbola through $D,E,F,P$, have four points in common, and they form an orthocentric system.
+:::
+
+::: {.callout-note collapse="true" icon="false"}
+## Hint
+Check that the intersections of the four rectangular hyperbolas with $BC$ are in the same involution (by DDIT).
+:::
