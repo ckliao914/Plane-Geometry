@@ -1002,6 +1002,15 @@ For (2), one may use the projective map method. Or note that $(AB,AC),(\ell_A,AX
 For (3), use the Carnot conic configuration again.
 :::
 
+::: {.unnumbered-env}
+**Exercise.**
+Let $\mathcal{C}$ be a conic, and let $ABC$ be a triangle ($A,B,C\notin\mathcal{C}$) that is not self-conjugate with respect to $\mathcal{C}$. Suppose that $X_1,Y_1,Z_1,X_2,Y_2,Z_2$ are distinct points on $\mathcal{C}$ such that $A,Y_i,Z_i$ are collinear, $B,Z_i,X_i$ are collinear, $C,X_i,Y_i$ are collinear for $i=1,2$. Show that the triangle formed by the lines $X_1X_2,Y_1Y_2,Z_1Z_2$ has vertices
+$$
+A\mathfrak{p}_\mathcal{C}(BC)\cap \mathfrak{p}_\mathcal{C}(A), B\mathfrak{p}_\mathcal{C}(CA)\cap \mathfrak{p}_\mathcal{C}(B),C\mathfrak{p}_\mathcal{C}(AB)\cap \mathfrak{p}_\mathcal{C}(C)
+$$
+:::
 
-
-
+::: {.callout-note collapse="true" icon="false"}
+## Hint
+Consider the projective axis of the composition of the involutions with perspectors $A,B,C$.
+:::
