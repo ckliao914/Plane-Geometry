@@ -603,7 +603,7 @@ For any $X\in\mathcal{C}_1$, the line $Xf(X)$ is tangent to $\mathcal{C}_2$.
 
 :::{.callout-note collapse="true" icon="false"}
 ## Proof
-The projective axis of $f$ is the tripolar of $P$, so the fixed points of $f$ are the intersections $Q,R$ of the tripolar of $P$ and $\mathcal{C}_1$. From @lem-autenvelope, the locus of $Xf(X)$ is a dual conic containing
+The projective axis of $f$ is the tripolar of $P$, so the fixed points of $f$ are the intersections $Q,R$ of the tripolar of $P$ and $\mathcal{C}_1$. From @thm-autenvelope, the locus of $Xf(X)$ is a dual conic containing
 $$
 Af(A)=AB,\,Bf(B)=BC,\,Cf(C)=CA,\,Qf(Q)=QP,\,Rf(R)=RP
 $$
@@ -626,6 +626,7 @@ Note that $\odot(BrBC)$ is tangent to $CA$, so the Brocard points are unique. Mo
 :::
 
 The next goal is to prove that the inconic with a pair of foci the Brocard points coincides with the inconic of the symmedian point.
+
 :::{#lem-brocardpoint}
 Let $\mathcal{C}$ be a circumconic of $ABC$. Define the projective map
 $$
@@ -751,7 +752,7 @@ Suppose that $A,B,P$ are on the rectangular hyperbola $\mathcal{H}$, and $A',B',
 
 :::{.callout-note collapse="true" icon="false"}
 ## Proof
-Consider the second intersection $Q,Q'$ of $P\infty_+$, $P\infty_-$ with $\mathcal{H}$, respectively. Since $\infty_+,\infty_-$ are conjugate with respect to $\mathcal{H}$, from @lem-brocardconj (or Brocard theorem), $QQ'$ passes through the pole of $\ell_\infty=\infty_+\infty_-$, i.e. $Q,Q'$ are antipodal points, and
+Consider the second intersection $Q,Q'$ of $P\infty_+$, $P\infty_-$ with $\mathcal{H}$, respectively. Since $\infty_+,\infty_-$ are conjugate with respect to $\mathcal{H}$, from @cor-brocardconj (or Brocard theorem), $QQ'$ passes through the pole of $\ell_\infty=\infty_+\infty_-$, i.e. $Q,Q'$ are antipodal points, and
 $$
 (A,A'), \,(B,B'),\, (Q,Q')
 $$
@@ -842,7 +843,7 @@ Let $\Gamma$ be a parabola with focus $F$ such that $BC,CA,AB$ are tangent to $\
 
 :::{.callout-note collapse="true" icon="false"}
 ## Proof
-From @lem-focusisogonal, the pair of foci of $\Gamma$, i.e. $F$ and the point at infinity on $\Gamma$, are isogonal conjugates with respect to $ABC$, so $F$ is on $\odot(ABC)$.
+From @cor-focusisogonal, the pair of foci of $\Gamma$, i.e. $F$ and the point at infinity on $\Gamma$, are isogonal conjugates with respect to $ABC$, so $F$ is on $\odot(ABC)$.
 :::
 
 :::{#thm-poncelet}
@@ -953,6 +954,7 @@ This is a Ceva theorem type criterion.
 ## Hint
 Apply Brianchon theorem to $A_1B_2C_1A_2\infty_{A_2B_1}\infty_{C_2A_1}$.
 :::
+
 
 ::: {.unnumbered-env}
 **Exercise.**
