@@ -925,6 +925,23 @@ We conclude that $\ell_P\perp \ell_Q$.
 
 ::: {.unnumbered-env}
 **Exercise.**
+Let $ABC$ be a triangle and $P$ be a point. Let $X,Y,Z$ be on $BC,CA,AB$, respectively, such that 
+$$
+AP\perp PX,BP\perp PY,CP\perp PZ
+$$
+
+(1) Show that $X,Y,Z$ are collinear. This line is called the **orthotransversal** of $P$.
+
+(2) Let $\mathcal{H}$ be the rectangular hyperbola passing through $A,B,C,P$. Show that the orthotransversal of $P$ is perpendicular to the tangent to $\mathcal{H}$ at $P$.
+:::
+
+::: {.callout-note collapse="true" icon="false"}
+## Hint
+For (2), let the orthotransversal $\ell$ of $P$ intersect $\mathcal{H}$ at $U,V$. Apply DDIT to the quadrangle $ABCP$ and the line $\ell$ to show that $PU\perp PV$.
+:::
+
+::: {.unnumbered-env}
+**Exercise.**
 Let $\mathcal{C}$ be a conic.
 
 (1) Let $ABC$ and $A'B'C'$ be two triangles with vertices on $\mathcal{C}$. Show that
