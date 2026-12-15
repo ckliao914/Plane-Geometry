@@ -954,6 +954,41 @@ This is a Ceva theorem type criterion.
 Apply Brianchon theorem to $A_1B_2C_1A_2\infty_{A_2B_1}\infty_{C_2A_1}$.
 :::
 
+::: {.unnumbered-env}
+**Exercise.**
+Let $ABC$ be the reference triangle. We prove some basic properties of Permutation lines, a tool invented by Chih-Huan Chang (張志煥).
+
+(1) Let $\mathcal{C}$ be a circumconic, and let $P,X$ be two points. Let $AP,BP,CP$ meet $\mathcal{C}$ again at $P_A,P_B,P_C$, respectively, and define $X_A,X_B,X_C$ similarly. Show that the triangle formed by $P_AX_A,P_BX_B,P_CX_C$ and triangle $ABC$ are perspective, with perspectrix $P\times X\div \mathcal{C}$. When $X\in \mathcal{C}$, the perspectrix is denoted $\mathrm{Per}_P^{\mathcal{C}}(X)$.
+
+(2) Show that for $X\in \mathcal{C}$, $\mathrm{Per}_P^{\mathcal{C}}(X)$ passes through $P$. Suppose that $P$ lies on another circumconic $\mathcal{D}$, and let $T$ be the fourth intersection of $\mathcal{C}$ and $\mathcal{D}$ (the existence of $T$ is by taking an arbitrary isoconjugation). Let $TX$ meet $\mathcal{D}$ again at $U$. Show that $\mathrm{Per}_P^{\mathcal{C}}(X)$ passes through $U$.
+
+(3) Let $\varphi_1,\varphi_2$ be two isoconjugations, and let $\ell$ be a line. Let $X$ be the fourth intersection of $\varphi_1(\ell)$ and $\varphi_2(\ell)$. For any point $P$, show that for $i=1,2$
+$$
+\varphi_1(P)\varphi_2(P)=\mathrm{Per}_{\varphi_i(P)}^{\varphi_i(\ell)}(X)
+$$
+
+(4) Consider the case $\mathcal{C}=\odot(ABC)$. Let $X\in \odot(ABC)$, and let $\mathcal{G}$ be the conic defined by $\mathfrak{p}_{\mathcal{G}}=X\times \ell_\infty$. For any point $P$, show that the polar of $P^*$ (the isogonal conjugate of $P$) with respect to $\mathcal{G}$ is $\mathrm{Per}_P^{\odot(ABC)}(X)$.
+
+(5) Let $P,Q$ be points. Show that for $X\in\odot(ABC)$,
+$$
+\sangle(\mathrm{Per}_P^{\odot(ABC)}(X),\mathrm{Per}_Q^{\odot(ABC)}(X))=\sangle Q^*XP^*
+$$
+where $P^*,Q^*$ are the isogonal conjugates of $P,Q$, respectively.
+:::
+
+::: {.callout-note collapse="true" icon="false"}
+## Hint
+For (1), it would be psychologically easier if we assume that $P$ and $X$ are isogonal conjugates, and $\mathcal{C}$ is the circumcircle.
+
+For (2), one may use the projective map method.
+
+For (3), let $\mathcal{G}$ be the conic passing through the fixed points of $\varphi_1,\varphi_2$. Show that $\mathfrak{p}_{\mathcal{G}}=X\times \ell$, and then show that $X\times \ell\div P=\mathrm{Per}_{\varphi_i(P)}^{\varphi_i(\ell)}(X)$ by the characterization in (1).
+
+For (4), we similarly use the characterization in (1).
+
+For (5), one may use the projective map method, or try to use (4) to show that $\mathcal{G}$ is a rectangular hyperbola.
+:::
+
 
 ::: {.unnumbered-env}
 **Exercise.**
