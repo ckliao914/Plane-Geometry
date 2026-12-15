@@ -863,6 +863,21 @@ so $\rho^3(A)=A$. Similarly, for $X=A,P_b,P_c,P_a$, $\rho^3(X)=X$, so $\rho^3$ i
 
 ::: {.unnumbered-env}
 **Exercise.**
+Let $ABC$ be a triangle, $DEF$ be points such that $A\in EF,B\in FD,C\in DE$. Let $P$ be a point, $DP$ intersect $AB,AC$ at $B_c,C_b$, respectively; $EP$ intersect $BC,BA$ at $C_a,A_c$, respectively; $FP$ intersect $CA,CB$ at $A_b,B_a$, respectively.
+
+(1) Show that the lines $B_cB_a,C_aC_b, EF$ concur at a point $U$; the lines $C_aC_b,A_bA_c,FD$ concur at a point $V$; the lines $A_bA_c,B_cB_a,DE$ concur at a point $W$.
+
+(2) Show that the rectangular hyperbola through $A,B_c,C_b,U$, the rectangular hyperbola through $B,C_a,A_c,V$, the rectangular hyperbola through $C,A_b,B_a,W$, and the rectangular hyperbola through $D,E,F,P$, have four points in common, and they form an orthocentric system.
+:::
+
+::: {.callout-note collapse="true" icon="false"}
+## Hint
+Check that the intersections of the four rectangular hyperbolas with $BC$ are in the same involution (by DDIT).
+:::
+
+
+::: {.unnumbered-env}
+**Exercise.**
 Let $\ell$ be a line and $f_1\neq f_2:\mathbb{P}_\ell\to \mathbb{P}_\ell$ be two non-identity projective maps such that $f_1$ and $f_2$ have the same set of fixed points. Let $\ell_1,\ell_2$ be two lines that do not intersect on $\ell$ and $P$ be a fixed point not on any of the three lines. Suppose that $X_1,X_2$ are varying points on $\ell_1,\ell_2$, respectively, such that $X_1X_2$ passes through $P$. Show that the locus of $X_1 f_1(X_1X_2\cap \ell)\cap X_2 f_2(X_1X_2\cap\ell)$ is a conic as $X_1$ varies on $\ell_1$.
 :::
 
