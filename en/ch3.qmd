@@ -942,6 +942,21 @@ For (2), let the orthotransversal $\ell$ of $P$ intersect $\mathcal{H}$ at $U,V$
 
 ::: {.unnumbered-env}
 **Exercise.**
+Let $A_1B_2,B_2C_1,C_1A_2,A_2B_1,B_1C_2,C_2A_1$ be six lines such that no three are concurrent. Assume that $A_1A_2,B_1B_2,C_1C_2$ are concurrent at $P$. By Brianchon theorem, the six lines lie on the same dual conic $\mathcal{E}$. Show that $\ell_\infty\in \mathcal{E}$ if and only if 
+$$
+(A_1,A_2;P,\infty_{A_1A_2})\cdot (B_1,B_2;P,\infty_{B_1B_2})\cdot (C_1,C_2;P,\infty_{C_1C_2})=1
+$$
+This is a Ceva theorem type criterion.
+:::
+
+::: {.callout-note collapse="true" icon="false"}
+## Hint
+Apply Brianchon theorem to $A_1B_2C_1A_2\infty_{A_2B_1}\infty_{C_2A_1}$.
+:::
+
+
+::: {.unnumbered-env}
+**Exercise.**
 Let $\mathcal{C}$ be a conic.
 
 (1) Let $ABC$ and $A'B'C'$ be two triangles with vertices on $\mathcal{C}$. Show that
