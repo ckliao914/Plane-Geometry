@@ -1009,14 +1009,18 @@ are collinear. In this case, these two triangles are said to be "coanticevian".
 (2) Let $ABC$ and $A'B'C'$ be coanticevian. Let $X\in BC,Y\in CA,Z\in AB$ be collinear points, and let $A'X,B'Y,C'Z$ intersect $\mathcal{C}$ again at $A'',B'',C''$. Show that $ABC$ and $A''B''C''$ are coanticevian.
 
 (3) Let $ABC$ and $A'B'C'$ be coanticevian. Set $U=BC\cap B'C'$, $V=CA\cap C'A'$, $W=AB\cap A'B'$. Show that $AU,BV,CW$ concur on $\mathcal{C}$.
+
+(4) Continuing (3), let $S$ be the concurrency point of $AU,BV,CW$, and $T$ be the concurrency point of $A'U,B'V,C'W$. Let $P$ be a point such that $\mathcal{C}$ is the circumconic of $P$ with respect to $ABC$, and let $Q$ be a point such that $AA',BB',CC'$ form the anticevian triangle of $Q$ with respect to $ABC$. Show that the tripolar of $S$ is $PQ$, and that $SQ\cap TP$ is the fourth intersection of $\mathcal{C}$ and $(ABCPQ)$.
 :::
 
 ::: {.callout-note collapse="true" icon="false"}
 ## Hint
 For (1), use the Carnot conic configuration.
 
-For (2), one may use the projective map method. Or note that $(AB,AC),(\ell_A,AX),(AA',AA'')$ is an involution ($\ell_A$ is the tangent of $\mathcal{C}$ at $A$), so there is an isoconjugation behind this.
+For (2), one may use the projective map method. Or note that $(AB,AC),(\ell_A,AX),(AA',AA'')$ is an involution ($\ell_A$ is the tangent to $\mathcal{C}$ at $A$), so there is an isoconjugation behind this.
 
 For (3), use the Carnot conic configuration again.
+
+For (4), let $S'$ be the fourth intersection of $\mathcal{C}$ and the circumconic $\mathcal{D}$ of $Q$ with respect to $ABC$. Show that the polars of $AS'\cap BC$ with respect to $\mathcal{C}$ and $\mathcal{D}$ coincide and are also equal to the polar of $U$ with respect to $\mathcal{C}$, so $S'=S$. Using Permutation lines, $\mathrm{Per}^{\mathcal{C}}_P(S)=PQ$. Let $P_A,Q_A$ be the intersections of $AP,AQ$ with $\mathcal{C}$, show that $BC,P_AS,Q_AT$ concur, and $\mathrm{Per}^{\mathcal{C}}_Q(T)=PQ$, so by the formula of Permutation lines, $P\times S=Q\times T$.
 :::
 
