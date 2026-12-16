@@ -976,6 +976,12 @@ $$
 \sangle(\mathrm{Per}_P^{\odot(ABC)}(X),\mathrm{Per}_Q^{\odot(ABC)}(X))=\sangle Q^*XP^*
 $$
 where $P^*,Q^*$ are the isogonal conjugates of $P,Q$, respectively.
+
+(6) Continuing (5), let $R=PQ\cap P^*Q^*$. By DDIT, $R^*=PQ^*\cap QP^*$. Show that there is a point $X_0\in \odot(ABC)$ such that
+$$
+\mathrm{Per}_P^{\odot(ABC)}(X_0)=Q^*R^*,\,\mathrm{Per}_Q^{\odot(ABC)}(X_0)=R^*P^*,\,\mathrm{Per}_R^{\odot(ABC)}(X_0)=P^*Q^*
+$$
+Moreover, show that $X_0\in \odot(P^*Q^*R^*)$.
 :::
 
 ::: {.callout-note collapse="true" icon="false"}
@@ -989,6 +995,8 @@ For (3), let $\mathcal{G}$ be the conic passing through the fixed points of $\va
 For (4), we similarly use the characterization in (1).
 
 For (5), one may use the projective map method, or try to use (4) to show that $\mathcal{G}$ is a rectangular hyperbola.
+
+For (6), use (5) to compute the angles.
 :::
 
 
