@@ -1047,3 +1047,11 @@ Let $ABC$ be a triangle, $P$ be a point, and $\mathcal{H}$ be the rectangular hy
 (5) Taking $P$ to be the incenter $I$, deduce that the incircle and the nine-point circle are tangent. This is the Feuerbach theorem. They are tangent at the **Feuerbach point** $Fe$ (the Poncelet point of $I$), labeled $\X_{11}$.
 :::
 
+::: {.callout-note collapse="true" icon="false"}
+## Hint
+For (1), use the characterization of $Q$ by the intersection of the four nine-point circles to compute the angles.
+
+For (2), show that $E,E',F,F'$ are concyclic on a circle whose center is the midpoint of $PP^*$.
+
+For (3) and (4), the tangency points in both cases are $Q$.
+:::
